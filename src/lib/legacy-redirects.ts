@@ -166,6 +166,18 @@ export function resolveLegacyPath(pathname: string): string | undefined {
       : "/fotografo-corporativo";
   }
 
+  // /videos-para-empresas/categoria/{slug} → página de serviço correspondente
+  // (URLs da arquitetura antiga ainda recebem impressões no GSC)
+  const legacyCategory = path.match(/^\/(?:videos-para-empresas|videos-corporativos)\/categoria\/([^/]+)$/);
+  if (legacyCategory) {
+    const slug = legacyCategory[1];
+    if (slug.startsWith("video-institucional")) return "/video-institucional";
+    if (slug.startsWith("video-de-eventos") || slug.startsWith("video-teaser")) {
+      return "/video-de-eventos-corporativos";
+    }
+    return "/videos";
+  }
+
   // /videos-para-empresas/{slug} → /videos/{slug} (ou índice de vídeos)
   const legacyVideo = path.match(/^\/(?:videos-para-empresas|videos-corporativos)\/([^/]+)$/);
   if (legacyVideo) {

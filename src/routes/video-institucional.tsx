@@ -28,6 +28,40 @@ const APLICACOES = [
   "Apresentações para clientes e parceiros",
 ];
 
+const INVESTIMENTO: { h: string; p: string }[] = [
+  {
+    h: "Escopo e roteiro",
+    p: "Quantidade de assuntos, locações e dias de captação definem a dimensão da produção e o tamanho da equipe no local.",
+  },
+  {
+    h: "Entrevistas e depoimentos",
+    p: "Cada depoimento pede preparação, direção durante a gravação e tempo de edição próprio.",
+  },
+  {
+    h: "Duração e versões",
+    p: "O vídeo principal pode ganhar cortes para redes sociais e versões verticais — cada formato é uma entrega adicional.",
+  },
+  {
+    h: "Acabamento",
+    p: "Trilha, locução, gráficos e legendas entram no projeto conforme o uso previsto do vídeo.",
+  },
+];
+
+const FORMATOS: { h: string; p: string }[] = [
+  {
+    h: "Vídeo principal",
+    p: "A versão completa, pensada para o site, apresentações comerciais e propostas.",
+  },
+  {
+    h: "Cortes para redes",
+    p: "Trechos de duração curta para LinkedIn e Instagram, no formato horizontal.",
+  },
+  {
+    h: "Versões verticais",
+    p: "Cortes em 9:16 para Reels, Shorts e Stories, feitos a partir do mesmo material.",
+  },
+];
+
 /* Cases institucionais reais já publicados no catálogo de vídeos. */
 const CASES: { slug: string; label: string; segmento: string }[] = [
   {
@@ -232,6 +266,62 @@ function VideoInstitucional() {
             {APLICACOES.map((a) => (
               <li key={a} className="rounded-sm border border-border bg-surface px-4 py-3 text-sm">
                 {a}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Investimento */}
+      <section
+        className="border-b border-border bg-surface"
+        aria-labelledby="investimento"
+      >
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2
+            id="investimento"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
+          >
+            O que define o investimento em um vídeo institucional
+          </h2>
+          <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
+            Não existe valor único: cada produção é orçada a partir do projeto. Estes são os
+            fatores que mais pesam no valor final.
+          </p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {INVESTIMENTO.map((f) => (
+              <li key={f.h} className="rounded-sm border border-border bg-background px-4 py-4">
+                <h3 className="font-display text-lg font-semibold">{f.h}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{f.p}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 max-w-3xl text-muted-foreground text-pretty">
+            Por isso o orçamento é sempre por projeto: com o objetivo do vídeo e os canais de uso em
+            mãos, apresentamos uma proposta estruturada, com escopo, cronograma e entregas definidas
+            antes do início da produção.
+          </p>
+        </div>
+      </section>
+
+      {/* Formatos de entrega */}
+      <section className="border-b border-border" aria-labelledby="formatos">
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2
+            id="formatos"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
+          >
+            Formatos de entrega
+          </h2>
+          <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
+            Um mesmo material de captação pode render mais de uma peça. Na entrega, o vídeo
+            principal vem acompanhado das versões combinadas no planejamento.
+          </p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-3">
+            {FORMATOS.map((f) => (
+              <li key={f.h} className="rounded-sm border border-border bg-surface px-4 py-4">
+                <h3 className="font-display text-lg font-semibold">{f.h}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{f.p}</p>
               </li>
             ))}
           </ul>

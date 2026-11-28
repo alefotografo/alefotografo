@@ -69,6 +69,25 @@ const CASES: { slug: string; label: string; tipo: string }[] = [
   { slug: "22-forum-de-comprasive-university", label: "22º Fórum de Compras", tipo: "Fórum" },
 ];
 
+const ENTREGAS: { h: string; p: string }[] = [
+  {
+    h: "Vídeo do evento",
+    p: "A cobertura completa em cenas narradas: do credenciamento às palestras, do networking ao encerramento, contando o encontro em poucos minutos.",
+  },
+  {
+    h: "Versões para redes",
+    p: "Cortes verticais para Reels, Shorts e Stories, prontos para alimentar os canais da marca na semana do evento.",
+  },
+  {
+    h: "Material para a próxima edição",
+    p: "O vídeo do evento vira peça de comunicação para patrocinadores, inscritos e convidados do próximo encontro.",
+  },
+  {
+    h: "Foto + vídeo na mesma produção",
+    p: "A equipe registra fotografia e vídeo no mesmo evento, com um único planejamento de cobertura e uma entrega combinada.",
+  },
+];
+
 const PROCESSO: { h: string; p: string }[] = [
   {
     h: "1. Briefing",
@@ -240,6 +259,40 @@ function VideoEventosCorporativos() {
             {TIPOS.map((t) => (
               <li key={t} className="rounded-sm border border-border bg-surface px-4 py-3 text-sm">
                 {t}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Entregas */}
+      <section
+        className="border-b border-border bg-surface"
+        aria-labelledby="entregas"
+      >
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2
+            id="entregas"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
+          >
+            O que a cobertura em vídeo do evento entrega
+          </h2>
+          <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
+            O evento dura poucos dias, mas o material fica trabalhando por meses. Veja como foi a
+            entrega na{" "}
+            <Link
+              to="/blog/faz-negocios-10-fazfarma-2026"
+              className="text-ember underline decoration-ember/40 underline-offset-2 hover:decoration-ember"
+            >
+              cobertura do 10º Faz Negócios da Faz Farma
+            </Link>
+            .
+          </p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {ENTREGAS.map((f) => (
+              <li key={f.h} className="rounded-sm border border-border bg-background px-4 py-4">
+                <h3 className="font-display text-lg font-semibold">{f.h}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{f.p}</p>
               </li>
             ))}
           </ul>

@@ -3,8 +3,10 @@ import { SmartImage } from "@/components/site/SmartImage";
 import { waLink } from "@/lib/whatsapp";
 
 const FOTO = {
-  src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_tourhouse-105.jpg",
-  alt: "Fotógrafo de Eventos Corporativos em São Paulo — plateia de participantes durante evento empresarial",
+  // Imagem local (public/img): convenção Nexus 2026 (Mercado Pago Hall), coberta
+  // em novembro/2026. WebP 1200w otimizado; o jpg original segue no repo (blog).
+  src: "/img/upseller-nexus-2026-9591.webp",
+  alt: "Auditório lotado durante convenção corporativa Nexus 2026, em São Paulo",
 };
 
 const SOLUCOES = [

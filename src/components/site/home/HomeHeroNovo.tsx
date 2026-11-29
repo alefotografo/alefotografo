@@ -7,12 +7,12 @@ import {
 } from "@/components/site/home/heroAssets";
 import { WA_DEFAULT, waLink } from "@/lib/whatsapp";
 
-// Foto de origem: /fotografo-corporativo/fotografo-de-grupos-times-e-equipes (grupos-3, horizontal).
+// Foto de origem: /fotografo-corporativo/fotografo-de-grupos-times-e-equipes (grupos-1, horizontal).
 // Os arquivos servidos são cópias otimizadas locais (src/assets/hero) — ver heroAssets.ts.
 const HERO = {
-  alt: "Fotógrafo de Grupos, Times e Equipes — foto 2",
+  alt: "Foto de grupo de grande equipe corporativa nos jardins do Museu do Ipiranga, em São Paulo",
   width: 1920,
-  height: 1275,
+  height: 1539,
 };
 
 const HERO_STATS = [

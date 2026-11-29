@@ -133,6 +133,8 @@ const EXACT: Record<string, string> = {
   // Estrutura do WordPress antigo (auditoria 27/08/2026: respondiam 404)
   "/index.php": "/",
   "/feed": "/blog/rss.xml",
+  "/feed.xml": "/blog/rss.xml",
+  "/rss.xml": "/blog/rss.xml",
   "/blog/feed": "/blog/rss.xml",
   "/comments/feed": "/blog",
   "/sitemap_index.xml": "/sitemap-index.xml",

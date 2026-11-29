@@ -11,8 +11,8 @@ const CARDS = [
       "Desenvolvemos acervos fotográficos exclusivos com equipes, ambientes, operações, produtos e serviços. Imagens profissionais para sites, apresentações, campanhas, redes sociais e comunicação interna.",
     slug: "banco-de-imagens-para-empresas",
     to: null,
-    img: `${CDN}/125396/banco-de-imagens-para-empresas_ala-servicos-39.jpg`,
-    alt: "Banco de Imagens Empresarial — foto 1",
+    img: `${CDN}/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg`,
+    alt: "Operação logística em centro de distribuição fotografada para banco de imagens corporativo",
   },
   {
     title: "Fotografia Corporativa",
@@ -29,8 +29,8 @@ const CARDS = [
       "Retratos de executivos, profissionais e equipes para LinkedIn, sites, apresentações, imprensa e comunicação corporativa.",
     slug: null,
     to: "/foto-profissional/",
-    img: `${CDN}/102590/fotografia-corporativa-em-sao-paulo_adv-62.jpg`,
-    alt: "Retrato profissional de executivos em escritório",
+    img: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg`,
+    alt: "Médico sorrindo em consultório, com jaleco branco, em retrato profissional",
   },
   {
     title: "Eventos Corporativos",
@@ -38,8 +38,8 @@ const CARDS = [
       "Fotografia e vídeo para congressos, convenções, feiras, palestras e encontros empresariais.",
     slug: null,
     to: "/eventos-corporativos/",
-    img: `${CDN}/66941/eventos-corporativos_fotografo-de-eventos-corporativos-eventos-pessoas-em-evento-fotos-de-eventos-corporaticos-alefotografo0174.JPG`,
-    alt: "Fotógrafo de Eventos Empresariais — foto 1",
+    img: `${CDN}/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg`,
+    alt: "Palestrante em palco durante convenção corporativa com plateia ao fundo",
   },
   {
     title: "Vídeos Corporativos",

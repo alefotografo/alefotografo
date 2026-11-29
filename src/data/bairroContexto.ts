@@ -161,3 +161,19 @@ export const bairroLinks: Record<string, { to: string; label: string }> = {
     label: "fotografia de logística",
   },
 };
+
+/**
+ * Links contextuais curados: menções reais a outros bairros dentro dos
+ * parágrafos de contexto viram links internos para a página do bairro
+ * citado (interlinking natural, âncora descritiva). Chave: slug do bairro
+ * da página; `match` é o trecho exato do texto que vira âncora (apenas a
+ * primeira ocorrência). Manter conservador: só menções que se referem de
+ * fato ao bairro (não a rio/marginal/estação homônimos).
+ */
+export const bairroContextoLinks: Record<string, { match: string; bairro: string }[]> = {
+  "itaim-bibi": [{ match: "Faria Lima", bairro: "faria-lima" }],
+  brooklin: [{ match: "Berrini", bairro: "berrini" }],
+  "cidade-moncoes": [{ match: "a Berrini", bairro: "berrini" }],
+  "agua-branca": [{ match: "a Lapa", bairro: "lapa" }],
+  "centro-santo-andre": [{ match: "Cerqueira César", bairro: "cerqueira-cesar" }],
+};

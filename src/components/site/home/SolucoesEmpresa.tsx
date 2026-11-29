@@ -29,8 +29,8 @@ const CARDS = [
       "Retratos de executivos, profissionais e equipes para LinkedIn, sites, apresentações, imprensa e comunicação corporativa.",
     slug: null,
     to: "/foto-profissional/",
-    img: `${CDN}/102590/fotografia-corporativa-em-sao-paulo_adv-62.jpg`,
-    alt: "Retrato profissional de executivos em escritório",
+    img: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg`,
+    alt: "Médico sorrindo em consultório, com jaleco branco, em retrato profissional",
   },
   {
     title: "Eventos Corporativos",

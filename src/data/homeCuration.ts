@@ -72,13 +72,13 @@ export const selectedWorks: HomePhoto[] = [
     title: "Eventos e Feiras",
   },
   {
-    src: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg`,
+    src: `${CDN}/132060/fotos-profissionais-para-medicos_driuri-tomaz-de-vasconcelos-7.JPG`,
     gallery: "fotos-profissionais-para-medicos",
     pillar: "retrato",
     orientation: "horizontal",
-    alt: "Médico em consultório, com jaleco branco, fotografado para imagem profissional",
+    alt: "Médico em consulta com paciente, em consultório com vista para a cidade",
     width: 1920,
-    height: 1280,
+    height: 1277,
   },
 ];
 

@@ -1,8 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { SmartImage } from "@/components/site/SmartImage";
+import { CARD_COVERS, coverAlt, type CardCover } from "@/data/homeCardCovers";
 
-const CDN =
-  "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem";
+// Capas dos 4 cards fotográficos vêm da rotação diária (src/data/homeCardCovers.ts):
+// a rotina das 9h avança o ponteiro e grava a nova foto aqui via PR.
+const cover = (card: CardCover["card"]) => CARD_COVERS.find((c) => c.card === card)!;
 
 const CARDS = [
   {
@@ -11,8 +13,8 @@ const CARDS = [
       "Desenvolvemos acervos fotográficos exclusivos com equipes, ambientes, operações, produtos e serviços. Imagens profissionais para sites, apresentações, campanhas, redes sociais e comunicação interna.",
     slug: "banco-de-imagens-para-empresas",
     to: null,
-    img: `${CDN}/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg`,
-    alt: "Operação logística em centro de distribuição fotografada para banco de imagens corporativo",
+    img: cover("banco-de-imagens").current,
+    alt: coverAlt(cover("banco-de-imagens"), "Banco de imagens corporativo para empresas"),
   },
   {
     title: "Fotografia Corporativa",
@@ -20,8 +22,8 @@ const CARDS = [
       "Produções fotográficas para empresas, equipes, ambientes e operações, alinhadas à identidade e aos objetivos de comunicação de cada organização.",
     slug: null,
     to: "/fotos-corporativas/",
-    img: `${CDN}/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0005.jpg`,
-    alt: "Executivo analisando documentos em ambiente corporativo",
+    img: cover("fotografia-corporativa").current,
+    alt: coverAlt(cover("fotografia-corporativa"), "Fotografia corporativa em São Paulo"),
   },
   {
     title: "Retratos Profissionais",
@@ -29,8 +31,11 @@ const CARDS = [
       "Retratos de executivos, profissionais e equipes para LinkedIn, sites, apresentações, imprensa e comunicação corporativa.",
     slug: null,
     to: "/foto-profissional/",
-    img: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg`,
-    alt: "Médico sorrindo em consultório, com jaleco branco, em retrato profissional",
+    img: cover("retratos-profissionais").current,
+    alt: coverAlt(
+      cover("retratos-profissionais"),
+      "Retrato profissional para LinkedIn e comunicação corporativa",
+    ),
   },
   {
     title: "Eventos Corporativos",
@@ -38,8 +43,8 @@ const CARDS = [
       "Fotografia e vídeo para congressos, convenções, feiras, palestras e encontros empresariais.",
     slug: null,
     to: "/eventos-corporativos/",
-    img: `${CDN}/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg`,
-    alt: "Palestrante em palco durante convenção corporativa com plateia ao fundo",
+    img: cover("eventos-corporativos").current,
+    alt: coverAlt(cover("eventos-corporativos"), "Cobertura fotográfica de eventos corporativos"),
   },
   {
     title: "Vídeos Corporativos",

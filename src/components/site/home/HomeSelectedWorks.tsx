@@ -30,7 +30,7 @@ export default function HomeSelectedWorks() {
             key={w.src}
             to="/fotografo-corporativo/$slug/"
             params={{ slug: w.gallery }}
-            className="group relative block aspect-[4/3] overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember"
+            className="group relative block aspect-[4/3] overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
           >
             <img
               src={imgUrl(w.src, 640)}

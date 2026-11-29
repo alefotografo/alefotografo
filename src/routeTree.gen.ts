@@ -24,6 +24,7 @@ import { Route as FotografiaParaAdvogadosRouteImport } from './routes/fotografia
 import { Route as FotografiaParaClinicasRouteImport } from './routes/fotografia-para-clinicas'
 import { Route as FotografoDeFeiraDeNegociosRouteImport } from './routes/fotografo-de-feira-de-negocios'
 import { Route as FotografoEmpresarialRouteImport } from './routes/fotografo-empresarial'
+import { Route as FotolembrancaRouteImport } from './routes/fotolembranca'
 import { Route as FotosCorporativasRouteImport } from './routes/fotos-corporativas'
 import { Route as FotosProfissionaisMedicosRouteImport } from './routes/fotos-profissionais-medicos'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
@@ -61,6 +62,7 @@ import { Route as VideosSlugRouteImport } from './routes/videos.$slug'
 import { Route as AuthenticatedAdminDesempenhoRouteImport } from './routes/_authenticated/admin.desempenho'
 import { Route as AuthenticatedAdminIndexacaoRouteImport } from './routes/_authenticated/admin.indexacao'
 import { Route as AuthenticatedAdminMonitoramentoRouteImport } from './routes/_authenticated/admin.monitoramento'
+import { Route as AuthenticatedAdminProspexRouteImport } from './routes/_authenticated/admin.prospex'
 import { Route as ApiPublicCronIndexingRouteImport } from './routes/api/public/cron-indexing'
 import { Route as ApiPublicImgRouteImport } from './routes/api/public/img'
 import { Route as ApiPublicStaticmapRouteImport } from './routes/api/public/staticmap'
@@ -140,6 +142,11 @@ const FotografoDeFeiraDeNegociosRoute =
 const FotografoEmpresarialRoute = FotografoEmpresarialRouteImport.update({
   id: '/fotografo-empresarial',
   path: '/fotografo-empresarial',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FotolembrancaRoute = FotolembrancaRouteImport.update({
+  id: '/fotolembranca',
+  path: '/fotolembranca',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FotosCorporativasRoute = FotosCorporativasRouteImport.update({
@@ -337,6 +344,12 @@ const AuthenticatedAdminMonitoramentoRoute =
     path: '/admin/monitoramento',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
+const AuthenticatedAdminProspexRoute =
+  AuthenticatedAdminProspexRouteImport.update({
+    id: '/admin/prospex',
+    path: '/admin/prospex',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const ApiPublicCronIndexingRoute = ApiPublicCronIndexingRouteImport.update({
   id: '/api/public/cron-indexing',
   path: '/api/public/cron-indexing',
@@ -374,6 +387,7 @@ export interface FileRoutesByFullPath {
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -411,6 +425,7 @@ export interface FileRoutesByFullPath {
   '/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
+  '/admin/prospex': typeof AuthenticatedAdminProspexRoute
   '/api/public/cron-indexing': typeof ApiPublicCronIndexingRoute
   '/api/public/img': typeof ApiPublicImgRoute
   '/api/public/staticmap': typeof ApiPublicStaticmapRoute
@@ -431,6 +446,7 @@ export interface FileRoutesByTo {
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -468,6 +484,7 @@ export interface FileRoutesByTo {
   '/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
+  '/admin/prospex': typeof AuthenticatedAdminProspexRoute
   '/api/public/cron-indexing': typeof ApiPublicCronIndexingRoute
   '/api/public/img': typeof ApiPublicImgRoute
   '/api/public/staticmap': typeof ApiPublicStaticmapRoute
@@ -490,6 +507,7 @@ export interface FileRoutesById {
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
@@ -527,6 +545,7 @@ export interface FileRoutesById {
   '/_authenticated/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/_authenticated/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/_authenticated/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
+  '/_authenticated/admin/prospex': typeof AuthenticatedAdminProspexRoute
   '/api/public/cron-indexing': typeof ApiPublicCronIndexingRoute
   '/api/public/img': typeof ApiPublicImgRoute
   '/api/public/staticmap': typeof ApiPublicStaticmapRoute
@@ -549,6 +568,7 @@ export interface FileRouteTypes {
     | '/fotografia-para-clinicas'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotolembranca'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
@@ -586,6 +606,7 @@ export interface FileRouteTypes {
     | '/admin/desempenho'
     | '/admin/indexacao'
     | '/admin/monitoramento'
+    | '/admin/prospex'
     | '/api/public/cron-indexing'
     | '/api/public/img'
     | '/api/public/staticmap'
@@ -606,6 +627,7 @@ export interface FileRouteTypes {
     | '/fotografia-para-clinicas'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotolembranca'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
@@ -643,6 +665,7 @@ export interface FileRouteTypes {
     | '/admin/desempenho'
     | '/admin/indexacao'
     | '/admin/monitoramento'
+    | '/admin/prospex'
     | '/api/public/cron-indexing'
     | '/api/public/img'
     | '/api/public/staticmap'
@@ -664,6 +687,7 @@ export interface FileRouteTypes {
     | '/fotografia-para-clinicas'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotolembranca'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
@@ -701,6 +725,7 @@ export interface FileRouteTypes {
     | '/_authenticated/admin/desempenho'
     | '/_authenticated/admin/indexacao'
     | '/_authenticated/admin/monitoramento'
+    | '/_authenticated/admin/prospex'
     | '/api/public/cron-indexing'
     | '/api/public/img'
     | '/api/public/staticmap'
@@ -723,6 +748,7 @@ export interface RootRouteChildren {
   FotografiaParaClinicasRoute: typeof FotografiaParaClinicasRoute
   FotografoDeFeiraDeNegociosRoute: typeof FotografoDeFeiraDeNegociosRoute
   FotografoEmpresarialRoute: typeof FotografoEmpresarialRoute
+  FotolembrancaRoute: typeof FotolembrancaRoute
   FotosCorporativasRoute: typeof FotosCorporativasRoute
   FotosProfissionaisMedicosRoute: typeof FotosProfissionaisMedicosRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
@@ -868,6 +894,13 @@ declare module '@tanstack/react-router' {
       path: '/fotografo-empresarial'
       fullPath: '/fotografo-empresarial'
       preLoaderRoute: typeof FotografoEmpresarialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotolembranca': {
+      id: '/fotolembranca'
+      path: '/fotolembranca'
+      fullPath: '/fotolembranca'
+      preLoaderRoute: typeof FotolembrancaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fotos-corporativas': {
@@ -1129,6 +1162,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAdminMonitoramentoRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/admin/prospex': {
+      id: '/_authenticated/admin/prospex'
+      path: '/admin/prospex'
+      fullPath: '/admin/prospex'
+      preLoaderRoute: typeof AuthenticatedAdminProspexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/api/public/cron-indexing': {
       id: '/api/public/cron-indexing'
       path: '/api/public/cron-indexing'
@@ -1164,12 +1204,14 @@ interface AuthenticatedRouteRouteChildren {
   AuthenticatedAdminDesempenhoRoute: typeof AuthenticatedAdminDesempenhoRoute
   AuthenticatedAdminIndexacaoRoute: typeof AuthenticatedAdminIndexacaoRoute
   AuthenticatedAdminMonitoramentoRoute: typeof AuthenticatedAdminMonitoramentoRoute
+  AuthenticatedAdminProspexRoute: typeof AuthenticatedAdminProspexRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedAdminDesempenhoRoute: AuthenticatedAdminDesempenhoRoute,
   AuthenticatedAdminIndexacaoRoute: AuthenticatedAdminIndexacaoRoute,
   AuthenticatedAdminMonitoramentoRoute: AuthenticatedAdminMonitoramentoRoute,
+  AuthenticatedAdminProspexRoute: AuthenticatedAdminProspexRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =
@@ -1191,6 +1233,7 @@ const rootRouteChildren: RootRouteChildren = {
   FotografiaParaClinicasRoute: FotografiaParaClinicasRoute,
   FotografoDeFeiraDeNegociosRoute: FotografoDeFeiraDeNegociosRoute,
   FotografoEmpresarialRoute: FotografoEmpresarialRoute,
+  FotolembrancaRoute: FotolembrancaRoute,
   FotosCorporativasRoute: FotosCorporativasRoute,
   FotosProfissionaisMedicosRoute: FotosProfissionaisMedicosRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
@@ -1234,13 +1277,3 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

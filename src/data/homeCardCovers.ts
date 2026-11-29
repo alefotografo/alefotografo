@@ -5,9 +5,16 @@
 // junto num PR diário. Fotos vetadas pelo usuário entram em `skip` e nunca
 // voltam à rotação.
 //
-// IMPORTANTE: não importar categoryImages.json aqui — ele pesa ~330 KB e iria
-// parar no bundle da home. A lista completa só é lida pela rotina (fora do
-// bundle) e o resultado é gravado neste arquivo leve.
+// ORIENTAÇÃO (regra de UX): os 4 cards usam slots 4:3 em paisagem — a rotina só
+// seleciona fotos horizontais. O filtro usa src/data/categoryImageDims.json
+// (chave = URL completa, valor = [largura, altura]): candidata válida é
+// width >= height. Foto vertical NUNCA entra em capa de card (corte severo
+// prejudica o enquadramento do retrato). A orientação exigida por card fica
+// registrada no campo `orientation` abaixo.
+//
+// IMPORTANTE: não importar categoryImages.json nem categoryImageDims.json aqui —
+// juntos pesam ~500 KB e iriam parar no bundle da home. As listas só são lidas
+// pela rotina (fora do bundle) e o resultado é gravado neste arquivo leve.
 
 export interface CardCover {
   /** identifica o card no componente SolucoesEmpresa */
@@ -22,6 +29,8 @@ export interface CardCover {
   pointer: number;
   /** URL da foto exibida hoje */
   current: string;
+  /** orientação exigida para o slot do card — a rotina filtra por ela */
+  orientation: "horizontal";
   /** fotos vetadas pelo usuário — excluídas da rotação */
   skip: string[];
 }
@@ -33,6 +42,7 @@ export const CARD_COVERS: CardCover[] = [
     pointer: 15,
     current:
       "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg",
+    orientation: "horizontal",
     skip: [],
   },
   {
@@ -41,6 +51,7 @@ export const CARD_COVERS: CardCover[] = [
     pointer: 0,
     current:
       "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
+    orientation: "horizontal",
     skip: [],
   },
   {
@@ -49,6 +60,7 @@ export const CARD_COVERS: CardCover[] = [
     pointer: 0,
     current:
       "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg",
+    orientation: "horizontal",
     skip: [],
   },
   {
@@ -57,11 +69,12 @@ export const CARD_COVERS: CardCover[] = [
     pointer: 16,
     current:
       "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg",
+    orientation: "horizontal",
     skip: [],
   },
 ];
 
-/** Alt específico derivado do nome do arquivo: "…_helio-martins-borges-filho-4.jpg" → "…, ensaio helio-martins-borges-filho". */
+/** Alt específico derivado do nome do arquivo: "…_helio-martins-borges-filho-4.jpg" → "…, ensaio helio martins borges filho". */
 export function coverAlt(cover: CardCover, fallback: string): string {
   const file = cover.current.split("/").pop() ?? "";
   const base = file.replace(/\.(jpe?g|png|webp)$/i, "");

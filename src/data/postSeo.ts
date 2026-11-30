@@ -918,7 +918,7 @@ export const postSeo: Record<string, PostSeo> = {
       "Foto e vídeo juntos na confraternização de fim de ano: quando faz sentido contratar os dois, o que cada serviço entrega e como um fornecedor único simplifica a logística.",
   },
   // Lote 1 do calendário editorial (publicação programada: 22 a 26/11/2026)
-"5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
+  "5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
     title: "5 Erros que Arruinam sua Foto de Perfil no LinkedIn",
     description:
       "Recorte apertado, fundo bagunçado, roupa errada, expressão forçada e foto antiga: os 5 erros mais comuns na foto de perfil e como corrigir cada um antes de perder o clique.",
@@ -1088,6 +1088,7 @@ export const postSeo: Record<string, PostSeo> = {
   },
   "faz-negocios-10-fazfarma-2026": {
     title: "10º Faz Negócios Faz Farma: Cobertura em Fotografia | Alê Fotógrafo",
-    description: "Em novembro de 2026, a Rede Fazfarma reuniu seus licenciados na 10ª edição da Convenção Faz Negócios, no Mavsa Resort, em Cesário Lange (SP). Veja como foi a cobertura completa em fotografia.",
+    description:
+      "Em novembro de 2026, a Rede Fazfarma reuniu seus licenciados na 10ª edição da Convenção Faz Negócios, no Mavsa Resort, em Cesário Lange (SP). Veja como foi a cobertura completa em fotografia.",
   },
 };

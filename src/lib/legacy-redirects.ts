@@ -170,7 +170,9 @@ export function resolveLegacyPath(pathname: string): string | undefined {
 
   // /videos-para-empresas/categoria/{slug} → página de serviço correspondente
   // (URLs da arquitetura antiga ainda recebem impressões no GSC)
-  const legacyCategory = path.match(/^\/(?:videos-para-empresas|videos-corporativos)\/categoria\/([^/]+)$/);
+  const legacyCategory = path.match(
+    /^\/(?:videos-para-empresas|videos-corporativos)\/categoria\/([^/]+)$/,
+  );
   if (legacyCategory) {
     const slug = legacyCategory[1];
     if (slug.startsWith("video-institucional")) return "/video-institucional";

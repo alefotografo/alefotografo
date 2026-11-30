@@ -6,9 +6,9 @@ import {
   type ServicePageConfig,
 } from "@/components/site/ServicePage";
 
-const TITLE = "Fotolembrança em SP — Impressão de Fotos na Hora em Eventos";
+const TITLE = "Fotolembrança em SP: a Lembrança que Fica na Geladeira do Cliente";
 const DESCRIPTION =
-  "Fotolembrança é a impressão da foto do convidado na hora do evento, em São Paulo: revelação rápida em papel fotográfico profissional, com ou sem a marca do evento. Ideal para confraternizações, premiações e eventos corporativos. Orçamento em até 1 dia útil.";
+  "Foto revelada na hora do evento, em papel fotográfico profissional, com ou sem a marca da empresa. A lembrança que o convidado leva para casa e a empresa usa no marketing. Orçamento em até 1 dia útil.";
 
 const cfg: ServicePageConfig = {
   path: "/fotolembranca/",

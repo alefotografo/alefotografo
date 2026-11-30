@@ -29,9 +29,9 @@ const HomeBlog = lazyAfterInteractive(() => import("@/components/site/home/HomeB
 const HomeFaq = lazyAfterInteractive(() => import("@/components/site/home/HomeFaq"));
 const HomeCta = lazyAfterInteractive(() => import("@/components/site/home/HomeCta"));
 
-const HOME_TITLE = "Fotógrafo Corporativo em São Paulo | Fotografia Profissional";
+const HOME_TITLE = "Fotógrafo Corporativo em São Paulo: Direção de Poses + Orçamento em 1 Dia Útil";
 const HOME_DESCRIPTION =
-  "Fotografia corporativa em São Paulo para empresas, executivos e equipes. Retratos profissionais, eventos, indústria, logística e vídeos corporativos.";
+  "Retrato executivo, equipes, eventos e vídeo institucional em São Paulo — com direção de poses inclusa, em estúdio ou na sua empresa. Orçamento em 1 dia útil.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

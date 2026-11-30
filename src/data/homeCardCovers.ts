@@ -39,36 +39,36 @@ export const CARD_COVERS: CardCover[] = [
   {
     card: "banco-de-imagens",
     gallery: "banco-de-imagens-para-empresas",
-    pointer: 15,
+    pointer: 16,
     current:
-      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg",
+      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-74.jpg",
     orientation: "horizontal",
     skip: [],
   },
   {
     card: "fotografia-corporativa",
     gallery: "fotografia-corporativa-em-sao-paulo",
-    pointer: 0,
+    pointer: 2,
     current:
-      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
+      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-43.jpg",
     orientation: "horizontal",
     skip: [],
   },
   {
     card: "retratos-profissionais",
     gallery: "retrato-corporativo",
-    pointer: 0,
+    pointer: 27,
     current:
-      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg",
+      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_dr-madson-almeida-13.jpg",
     orientation: "horizontal",
     skip: [],
   },
   {
     card: "eventos-corporativos",
     gallery: "fotografo-de-eventos-corporativos",
-    pointer: 16,
+    pointer: 17,
     current:
-      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg",
+      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-168.jpg",
     orientation: "horizontal",
     skip: [],
   },

@@ -41,6 +41,14 @@ const pageFaqs: Faq[] = [
     q: "A empresa fica com os direitos das imagens?",
     a: "Sim. O contrato cede o uso comercial e institucional das imagens sem limite de prazo ou plataforma — site, redes sociais, anúncios, apresentações e mídia.",
   },
+  {
+    q: "Minha foto atual está antiga ou não representa mais o meu momento de carreira. Vale a pena trocar agora?",
+    a: "Vale — e você não está sozinho. A troca de foto por mudança de momento profissional é um dos motivos mais comuns entre meus clientes: novo cargo, novo mercado, nova empresa ou reposicionamento de marca pessoal. A sessão começa com um briefing sobre o momento de carreira para a imagem traduzir onde você está indo, não onde esteve.",
+  },
+  {
+    q: "Não sei exatamente o que quero passar na foto. Ainda assim consigo fazer a sessão?",
+    a: "Consegue. Parte do trabalho é transformar objetivos difusos em direção concreta: conversamos sobre sua área, seu público e onde as fotos serão usadas antes de ligar a câmera. Construir marca pessoal do zero é o objetivo mais comum entre meus clientes — quem chega quase nunca tem a resposta pronta, e sai com uma direção clara.",
+  },
 ];
 
 const ANSWER_BLOCK =
@@ -230,7 +238,8 @@ function FotosCorporativasPage() {
             Fotos corporativas em São Paulo que passam confiança
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Retratos profissionais, equipes, escritório, eventos e produtos — produzidos por{" "}
+            Site com foto de equipe de 2019 passa uma mensagem: a empresa parou no tempo.
+            Retratos, equipes, escritório, eventos e produtos — produzidos por{" "}
             {site.fullName}, com 30 anos fotografando empresas na Grande São Paulo. Na operação
             logística, esse material inclui frota, armazéns e centros de distribuição, como mostra a
             página de{" "}
@@ -248,7 +257,7 @@ function FotosCorporativasPage() {
               to="/contato/"
               className="inline-flex rounded-sm bg-ember px-6 py-3 text-sm font-medium text-accent-foreground hover:bg-ember-glow"
             >
-              Solicitar orçamento
+              Quero fotos que passam confiança
             </Link>
             <Link
               to="/fotografo-corporativo/"

@@ -16,7 +16,7 @@ const cfg: ServicePageConfig = {
   eyebrow: "Retrato executivo",
   h1: "Fotografia executiva em São Paulo para diretoria, sócios e lideranças",
   subtitle:
-    "Retratos executivos ajudam líderes, sócios, diretores, médicos, advogados e empresários a fortalecerem sua presença profissional em canais digitais e materiais institucionais.",
+    "Diretoria com foto antiga passa antiga. Retrato executivo com padrão visual único — mesma luz, mesmo fundo, mesma autoridade — produzido no seu escritório, sem tirar ninguém do expediente.",
   /** Bloco de resposta direta: 40–60 palavras, autocontido. */
   answerBlock:
     "Fotografia executiva é o retrato profissional de lideranças feito com padrão visual único para toda a diretoria: mesma luz, mesmo fundo, mesmo enquadramento. É indicada para C-level, sócios, conselheiros, gestores e porta-vozes da empresa. Realizo a produção no seu escritório, em estúdio ou em locação em São Paulo — retratos individuais podem ser conduzidos pessoalmente por Alexandre Machado, conforme agenda e formato — e entrego as imagens tratadas em até 1 dia útil.",
@@ -146,6 +146,14 @@ const cfg: ServicePageConfig = {
       q: "Como pedir orçamento pelo WhatsApp?",
       a: "Envie quantas pessoas serão fotografadas, o bairro ou cidade e a data pretendida. Com isso o orçamento sai fechado, sem reunião prévia.",
     },
+    {
+      q: "Minha foto atual está antiga ou não representa mais o meu momento de carreira. Vale a pena trocar agora?",
+      a: "Vale — e você não está sozinho. A troca de foto por mudança de momento profissional é um dos motivos mais comuns entre meus clientes: novo cargo, novo mercado, nova empresa ou reposicionamento de marca pessoal. A sessão começa com um briefing sobre o momento de carreira para a imagem traduzir onde você está indo, não onde esteve.",
+    },
+    {
+      q: "Não sei exatamente o que quero passar na foto. Ainda assim consigo fazer a sessão?",
+      a: "Consegue. Parte do trabalho é transformar objetivos difusos em direção concreta: conversamos sobre sua área, seu público e onde as fotos serão usadas antes de ligar a câmera. Construir marca pessoal do zero é o objetivo mais comum entre meus clientes — quem chega quase nunca tem a resposta pronta, e sai com uma direção clara.",
+    }
   ],
   wa: "Olá Alexandre, quero agendar um retrato executivo. Pode me passar valores e disponibilidade?",
   ctaLabel: "Agendar retrato executivo",

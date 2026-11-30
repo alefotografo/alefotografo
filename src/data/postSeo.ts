@@ -965,116 +965,116 @@ export const postSeo: Record<string, PostSeo> = {
       "10x15, retrato vertical, imã de geladeira, foto com moldura da marca: os formatos de impressão fotográfica para eventos e como escolher o certo para cada tipo de evento.",
   },
   "foto-impressa-com-a-marca-do-evento-a-lembranca-que-vira-marketing": {
-    title: "Foto com a Marca do Evento: Lembrança que Vira Marketing",
+    title: "Foto com a Marca do Evento: a Mídia que Fica na Geladeira do Cliente",
     description:
-      "A foto com a moldura da marca vai parar na geladeira ou no escritório do convidado — exposta por anos, sem custo de mídia. O efeito de marketing da impressão em eventos.",
+      "Existe uma peça de marketing que a empresa compra uma vez e que trabalha de graça por anos — sem algoritmo, sem mídia paga. É a foto impressa com a marca do evento.",
   },
 
   // Lote 2 do calendário editorial (publicação programada: 02 a 08/12/2026)
   "jpeg-ou-heic-qual-formato-usar": {
-    title: "JPEG ou HEIC: Qual Formato Usar nas Suas Fotos?",
+    title: "JPEG ou HEIC: o Formato Importa Menos do que Você Pensa",
     description:
-      "JPEG, HEIC, PNG e RAW: o que muda na prática entre os formatos de imagem, onde cada um causa problema e o formato certo para enviar, editar e imprimir fotos.",
+      "O iPhone salva em HEIC, o resto do mundo abre JPEG: quando o formato de verdade importa — e quando o que decide a foto está em outro lugar completamente.",
   },
   "como-escolher-o-fundo-do-retrato-executivo": {
-    title: "Como Escolher o Fundo do Retrato Executivo",
+    title: "Fundo do Retrato Executivo: a Decisão que Metade das Pessoas Erra",
     description:
-      "O fundo decide metade da leitura do retrato: executivo, neutro, de escritório, externo ou texturizado. Como escolher o fundo certo para cada objetivo de carreira.",
+      "Branco infinito, escritório real ou rua? A regra não é estética — é uso. Onde a foto vai aparecer define o fundo que ela pede, e a maioria escolhe olhando para o lugar errado.",
   },
   "ensaio-feminino-corporativo-como-se-preparar-do-inicio-ao-fim": {
-    title: "Ensaio Feminino Corporativo: Prepare-se do Início ao Fim",
+    title: "Ensaio Feminino Corporativo: o Preparo que Muda o Resultado",
     description:
-      "Do provador de looks à pose final: o passo a passo completo para a mulher se preparar para um ensaio corporativo e sair com fotos que combinam com a posição que ocupa.",
+      "Roupa, cabelo e maquiagem: as decisões de preparo que mais pesam no resultado do ensaio feminino — do dia anterior à escolha final das fotos.",
   },
   "poses-para-foto-de-equipe-e-diretoria": {
-    title: "Poses para Foto de Equipe e Diretoria",
+    title: "Pose de Foto de Equipe: por que Sempre Parece Formatura",
     description:
-      "A foto de equipe errada transmite desorganização. As composições de pose que funcionam para time completo, diretoria e dupla de sócios — e o que evitar.",
+      "Fileira única, mãos cruzadas, sorriso travado — o padrão que toda empresa reproduz sem perceber. O problema não é pose: é organização, e organização se resolve antes do clique.",
   },
   "cores-da-roupa-no-linkedin-o-que-cada-tom-comunica": {
-    title: "Cores da Roupa no LinkedIn: O Que Cada Tom Comunica",
+    title: "Cor da Roupa no LinkedIn: o que ela Comunica Antes do seu Texto",
     description:
-      "Azul confia, vermelho impõe, preto formaliza, branco abre. O guia prático das cores de roupa para a foto de perfil do LinkedIn e o que cada tom comunica sobre você.",
+      "Antes do recrutador ler a sua headline, ele já viu a cor da sua roupa — e o cérebro processa área antes de detalhe. O guia de tom por função e setor.",
   },
   "lightroom-na-pratica-edite-suas-fotos-em-10-minutos": {
-    title: "Lightroom na Prática: Edite Suas Fotos em 10 Minutos",
+    title: "Lightroom em 10 Minutos: o Fluxo Mínimo que Salva a Foto Comum",
     description:
-      "Um fluxo simples de edição no Lightroom mobile e desktop: exposição, recorte, cor e nitidez em 10 minutos por foto, sem conhecimento técnico.",
+      "Exposição, contraste, brancos e recorte: cinco deslizantes e um corte resolvem 95% das fotos de uso comum. O fluxo na ordem em que funciona.",
   },
   "o-que-levar-para-o-dia-do-ensaio-corporativo": {
-    title: "O Que Levar para o Dia do Ensaio Corporativo",
+    title: "Ensaio Corporativo: o que Levar (e o que Parece Útil e Atrapalha)",
     description:
-      "Roupas, acessórios, cuidados pessoais e o checklist completo do que levar (e do que deixar em casa) no dia do ensaio corporativo para nada dar errado.",
+      "A diferença entre um ensaio tranquilo e um ensaio corrido está na bolsa: a checklist do que levar — roupas, acessórios e cuidados — para o dia sair redondo.",
   },
   "como-contratar-fotografo-para-confraternizacao-de-fim-de-ano": {
-    title: "Como Contratar Fotógrafo para Confraternização de Fim de Ano",
+    title: "Fotógrafo para Confraternização: o Mês que Decidia Já Passou?",
     description:
-      "Dezembro é o mês em que todo fotógrafo corporativo bom fecha a agenda. Quando contratar, o que pedir no briefing e como garantir cobertura completa da confraternização — do brinde ao grupo completo.",
+      "Outubro é cedo, novembro é certo, dezembro é tarde: a agenda dos bons fotógrafos corporativos fecha antes do que você imagina. O roteiro completo da contratação.",
   },
   "sorriso-no-retrato-corporativo-quando-sorrir-e-quando-nao": {
-    title: "Sorriso no Retrato Corporativo: Quando Sorrir",
+    title: "Sorriso no Retrato Corporativo: a Decisão que Parece Simples e Não É",
     description:
-      "Sorrisão de identidade, sério de passaporte ou o meio-termo que a maioria dos executivos deveria usar: como decidir a expressão do retrato corporativo conforme o uso da foto.",
+      "Sorridente, sério ou o meio-termo? A expressão certa depende de onde a foto vai trabalhar — e existe uma resposta que resolve para a maioria dos casos.",
   },
   "o-que-um-fotografo-de-evento-entrega-alem-das-fotos": {
-    title: "O que um Fotógrafo de Evento Entrega Além das Fotos",
+    title: "O que um Fotógrafo de Evento Entrega (Além das Fotos)",
     description:
-      "Contrato, nota fiscal, briefing, equipamento reserva, pontualidade e entrega em galeria privada: o que separa um fotógrafo de evento profissional de um amigo com câmera boa.",
+      "Contrato, NF, briefing, equipamento reserva e plano B: o que separa um profissional de um amigo com câmera boa não aparece na foto — aparece no que acontece antes, durante e depois.",
   },
   "retrato-corporativo-para-times-que-trabalham-de-casa": {
-    title: "Retrato Corporativo para Times Remotos",
+    title: "Times Remotos: o Site da sua Empresa Está com Fotos de 2019?",
     description:
-      "Home office deixou o site e o LinkedIn da empresa com fotos de 2019. Como atualizar o retrato do time distribuído sem juntar todo mundo no mesmo dia — e o que fazer com quem está em outra cidade.",
+      "O home office deixou a página 'quem somos' com um time que não existe mais. Como atualizar o retrato do time distribuído — e o que fazer com quem está em outra cidade.",
   },
   "quanto-custa-fotografo-para-evento-de-fim-de-ano-em-sao-paulo": {
-    title: "Quanto Custa Fotógrafo para Evento de Fim de Ano em SP",
+    title: "Quanto Custa Fotógrafo de Evento em SP (Preços 2026)",
     description:
-      "Os fatores que definem o preço de um fotógrafo para confraternização e evento de fim de ano em São Paulo: horas de cobertura, equipe, impressão na hora e entrega — com faixas de referência para orçar.",
+      "Quatro fatores definem o preço — horas de cobertura, equipe, impressão na hora e entrega. Faixas de referência reais de 2026 para orçar a confraternização sem susto.",
   },
   "os-5-erros-na-foto-de-perfil-do-linkedin": {
-    title: "5 Erros na Foto de Perfil do LinkedIn",
+    title: "5 Erros na Foto do LinkedIn que o Recrutador Vê em 3 Segundos",
     description:
-      "Foto cortada do casamento, óculos escuros, distância demais da câmera e outros erros comuns que enfraquecem o perfil no LinkedIn — e como corrigir cada um em minutos.",
+      "Cortada do casamento, óculos escuros, longe demais: os cinco erros que fazem o perfil perder autoridade antes do primeiro texto — e como corrigir cada um.",
   },
   "cabelo-barba-e-pele-no-dia-do-retrato-o-cuidado-de-72-horas": {
-    title: "Cabelo, Barba e Pele no Dia do Retrato Corporativo",
+    title: "Retrato Corporativo: os 3 Dias que Decidem a Foto",
     description:
-      "O que fazer com cabelo, barba e pele nos três dias antes do retrato corporativo — cortes, hidratação, bronze e os procedimentos de última hora que estragam a foto.",
+      "Cabelo cortado na véspera marca na luz de estúdio, pele tratada em cima da hora avermelha: o que fazer — e o que nunca fazer — nos 72 horas antes do retrato.",
   },
   "fotografo-para-estande-de-feira-o-que-levar-em-conta": {
-    title: "Fotógrafo para Estande de Feira: Guia de Contratação",
+    title: "Fotógrafo para Estande de Feira: as Fotos que Vendem o Ano Todo",
     description:
-      "Feiras geram as fotos mais úteis do ano: equipe em ação, demonstrações, visitantes no estande. O que contratar para a cobertura do estande render conteúdo por 12 meses.",
+      "Três dias de feira podem gerar conteúdo para doze meses de marketing — se a cobertura for pensada para isso. O que contratar para não desperdiçar o estande.",
   },
   "ensaio-masculino-corporativo-roupa-barba-e-postura": {
-    title: "Ensaio Masculino Corporativo: Roupa, Barba e Postura",
+    title: "Ensaio Masculino Corporativo: os 3 Erros que Envelhecem a Foto",
     description:
-      "O guia direto para o ensaio masculino corporativo: quais roupas levar, como resolver a barba no dia, postura que funciona na foto e os erros que envelhecem o retrato.",
+      "Barba de 'um dia ruim', paletó apertado nos ombros, postura que fecha: os três erros que mais aparecem no ensaio masculino — e a correção de cada um antes da sessão.",
   },
   "como-funciona-a-edicao-de-fotos-corporativas-o-que-muda-e-o-que-nao-muda": {
-    title: "Como Funciona a Edição de Fotos Corporativas",
+    title: "Edição de Fotos Corporativas: o que Muda (e o Limite que Não Pode Cruzar)",
     description:
-      "Correção de cor, tratamento de pele, ajuste de fundo e o limite ético: o que a edição profissional faz nas fotos corporativas e onde ela não pode passar.",
+      "Correção de cor, tratamento de pele, fundo: o que a edição profissional faz de verdade nas fotos corporativas — e a pergunta que separa o profissional do filtro em lote.",
   },
   "retrato-de-diretoria-como-organizar-a-foto-do-conselho": {
-    title: "Retrato de Diretoria: Como Organizar a Foto do Conselho",
+    title: "Foto de Diretoria: como Não Parecer Foto de Escola",
     description:
-      "Hierarquia sem rigidez: como posicionar diretoria e conselho na foto oficial — quem fica onde, alturas, profundidade e os detalhes que separam foto de relatório anual de foto de formatura.",
+      "Fileira única, mãos cruzadas, sorriso travado: os erros que fazem a foto do conselho parecer formatura. Posições, alturas e o timing certo do clique.",
   },
   "video-institucional-quanto-custa-e-o-que-inclui": {
-    title: "Vídeo Institucional: Quanto Custa e O que Inclui",
+    title: "Vídeo Institucional: Quanto Custa (e o que o Roteiro Precisa Ter)",
     description:
-      "Depoimentos, bastidores, drone e a pergunta do custo: o que compõe um vídeo institucional profissional, como é o roteiro mínimo e como orçar sem susto.",
+      "O formato que mais cresce no B2B é também o que mais gera orçamento-surpresa. O que entra no vídeo, o que move o preço e o roteiro mínimo que funciona.",
   },
   "fotos-de-aniversario-de-empresa-o-que-nao-pode-faltar": {
-    title: "Fotos de Aniversário de Empresa: Checklist dos Momentos",
+    title: "Fotos de Aniversário de Empresa: a Checklist que Evita o Arrependimento",
     description:
-      "Bolo, discurso, time completo e o brinde: a checklist dos momentos-chave da cobertura de aniversário corporativo — do coffee da manhã à festa de fim de dia.",
+      "O problema da cobertura de aniversário nunca é falta de foto — é falta dos momentos certos. A checklist do que não pode faltar, do coffee ao brinde.",
   },
   "foto-de-perfil-do-whatsapp-para-empresarios-o-que-usar": {
-    title: "Foto de Perfil do WhatsApp para Empresários",
+    title: "Foto de Perfil do WhatsApp: o que Usar (e o que Mata a Venda)",
     description:
-      "O WhatsApp é onde o cliente te vê primeiro: qual foto de perfil usar no WhatsApp Business, por que foto de paisagem e logo matam a confiança, e o padrão que converte.",
+      "O cliente te vê dezenas de vezes por mês naquele círculo pequeno. O que a foto do seu WhatsApp está comunicando — e o padrão que transmite confiança antes do primeiro orçamento.",
   },
   "fecofar-jantar-anual-2026-casa-bisutti": {
     title: "Jantar Anual Fecofar 2026: Cobertura em Fotografia e Vídeo",

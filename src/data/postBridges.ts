@@ -115,6 +115,11 @@ export const postBridges: Record<string, PostBridge> = {
         { to: "/cases/sq-quimica", label: "case SQ Química" },
         ".",
       ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
+      ],
     ],
   },
   "fotografia-industrial-fabrica-operacao": {
@@ -172,6 +177,11 @@ export const postBridges: Record<string, PostBridge> = {
         },
         ", com entrega ágil das imagens.",
       ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
+      ],
     ],
   },
   "retratos-corporativos-advogados-contadores": {
@@ -212,6 +222,11 @@ export const postBridges: Record<string, PostBridge> = {
         "Imagem aérea acrescenta o contexto que o chão não alcança: a fachada, o estande, o público em escala. Nossa equipe produz ",
         { to: "/fotografo-corporativo/fotos-aereas", label: "fotos e vídeo aéreo com drone" },
         " para empresas e eventos em São Paulo, com operador habilitado.",
+      ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
       ],
     ],
   },
@@ -276,6 +291,16 @@ export const postBridges: Record<string, PostBridge> = {
         },
         " — a diferença entre a foto que fica na galeria e a que vai para a geladeira.",
       ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
+      ],
+      [
+        "Quem quer transformar presença em lembrança física encontra o formato completo na página de ",
+        { to: "/fotolembranca", label: "fotolembrança em eventos corporativos" },
+        " — impressão na hora, com a marca do evento.",
+      ],
     ],
   },
 
@@ -295,6 +320,11 @@ export const postBridges: Record<string, PostBridge> = {
         "A operação completa — estação de captura, impressão na hora e entrega ao convidado — é o que produzimos nos ",
         { to: "/fotolembranca", label: "eventos corporativos em São Paulo" },
         ", geralmente integrada à cobertura fotográfica, com um único fornecedor e um único briefing.",
+      ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
       ],
     ],
   },
@@ -322,6 +352,11 @@ export const postBridges: Record<string, PostBridge> = {
         "Para a marca circular, a foto precisa sair do evento na mão de alguém. É exatamente o ciclo que montamos na ",
         { to: "/fotolembranca", label: "fotolembrança corporativa com moldura personalizada" },
         ": captura, impressão com a marca e entrega — a lembrança trabalhando para o evento por anos.",
+      ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
       ],
     ],
   },
@@ -435,6 +470,11 @@ export const postBridges: Record<string, PostBridge> = {
         "Se o orçamento permitir um item que eleva a festa, some ",
         { to: "/fotolembranca", label: "fotolembrança com impressão na hora" },
         " — a lembrança que o convidado leva para casa.",
+      ],
+      [
+        "Se a decisão for contratar, o caminho completo está na página de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em São Paulo" },
+        " — escopo, logística e orçamento em 1 dia útil.",
       ],
     ],
   },
@@ -569,7 +609,62 @@ export const postBridges: Record<string, PostBridge> = {
       ],
     ],
   },
+  "fotografo-para-confraternizacao-de-empresa-em-sp": {
+    paragraphs: [
+      [
+        "Contratar para dezembro exige decidir em outubro: agenda boa de ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos" },
+        " fecha cedo, e o orçamento em 1 dia útil é o primeiro passo.",
+      ],
+    ],
+  },
+  "contratar-fotografos-pode-deixar-seu-evento-mais-divertido": {
+    paragraphs: [
+      [
+        "O divertido do evento passa, mas o registro fica — por isso a contratação certa é a de um ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos" },
+        " que entrega material pronto para marketing no dia seguinte.",
+      ],
+    ],
+  },
+  "cobertura-foto-e-video-na-confraternizacao": {
+    paragraphs: [
+      [
+        "Foto e vídeo na mesma equipe evita duas negociações e duas entregas soltas: a ",
+        { to: "/eventos-corporativos", label: "cobertura de eventos corporativos" },
+        " com foto e vídeo sai com briefing único e NF única.",
+      ],
+    ],
+  },
+  "fotografia-eventos-corporativos-briefing": {
+    paragraphs: [
+      [
+        "O briefing é o que separa a cobertura profissional da foto amadora — ele já está embutido no processo de ",
+        { to: "/eventos-corporativos", label: "fotografia de eventos corporativos" },
+        " que a gente roda em cada contratação.",
+      ],
+    ],
+  },
+  "10-dicas-para-ter-um-ambiente-agradavel-para-o-seu-evento-fotografia-de-evento": {
+    paragraphs: [
+      [
+        "Ambiente bom ajuda, mas quem garante o registro é a equipe: um ",
+        { to: "/eventos-corporativos", label: "fotógrafo de eventos corporativos em SP" },
+        " chega antes, mapeia a luz e entrega a galeria tratada.",
+      ],
+    ],
+  },
+  "fotografia-divulgacao-eventos-inscricoes": {
+    paragraphs: [
+      [
+        "Foto de divulgação boa aumenta inscrição — e a mesma equipe que faz a divulgação cobre o evento: ",
+        { to: "/eventos-corporativos", label: "fotógrafo para eventos corporativos" },
+        " com material de marketing incluso.",
+      ],
+    ],
+  },
 };
+
 
 export function bridgeFor(slug: string): PostBridge | undefined {
   return postBridges[slug];

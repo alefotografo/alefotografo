@@ -116,6 +116,14 @@ const pageFaqs: Faq[] = [
     q: "Em quanto tempo recebo as fotos?",
     a: "Em até 1 dia útil após a sua seleção, conforme o escopo, por galeria online com download em alta resolução e versões prontas para web e redes sociais.",
   },
+  {
+    q: "Minha foto atual está antiga ou não representa mais o meu momento de carreira. Vale a pena trocar agora?",
+    a: "Vale — e você não está sozinho. A troca de foto por mudança de momento profissional é um dos motivos mais comuns entre meus clientes: novo cargo, novo mercado, nova empresa ou reposicionamento de marca pessoal. A sessão começa com um briefing sobre o momento de carreira para a imagem traduzir onde você está indo, não onde esteve.",
+  },
+  {
+    q: "Não sei exatamente o que quero passar na foto. Ainda assim consigo fazer a sessão?",
+    a: "Consegue. Parte do trabalho é transformar objetivos difusos em direção concreta: conversamos sobre sua área, seu público e onde as fotos serão usadas antes de ligar a câmera. Construir marca pessoal do zero é o objetivo mais comum entre meus clientes — quem chega quase nunca tem a resposta pronta, e sai com uma direção clara.",
+  },
 ];
 
 const ANSWER_BLOCK =
@@ -250,9 +258,9 @@ function FotoProfissionalPage() {
             Foto Profissional em São Paulo
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Retratos com direção de pose, luz controlada e enquadramentos prontos para LinkedIn,
-            currículo, site e imprensa. Produção por {site.fullName}, com mais de 30 anos
-            fotografando executivos, médicos, advogados e empresas.
+            A maioria das pessoas não nasce sabendo posar — e não precisa. Direção de poses do
+            primeiro clique à última seleção, luz controlada e recortes prontos para LinkedIn,
+            currículo, site e imprensa. Orçamento em 1 dia útil, em estúdio ou no seu escritório.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -261,7 +269,7 @@ function FotoProfissionalPage() {
               rel="noopener noreferrer"
               className="inline-flex rounded-sm bg-ember px-6 py-3 text-sm font-medium text-accent-foreground hover:bg-ember-glow"
             >
-              Solicitar orçamento no WhatsApp
+              Quero minha foto profissional
             </a>
             <Link
               to="/fotografo-corporativo/$slug/"
@@ -403,7 +411,7 @@ function FotoProfissionalPage() {
               rel="noopener noreferrer"
               className="inline-flex rounded-sm bg-ember px-6 py-3 text-sm font-medium text-accent-foreground hover:bg-ember-glow"
             >
-              Solicitar orçamento no WhatsApp
+              Quero minha foto profissional
             </a>
             <Link
               to="/contato/"

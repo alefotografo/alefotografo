@@ -10,34 +10,42 @@ import { imgUrl, imgSrcSet } from "@/lib/img";
 const instagramTiles = [
   {
     title: "Retrato Corporativo",
+    alt: "Médico de jaleco sorrindo no consultório — retrato corporativo para a área da saúde",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg",
   },
   {
     title: "Retratos",
+    alt: "Retrato profissional feminino para LinkedIn e comunicação corporativa",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-27.jpg",
   },
   {
     title: "Fotógrafo de Eventos Corporativos",
+    alt: "Palestrante em palco durante convenção corporativa, com plateia ao fundo",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg",
   },
   {
     title: "Fotografia Corporativa",
+    alt: "Executivo em retrato noturno com o skyline de São Paulo ao fundo",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
   },
   {
     title: "Fotografia Institucional",
+    alt: "Equipe em reunião de trabalho em sala corporativa — fotografia institucional para empresas",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0002.jpg",
   },
   {
     title: "Fotografia Industrial",
+    alt: "Soldador com EPI laranja em processo de soldagem industrial",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66836/processos-de-producao_fotografo-industrial-processos-de-producao-11.JPG",
   },
   {
     title: "Fotos para Clínicas Médicas",
+    alt: "Médica sorrindo no consultório — fotografia profissional para clínicas médicas",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-63.JPG",
   },
   {
     title: "Fotógrafo de Grupos, Times e Equipes",
+    alt: "Foto de grupo de grande equipe corporativa na escadaria do Museu do Ipiranga, em São Paulo",
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-1.jpg",
   },
 ] as const;
@@ -90,7 +98,7 @@ export function Footer() {
                       src={imgUrl(tile.src, 300)}
                       srcSet={imgSrcSet(tile.src, [300])}
                       sizes="(max-width: 640px) 25vw, 12vw"
-                      alt={tile.title}
+                      alt={tile.alt}
                       width={300}
                       height={300}
                       loading="lazy"

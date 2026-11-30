@@ -208,8 +208,7 @@ const paths: Record<string, string> = {
     "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0001.JPG",
   "faz-negocios-10-fazfarma-2026":
     "GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0001.JPG",
-  "fecofar-jantar-anual-2026-casa-bisutti":
-    "GaleriaImagem/66941/eventos-corporativos_dasa-81.jpg",
+  "fecofar-jantar-anual-2026-casa-bisutti": "GaleriaImagem/66941/eventos-corporativos_dasa-81.jpg",
   "formatos-de-foto-para-imprimir-em-eventos-corporativos":
     "GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-102.jpg",
   "foto-de-perfil-do-whatsapp-para-empresarios-o-que-usar":
@@ -242,14 +241,12 @@ const paths: Record<string, string> = {
     "GaleriaImagem/90046/fotografo-de-eventos-corporativos_8-forum-abradilan-2023-680.jpg",
   "os-5-erros-na-foto-de-perfil-do-linkedin":
     "GaleriaImagem/98854/fotografo-profissional-em-sao-paulo_adv-61.jpg",
-  "packshot-fundo-branco-ecommerce-b2b":
-    "GaleriaImagem/66655/industrial_01_2.jpg",
+  "packshot-fundo-branco-ecommerce-b2b": "GaleriaImagem/66655/industrial_01_2.jpg",
   "por-que-padronizar-as-fotos-da-sua-equipe":
     "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-92.jpg",
   "poses-para-foto-de-equipe-e-diretoria":
     "GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-13.jpg",
-  "produto-evolui-imagem-desatualizada-catalogo":
-    "GaleriaImagem/66655/industrial_0470a.jpg",
+  "produto-evolui-imagem-desatualizada-catalogo": "GaleriaImagem/66655/industrial_0470a.jpg",
   "quanto-custa-fotografo-para-evento-de-fim-de-ano-em-sao-paulo":
     "GaleriaImagem/89025/festa-da-firma-confraternizacoes_adecco-232.jpg",
   "que-lembranca-e-melhor-que-uma-foto":
@@ -264,8 +261,7 @@ const paths: Record<string, string> = {
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-14.jpg",
   "sorriso-no-retrato-corporativo-quando-sorrir-e-quando-nao":
     "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0002.JPG",
-  "upseller-nexus-2026-mercado-pago-hall":
-    "GaleriaImagem/66941/eventos-corporativos_dasa-107.jpg",
+  "upseller-nexus-2026-mercado-pago-hall": "GaleriaImagem/66941/eventos-corporativos_dasa-107.jpg",
   "video-institucional-quanto-custa-e-o-que-inclui":
     "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-62.jpg",
 };

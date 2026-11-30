@@ -43,33 +43,36 @@ interface Contato {
 
 // ── Helpers ────────────────────────────────────────────────────────
 const STATUS_LABEL: Record<ProspexStatus, string> = {
-  pendente:         "Pendente",
-  email_enviado:    "E-mail enviado",
+  pendente: "Pendente",
+  email_enviado: "E-mail enviado",
   whatsapp_enviado: "WhatsApp enviado",
-  ambos_enviados:   "Ambos enviados",
-  email_aberto:     "Abriu e-mail",
-  respondido:       "Respondeu",
-  agendado:         "Agendado",
-  convertido:       "Convertido",
-  sem_interesse:    "Sem interesse",
+  ambos_enviados: "Ambos enviados",
+  email_aberto: "Abriu e-mail",
+  respondido: "Respondeu",
+  agendado: "Agendado",
+  convertido: "Convertido",
+  sem_interesse: "Sem interesse",
 };
 
 const STATUS_COLOR: Record<ProspexStatus, string> = {
-  pendente:         "bg-zinc-100 text-zinc-600",
-  email_enviado:    "bg-blue-100 text-blue-700",
+  pendente: "bg-zinc-100 text-zinc-600",
+  email_enviado: "bg-blue-100 text-blue-700",
   whatsapp_enviado: "bg-emerald-100 text-emerald-700",
-  ambos_enviados:   "bg-cyan-100 text-cyan-700",
-  email_aberto:     "bg-amber-100 text-amber-700",
-  respondido:       "bg-purple-100 text-purple-700",
-  agendado:         "bg-orange-100 text-orange-700",
-  convertido:       "bg-green-200 text-green-800",
-  sem_interesse:    "bg-zinc-100 text-zinc-400",
+  ambos_enviados: "bg-cyan-100 text-cyan-700",
+  email_aberto: "bg-amber-100 text-amber-700",
+  respondido: "bg-purple-100 text-purple-700",
+  agendado: "bg-orange-100 text-orange-700",
+  convertido: "bg-green-200 text-green-800",
+  sem_interesse: "bg-zinc-100 text-zinc-400",
 };
 
 function fmt(iso: string | null) {
   if (!iso) return "—";
   return new Date(iso).toLocaleString("pt-BR", {
-    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit",
+    day: "2-digit",
+    month: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
   });
 }
 
@@ -84,7 +87,8 @@ function useContatos(filtro: string, busca: string) {
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       let q = (db as any).select("*").order("created_at", { ascending: true });
       if (filtro && filtro !== "todos") q = q.eq("status", filtro);
-      if (busca.trim()) q = q.or(`nome.ilike.%${busca}%,email.ilike.%${busca}%,telefone.ilike.%${busca}%`);
+      if (busca.trim())
+        q = q.or(`nome.ilike.%${busca}%,email.ilike.%${busca}%,telefone.ilike.%${busca}%`);
       const { data, error } = await q;
       if (error) throw error;
       return (data ?? []) as Contato[];
@@ -102,7 +106,9 @@ function useStats() {
       if (error) throw error;
       const rows = (data ?? []) as { status: string }[];
       const counts = {} as Record<string, number>;
-      rows.forEach((r) => { counts[r.status] = (counts[r.status] || 0) + 1; });
+      rows.forEach((r) => {
+        counts[r.status] = (counts[r.status] || 0) + 1;
+      });
       return { total: rows.length, counts };
     },
     refetchInterval: 30_000,
@@ -136,9 +142,7 @@ function Stat({ label, n, pct }: { label: string; n: number; pct?: number }) {
     <div className="rounded-lg border border-zinc-200 bg-white px-4 py-3">
       <p className="text-[10px] text-zinc-400 uppercase tracking-widest">{label}</p>
       <p className="text-2xl font-semibold tabular-nums text-zinc-900">{n}</p>
-      {pct !== undefined && (
-        <p className="text-xs text-zinc-400">{pct.toFixed(0)}%</p>
-      )}
+      {pct !== undefined && <p className="text-xs text-zinc-400">{pct.toFixed(0)}%</p>}
     </div>
   );
 }
@@ -170,10 +174,14 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
           className="text-xs rounded-full border-0 bg-transparent py-0.5 cursor-pointer focus:outline-none focus:ring-1 focus:ring-zinc-300"
         >
           {(Object.keys(STATUS_LABEL) as ProspexStatus[]).map((s) => (
-            <option key={s} value={s}>{STATUS_LABEL[s]}</option>
+            <option key={s} value={s}>
+              {STATUS_LABEL[s]}
+            </option>
           ))}
         </select>
-        <span className={`ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium ${STATUS_COLOR[c.status]}`}>
+        <span
+          className={`ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium ${STATUS_COLOR[c.status]}`}
+        >
           {STATUS_LABEL[c.status]}
         </span>
       </td>
@@ -186,13 +194,17 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
             {c.email_aberto_at ? (
               <div className="text-amber-600">
                 Aberto {fmt(c.email_aberto_at)}
-                {c.email_aberturas > 1 && <span className="ml-1 text-zinc-400">×{c.email_aberturas}</span>}
+                {c.email_aberturas > 1 && (
+                  <span className="ml-1 text-zinc-400">×{c.email_aberturas}</span>
+                )}
               </div>
             ) : (
               <div className="text-zinc-300">Não aberto</div>
             )}
           </>
-        ) : "—"}
+        ) : (
+          "—"
+        )}
       </td>
 
       {/* WhatsApp */}
@@ -204,7 +216,9 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
               <div className="text-purple-600">Respondeu {fmt(c.whatsapp_respondido_at)}</div>
             )}
           </>
-        ) : "—"}
+        ) : (
+          "—"
+        )}
       </td>
 
       {/* Nota */}
@@ -224,16 +238,16 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
 
 // ── Página ─────────────────────────────────────────────────────────
 function ProspexPage() {
-  const [filtro, setFiltro]  = useState("todos");
-  const [busca, setBusca]    = useState("");
+  const [filtro, setFiltro] = useState("todos");
+  const [busca, setBusca] = useState("");
 
   const { data: contatos = [], isLoading } = useContatos(filtro, busca);
   const { data: stats } = useStats();
   const { mutate: atualizar } = useAtualizarStatus();
 
-  const c    = stats?.counts ?? {};
-  const tot  = stats?.total ?? 0;
-  const pct  = (n: number) => tot ? (n / tot) * 100 : 0;
+  const c = stats?.counts ?? {};
+  const tot = stats?.total ?? 0;
+  const pct = (n: number) => (tot ? (n / tot) * 100 : 0);
 
   return (
     <div className="min-h-screen bg-zinc-50">
@@ -252,14 +266,14 @@ function ProspexPage() {
 
         {/* Stats */}
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 mb-7">
-          <Stat label="Total"          n={tot} />
-          <Stat label="Pendentes"      n={c.pendente ?? 0} />
-          <Stat label="E-mail env."    n={c.email_enviado ?? 0} />
-          <Stat label="WA enviado"     n={c.whatsapp_enviado ?? 0} />
+          <Stat label="Total" n={tot} />
+          <Stat label="Pendentes" n={c.pendente ?? 0} />
+          <Stat label="E-mail env." n={c.email_enviado ?? 0} />
+          <Stat label="WA enviado" n={c.whatsapp_enviado ?? 0} />
           <Stat label="Abriram e-mail" n={c.email_aberto ?? 0} pct={pct(c.email_aberto ?? 0)} />
-          <Stat label="Responderam"    n={c.respondido ?? 0} />
-          <Stat label="Agendados"      n={c.agendado ?? 0} />
-          <Stat label="Convertidos"    n={c.convertido ?? 0} pct={pct(c.convertido ?? 0)} />
+          <Stat label="Responderam" n={c.respondido ?? 0} />
+          <Stat label="Agendados" n={c.agendado ?? 0} />
+          <Stat label="Convertidos" n={c.convertido ?? 0} pct={pct(c.convertido ?? 0)} />
         </div>
 
         {/* Filtros */}
@@ -277,7 +291,9 @@ function ProspexPage() {
           >
             <option value="todos">Todos os status</option>
             {(Object.keys(STATUS_LABEL) as ProspexStatus[]).map((s) => (
-              <option key={s} value={s}>{STATUS_LABEL[s]}</option>
+              <option key={s} value={s}>
+                {STATUS_LABEL[s]}
+              </option>
             ))}
           </select>
           <span className="text-sm text-zinc-400 self-center">
@@ -292,7 +308,10 @@ function ProspexPage() {
               <thead className="bg-zinc-50 border-b border-zinc-200">
                 <tr>
                   {["Nome", "Contato", "Status", "E-mail", "WhatsApp", "Nota"].map((h) => (
-                    <th key={h} className="py-2.5 px-3 text-left text-[11px] font-medium text-zinc-400 uppercase tracking-wide">
+                    <th
+                      key={h}
+                      className="py-2.5 px-3 text-left text-[11px] font-medium text-zinc-400 uppercase tracking-wide"
+                    >
                       {h}
                     </th>
                   ))}

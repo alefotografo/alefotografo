@@ -216,7 +216,7 @@ export const postBridges: Record<string, PostBridge> = {
     ],
   },
   // Lote 1 do calendário editorial (publicação programada: 22 a 26/11/2026)
-"5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
+  "5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
     paragraphs: [
       [
         "Corrigir os cinco erros é metade do caminho; a outra metade é a foto nascer certa, com enquadramento, luz e direção pensados para o LinkedIn. É isso que fazemos no ensaio de ",
@@ -247,7 +247,10 @@ export const postBridges: Record<string, PostBridge> = {
     paragraphs: [
       [
         "Spot bom é o que tem luz certa no horário certo — e isso se planeja antes do dia da sessão. Nos ",
-        { to: "/fotografo-corporativo/fotografia-corporativa-em-sao-paulo", label: "ensaios corporativos em São Paulo" },
+        {
+          to: "/fotografo-corporativo/fotografia-corporativa-em-sao-paulo",
+          label: "ensaios corporativos em São Paulo",
+        },
         " que produzimos, roteiro de locação e horário de luz fazem parte do planejamento junto com a escolha do figurino.",
       ],
     ],
@@ -267,7 +270,10 @@ export const postBridges: Record<string, PostBridge> = {
     paragraphs: [
       [
         "Se a pergunta é o que o convidado tira de verdade do evento, vale ler também: ",
-        { to: "/blog/que-lembranca-e-melhor-que-uma-foto/", label: "Que lembrança é melhor que uma foto?" },
+        {
+          to: "/blog/que-lembranca-e-melhor-que-uma-foto/",
+          label: "Que lembrança é melhor que uma foto?",
+        },
         " — a diferença entre a foto que fica na galeria e a que vai para a geladeira.",
       ],
     ],
@@ -343,7 +349,10 @@ export const postBridges: Record<string, PostBridge> = {
     paragraphs: [
       [
         "Com a preparação certa, o dia do ensaio vira o momento mais leve da semana. É assim que conduzo o ",
-        { to: "/fotografo-corporativo/ensaio-feminino", label: "ensaio corporativo feminino em São Paulo" },
+        {
+          to: "/fotografo-corporativo/ensaio-feminino",
+          label: "ensaio corporativo feminino em São Paulo",
+        },
         ": direção em cada etapa, do look à entrega.",
       ],
     ],
@@ -527,12 +536,39 @@ export const postBridges: Record<string, PostBridge> = {
         " da sua empresa com fotografia e vídeo do evento, o melhor momento para conversar é antes do cronograma fechar.",
       ],
     ],
-  },  "faz-negocios-10-fazfarma-2026": {
+  },
+  "faz-negocios-10-fazfarma-2026": {
     paragraphs: [
-      ["Uma convenção de rede tem uma janela curta: acontece, emociona e passa. O que fica é o material de comunicação produzido ali — e a experiência de quem entende o timing de um evento corporativo. Se sua empresa vai reunir pessoas em torno de um objetivo, ", { to: "/eventos-corporativos", label: "cobertura de eventos corporativos" }, " é a ponte entre o dia do evento e os resultados que ele precisa gerar depois."],
+      [
+        "Uma convenção de rede tem uma janela curta: acontece, emociona e passa. O que fica é o material de comunicação produzido ali — e a experiência de quem entende o timing de um evento corporativo. Se sua empresa vai reunir pessoas em torno de um objetivo, ",
+        { to: "/eventos-corporativos", label: "cobertura de eventos corporativos" },
+        " é a ponte entre o dia do evento e os resultados que ele precisa gerar depois.",
+      ],
     ],
   },
 
+  "o-que-profissionais-procuram-numa-foto-profissional": {
+    paragraphs: [
+      [
+        "Os dados deste post vêm de quem passou pelo estúdio — e a experiência completa do ensaio, da escolha das fotos à entrega em todos os formatos, é o que fazem as ",
+        { to: "/foto-profissional", label: "sessões de foto profissional" },
+        " que conduzo em São Paulo, no estúdio ou no seu escritório.",
+      ],
+      [
+        "Quando o objetivo é o time inteiro — e não uma pessoa só — o formato é o ",
+        {
+          to: "/fotografo-corporativo/retrato-corporativo",
+          label: "ensaio de retrato corporativo",
+        },
+        ", com padronização de fundo, luz e tratamento para toda a empresa.",
+      ],
+      [
+        "E se o foco for exclusivamente a foto de perfil: a ",
+        { to: "/foto-profissional-para-linkedin", label: "foto profissional para LinkedIn" },
+        " tem sessão curta, direção de expressão e recorte pronto para cada rede.",
+      ],
+    ],
+  },
 };
 
 export function bridgeFor(slug: string): PostBridge | undefined {

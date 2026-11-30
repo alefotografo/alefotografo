@@ -203,6 +203,18 @@ function redirectTrailingSlash(request: Request): Response | undefined {
   const path = url.pathname;
   if (request.method !== "GET" && request.method !== "HEAD") return undefined;
   if (NO_EDGE_CACHE.test(path) || path.startsWith("/_serverFn")) return undefined;
+  // Barra dupla (ex.: // ou /blog//post): normaliza para barra única com 301
+  // (backlog "f" — a home respondia 200 para https://alefotografo.com.br//).
+  if (path.includes("//")) {
+    url.pathname = path.replace(/\/{2,}/g, "/");
+    return new Response(null, {
+      status: 301,
+      headers: {
+        location: url.toString(),
+        "cache-control": "public, max-age=86400",
+      },
+    });
+  }
   if (path === "/" || path.endsWith("/")) return undefined;
   if (/\.[a-zA-Z0-9]{1,5}$/.test(path)) return undefined;
   url.pathname = `${path}/`;

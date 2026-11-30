@@ -16,12 +16,13 @@ import { BlockText } from "@/components/site/BlockText";
 const URL_PATH = "/foto-profissional/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
 
-// MISSÃO-CTR-001 (teste 28 dias a partir de 2026-10-10): title/description com
-// benefício + prazo na frente. Baseline GSC: query "foto profissional" pos 3.92,
-// 64.837 impressões, CTR 0,28%. Rollback: reverter este commit. Não alterar H1.
-const TITLE = "Foto Profissional em SP: Orçamento em 1 Dia Útil";
+// MISSÃO-CTR-001 iteração 2 (teste a partir de 2026-11-30, 28 dias): title/meta
+// com benefício + prazo + palavra de ação, padrão vencedor do GSC 16 meses
+// (29/11/2026). Baselines: query "foto profissional" pos 3.92, 64.837 impressões,
+// CTR 0,28% (itr.1). Rollback: reverter este commit. Não alterar H1.
+const TITLE = "Foto Profissional em SP: Direção + Orçamento em 1 Dia Útil";
 const DESCRIPTION =
-  "Retrato profissional com direção de pose no seu escritório ou locação. Fotos tratadas em até 1 dia útil. 30+ anos de experiência. Peça orçamento pelo WhatsApp.";
+  "Sessão executiva com direção de poses, em estúdio ou escritório. Foto para LinkedIn, site e comunicação corporativa. Orçamento em 1 dia útil.";
 
 const GALLERY_SLUGS = [
   "retrato-corporativo",

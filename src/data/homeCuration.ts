@@ -72,14 +72,13 @@ export const selectedWorks: HomePhoto[] = [
     title: "Eventos e Feiras",
   },
   {
-    src: `${CDN}/130271/fotografia-para-escritorios-de-advocacia_fotografia-profissional-de-advogados-2.jpg`,
-    gallery: "fotografia-para-escritorios-de-advocacia",
+    src: `${CDN}/132060/fotos-profissionais-para-medicos_driuri-tomaz-de-vasconcelos-7.JPG`,
+    gallery: "fotos-profissionais-para-medicos",
     pillar: "retrato",
     orientation: "horizontal",
-    alt: "Fotografia profissional de advogados em escritório de advocacia",
+    alt: "Médico em consulta com paciente, em consultório com vista para a cidade",
     width: 1920,
-    height: 1410,
-    title: "Saúde e Advocacia",
+    height: 1277,
   },
 ];
 

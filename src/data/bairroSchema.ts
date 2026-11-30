@@ -79,7 +79,7 @@ export function bairroServiceGraph(args: {
     "@graph": [
       {
         "@type": "SpeakableSpecification",
-        cssSelector: ["h1", ".bairro-lead", "main p:first-of-type"],
+        cssSelector: ["h1", "[data-answer-block]", ".bairro-lead"],
       },
       {
         "@type": "FAQPage",

@@ -546,6 +546,29 @@ export const postBridges: Record<string, PostBridge> = {
       ],
     ],
   },
+
+  "o-que-profissionais-procuram-numa-foto-profissional": {
+    paragraphs: [
+      [
+        "Os dados deste post vêm de quem passou pelo estúdio — e a experiência completa do ensaio, da escolha das fotos à entrega em todos os formatos, é o que fazem as ",
+        { to: "/foto-profissional", label: "sessões de foto profissional" },
+        " que conduzo em São Paulo, no estúdio ou no seu escritório.",
+      ],
+      [
+        "Quando o objetivo é o time inteiro — e não uma pessoa só — o formato é o ",
+        {
+          to: "/fotografo-corporativo/retrato-corporativo",
+          label: "ensaio de retrato corporativo",
+        },
+        ", com padronização de fundo, luz e tratamento para toda a empresa.",
+      ],
+      [
+        "E se o foco for exclusivamente a foto de perfil: a ",
+        { to: "/foto-profissional-para-linkedin", label: "foto profissional para LinkedIn" },
+        " tem sessão curta, direção de expressão e recorte pronto para cada rede.",
+      ],
+    ],
+  },
 };
 
 export function bridgeFor(slug: string): PostBridge | undefined {

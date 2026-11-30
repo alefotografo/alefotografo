@@ -11,9 +11,12 @@ import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable
 const URL_PATH = "/foto-profissional-para-linkedin/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
 
-const TITLE = "Headshot para LinkedIn em SP | Alexandre Machado";
+// MISSÃO-CTR-003 (teste 28 dias a partir de 2026-11-30): título com benefício +
+// prazo no padrão vencedor do GSC 16 meses (29/11/2026). Meta sem WhatsApp —
+// CTA principal é o formulário. Rollback: reverter este commit. Não alterar H1.
+const TITLE = "Foto para LinkedIn em SP: Orçamento em 1 Dia Útil | Alê";
 const DESCRIPTION =
-  "Eu dirijo postura, olhar e expressão para o seu headshot de LinkedIn em São Paulo. Sessão de 30 minutos, retoque natural e recorte pronto para o perfil. Agende pelo WhatsApp.";
+  "Sessão curta com direção profissional: foto de perfil que passa autoridade antes da primeira reunião. Estúdio em SP ou no seu escritório.";
 
 const pageFaqs: Faq[] = [
   {

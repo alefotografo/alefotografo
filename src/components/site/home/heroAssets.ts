@@ -1,5 +1,6 @@
 // Assets locais do hero da home (src/assets/hero/).
-// Gerados a partir do original do acervo (grupos-3.jpg, 1920x1275) com a MESMA
+// Gerados a partir do original do acervo (grupos-1.jpg, 1920x1539 — jardins do
+// Museu do Ipiranga) com a MESMA
 // pipeline de qualidade do proxy de produção (WebP q74 via weserv) e fallback
 // JPEG (q80, sips). Servidos de /assets/ pelo build do Vite: mesma origem,
 // cache immutable de 1 ano, sem proxy /api/public/img e sem CDN legado no

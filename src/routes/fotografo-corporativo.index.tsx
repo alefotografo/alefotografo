@@ -147,8 +147,8 @@ function PortfolioIndex() {
         <p className="mt-4 text-muted-foreground leading-relaxed">
           A direção de pose e a padronização visual são a parte invisível do serviço. Em um dia de
           produção para 20, 50 ou 100 colaboradores, cada pessoa passa poucos minutos em frente à
-          câmera, mas todas saem com o mesmo padrão de luz, fundo e tratamento — para que o site e
-          o LinkedIn da empresa transmitam organização, e não um acervo de fotos tiradas em anos e
+          câmera, mas todas saem com o mesmo padrão de luz, fundo e tratamento — para que o site e o
+          LinkedIn da empresa transmitam organização, e não um acervo de fotos tiradas em anos e
           estilos diferentes. É esse padrão que faz o visitante do site perceber a empresa como
           sólida antes mesmo de ler uma linha de texto.
         </p>
@@ -234,8 +234,8 @@ function PortfolioIndex() {
           anuais, site institucional e apresentações.{" "}
           <strong className="text-foreground">Fotografia corporativa</strong> é o guarda-chuva:
           inclui os retratos, as fotos de equipe e os ambientes que a empresa usa no dia a dia da
-          comunicação. <strong className="text-foreground">Retrato executivo</strong> é individual
-          e focado: uma pessoa, uma posição, uma mensagem — com direção de pose e iluminação que
+          comunicação. <strong className="text-foreground">Retrato executivo</strong> é individual e
+          focado: uma pessoa, uma posição, uma mensagem — com direção de pose e iluminação que
           transmitem confiança e autoridade. Na prática, a maioria dos projetos combina os três:
           retratos dos diretores, fotos de equipe para o site e imagens do ambiente para as redes.
           Veja exemplos em{" "}
@@ -254,19 +254,24 @@ function PortfolioIndex() {
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Empresas que fotografam uma vez por ano, cada vez com um profissional diferente, acabam
-          com um acervo heterogêneo: luzes diferentes, fundos diferentes, tratamentos diferentes.
-          O banco de imagens corporativo resolve isso: um único padrão visual, renovado em ciclos
+          com um acervo heterogêneo: luzes diferentes, fundos diferentes, tratamentos diferentes. O
+          banco de imagens corporativo resolve isso: um único padrão visual, renovado em ciclos
           planejados, cobrindo retratos da diretoria, fotos de equipe, ambientes, eventos e
-          bastidores. Quando o site, o LinkedIn dos colaboradores, o relatório anual e a apresentação
-          comercial usam o mesmo padrão, a empresa transmite organização em cada ponto de contato —
-          e cada nova foto agrega valor ao acervo em vez de contradizer o que já existe.
+          bastidores. Quando o site, o LinkedIn dos colaboradores, o relatório anual e a
+          apresentação comercial usam o mesmo padrão, a empresa transmite organização em cada ponto
+          de contato — e cada nova foto agrega valor ao acervo em vez de contradizer o que já
+          existe.
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           A montagem pode ser feita de uma vez ou em fases: primeiro a diretoria e as lideranças,
           depois as equipes de atendimento, por último os times internos. Essa escalonamento
           distribui o investimento ao longo do ano e mantém o acervo atualizado — importante em
           empresas com rotatividade, fusões e novas contratações. Veja a página de{" "}
-          <Link to="/fotografo-corporativo/$slug/" params={{ slug: "banco-de-imagens-para-empresas" }} className="text-ember underline">
+          <Link
+            to="/fotografo-corporativo/$slug/"
+            params={{ slug: "banco-de-imagens-para-empresas" }}
+            className="text-ember underline"
+          >
             banco de imagens para empresas
           </Link>{" "}
           para exemplos de acervos construídos em ciclos.
@@ -288,16 +293,16 @@ function PortfolioIndex() {
           imprensa. A foto de equipe ilustra a página "quem somos", o relatório anual e o perfil da
           empresa no LinkedIn. As fotos de ambiente entram no site, nas apresentações comerciais e
           nos materiais de recrutamento. E as imagens de evento alimentam redes sociais, intranet e
-          comunicação interna. Por isso o briefing pergunta onde cada foto será usada: a imagem certa
-          para o canal certo economiza produção e evita retrabalho.
+          comunicação interna. Por isso o briefing pergunta onde cada foto será usada: a imagem
+          certa para o canal certo economiza produção e evita retrabalho.
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Vale planejar o ciclo de uso antes da produção: a mesma sessão de retratos que atualiza o
           site alimenta a assinatura de e-mail da diretoria, o perfil do LinkedIn de cada pessoa
-          fotografada, a proposta comercial da semana seguinte e o release de imprensa do
-          trimestre. Quando o briefing lista todos os canais, os enquadramentos são planejados para
-          servir a todos — incluindo recortes verticais para redes sociais e versões horizontais
-          para capas e banners. Uma única manhã de produção rende material para meses de comunicação.
+          fotografada, a proposta comercial da semana seguinte e o release de imprensa do trimestre.
+          Quando o briefing lista todos os canais, os enquadramentos são planejados para servir a
+          todos — incluindo recortes verticais para redes sociais e versões horizontais para capas e
+          banners. Uma única manhã de produção rende material para meses de comunicação.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
@@ -342,8 +347,8 @@ function PortfolioIndex() {
           Preço de fotografia corporativa: o que compõe o valor
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
-          O valor de um projeto corporativo não é "quantas fotos saem", e sim o que está embutido
-          em cada etapa: o briefing que define uso e escopo, o dia de produção com deslocamento e
+          O valor de um projeto corporativo não é "quantas fotos saem", e sim o que está embutido em
+          cada etapa: o briefing que define uso e escopo, o dia de produção com deslocamento e
           montagem de equipamento, a direção de cada pessoa fotografada, o tratamento individual das
           imagens selecionadas e a entrega organizada com licença de uso. Projetos com muitas
           pessoas diluem o custo fixo de produção — por isso o valor por pessoa cai em contratos de
@@ -360,14 +365,17 @@ function PortfolioIndex() {
           A preparação decide metade do resultado. No dia anterior: durma bem, hidrate a pele e
           separe a roupa já passada — duas opções no máximo, para não perder tempo decidindo. No
           dia: chegue com a roupa escolhida, evite estampas grandes e listras finas (que brigam com
-          a câmera), e prefira tons sólidos. Quem usa óculos pode levar a armação sem lente de
-          grau, se tiver. Para equipes, o ideal é distribuir um guia simples de dress code com
+          a câmera), e prefira tons sólidos. Quem usa óculos pode levar a armação sem lente de grau,
+          se tiver. Para equipes, o ideal é distribuir um guia simples de dress code com
           antecedência —{" "}
           <Link to="/blog/decifrando-o-dress-code-masculino/" className="text-ember underline">
             este guia de dress code masculino
           </Link>{" "}
           e o{" "}
-          <Link to="/blog/ensaio-feminino-corporativo-como-se-preparar-do-inicio-ao-fim/" className="text-ember underline">
+          <Link
+            to="/blog/ensaio-feminino-corporativo-como-se-preparar-do-inicio-ao-fim/"
+            className="text-ember underline"
+          >
             passo a passo do ensaio feminino
           </Link>{" "}
           podem ser encaminhados direto aos participantes. E lembre: direção de pose faz parte do
@@ -384,7 +392,10 @@ function PortfolioIndex() {
           o que separa uma foto que comunica profissionalismo de uma que comunica pressa. Cada um
           desses pontos é evitado com técnica e direção — nenhum exige equipamento exótico, exige
           critério. O post{" "}
-          <Link to="/blog/5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora/" className="text-ember underline">
+          <Link
+            to="/blog/5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora/"
+            className="text-ember underline"
+          >
             5 erros que fazem sua foto parecer amadora
           </Link>{" "}
           detalha cada um com exemplos práticos.
@@ -412,9 +423,8 @@ function PortfolioIndex() {
           transmitam acolhimento sem perder o técnico. Indústrias e operadores logísticos exigem
           produção em campo, com EPI e segurança do trabalho respeitados. Restaurantes e marcas de
           alimentação vivem de fotografia de produto e ambiente. Escolas e instituições de ensino
-          documentam gerações de alunos. O portfólio abaixo está organizado por essas
-          especialidades — cada galeria mostra trabalhos reais do segmento, com a quantidade de
-          fotos do acervo.
+          documentam gerações de alunos. O portfólio abaixo está organizado por essas especialidades
+          — cada galeria mostra trabalhos reais do segmento, com a quantidade de fotos do acervo.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
@@ -424,14 +434,20 @@ function PortfolioIndex() {
           A escala do projeto muda a operação, não o padrão visual. Um retrato individual para o
           LinkedIn é conduzido em 30 minutos. Uma equipe de 50 pessoas é organizada em blocos de 15
           a 20 minutos por colaborador, com cenário montado uma única vez. Um evento corporativo de
-          grande porte pode contar com equipe de fotógrafos trabalhando em ambientes simultâneos.
-          Em todos os casos, o processo é o mesmo: briefing, produção com direção, tratamento e
-          entrega formalizada. Para entender como padronizar o acervo da sua equipe, vale ler{" "}
-          <Link to="/blog/por-que-padronizar-as-fotos-da-sua-equipe/" className="text-ember underline">
+          grande porte pode contar com equipe de fotógrafos trabalhando em ambientes simultâneos. Em
+          todos os casos, o processo é o mesmo: briefing, produção com direção, tratamento e entrega
+          formalizada. Para entender como padronizar o acervo da sua equipe, vale ler{" "}
+          <Link
+            to="/blog/por-que-padronizar-as-fotos-da-sua-equipe/"
+            className="text-ember underline"
+          >
             por que padronizar as fotos da equipe
           </Link>{" "}
           e{" "}
-          <Link to="/blog/ensaio-corporativo-externo-ou-em-estudio/" className="text-ember underline">
+          <Link
+            to="/blog/ensaio-corporativo-externo-ou-em-estudio/"
+            className="text-ember underline"
+          >
             ensaio corporativo: externo ou em estúdio
           </Link>
           .
@@ -443,11 +459,11 @@ function PortfolioIndex() {
         <p className="mt-4 text-muted-foreground leading-relaxed">
           O pedido mais frequente em fotografia corporativa é o retrato para LinkedIn — e ele tem
           regras próprias. A foto de perfil do LinkedIn aparece pequena (quase um selo), então o
-          rosto precisa ocupar a maior parte do enquadramento, com fundo limpo e contraste suficiente
-          para ser reconhecido em um feed. A foto de capa, maior e horizontal, é onde dá para mostrar
-          contexto: o escritório, a cidade, o time. Para executivos e profissionais de vendas, o
-          retrato do LinkedIn é o primeiro contato do cliente — ele abre ou fecha a conversa antes do
-          primeiro texto.
+          rosto precisa ocupar a maior parte do enquadramento, com fundo limpo e contraste
+          suficiente para ser reconhecido em um feed. A foto de capa, maior e horizontal, é onde dá
+          para mostrar contexto: o escritório, a cidade, o time. Para executivos e profissionais de
+          vendas, o retrato do LinkedIn é o primeiro contato do cliente — ele abre ou fecha a
+          conversa antes do primeiro texto.
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Um detalhe prático: o LinkedIn exibe a foto de perfil em círculo e em miniaturas pequenas
@@ -483,12 +499,11 @@ function PortfolioIndex() {
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Todas as fotos são entregues em galeria privada online, organizada por pessoa, por
-          departamento ou por tema — o formato depende do projeto. Cada imagem sai em dois
-          arquivos: alta resolução (para impressão, imprensa e materiais gráficos) e versão
-          otimizada para web e redes sociais (peso reduzido sem perda visível). A galeria fica
-          disponível para a empresa baixar e distribuir internamente, e o prazo de entrega está no
-          contrato: retratos em geral no mesmo dia, projetos maiores em até 1 dia útil após a
-          produção.
+          departamento ou por tema — o formato depende do projeto. Cada imagem sai em dois arquivos:
+          alta resolução (para impressão, imprensa e materiais gráficos) e versão otimizada para web
+          e redes sociais (peso reduzido sem perda visível). A galeria fica disponível para a
+          empresa baixar e distribuir internamente, e o prazo de entrega está no contrato: retratos
+          em geral no mesmo dia, projetos maiores em até 1 dia útil após a produção.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
@@ -513,8 +528,8 @@ function PortfolioIndex() {
             percebe que houve retoque.
           </li>
           <li>
-            <strong className="text-foreground">Cessão de direitos de uso</strong> — o documento
-            que autoriza a empresa a publicar as fotos nos canais combinados.
+            <strong className="text-foreground">Cessão de direitos de uso</strong> — o documento que
+            autoriza a empresa a publicar as fotos nos canais combinados.
           </li>
           <li>
             <strong className="text-foreground">Estúdio móvel</strong> — a estrutura de luz e fundo
@@ -536,15 +551,22 @@ function PortfolioIndex() {
           <Link to="/foto-profissional/" className="text-ember underline">
             foto profissional em São Paulo
           </Link>
-          . <strong className="text-foreground">"Nosso site está com fotos antigas e cada uma de um
-          jeito"</strong> → projeto de padronização com estúdio móvel no escritório.{" "}
+          .{" "}
+          <strong className="text-foreground">
+            "Nosso site está com fotos antigas e cada uma de um jeito"
+          </strong>{" "}
+          → projeto de padronização com estúdio móvel no escritório.{" "}
           <strong className="text-foreground">"Vamos fazer a festa de fim de ano"</strong> →
           cobertura de evento, com ou sem fotolembrança.{" "}
-          <strong className="text-foreground">"Somos uma indústria e precisamos de foto de
-          operação"</strong> → produção em campo com segurança.{" "}
-          <strong className="text-foreground">"Somos uma clínica e precisamos transmitir
-          confiança"</strong> → fotografia para clínicas, com retratos da equipe e ambientes. Se o
-          seu objetivo não está na lista, o briefing resolve em uma conversa curta.
+          <strong className="text-foreground">
+            "Somos uma indústria e precisamos de foto de operação"
+          </strong>{" "}
+          → produção em campo com segurança.{" "}
+          <strong className="text-foreground">
+            "Somos uma clínica e precisamos transmitir confiança"
+          </strong>{" "}
+          → fotografia para clínicas, com retratos da equipe e ambientes. Se o seu objetivo não está
+          na lista, o briefing resolve em uma conversa curta.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
@@ -554,9 +576,9 @@ function PortfolioIndex() {
           Experiência em fotografia corporativa não é um número de marketing — é o que resolve o
           problema que ninguém avisa no briefing. Saber posar uma pessoa tímida em dois minutos.
           Saber que a luz da sala de reunião de determinado prédio da Faria Lima muda às 16h e
-          planejar a sequência das fotos em volta disso. Saber que um evento de 800 pessoas tem
-          três momentos que não podem ser perdidos — e estar posicionado antes de cada um. Três
-          décadas fotografando empresas em São Paulo significam um acervo atravessando gerações de
+          planejar a sequência das fotos em volta disso. Saber que um evento de 800 pessoas tem três
+          momentos que não podem ser perdidos — e estar posicionado antes de cada um. Três décadas
+          fotografando empresas em São Paulo significam um acervo atravessando gerações de
           profissionais: retratos de diretores que hoje são conselheiros, festas de firma que hoje
           são convenções anuais, times que fotografei com dez pessoas e reencontrei com trezentas.
         </p>
@@ -565,8 +587,8 @@ function PortfolioIndex() {
           cada etapa e respeito pelo tempo da empresa. Quem já fotografou milhares de profissionais
           sabe que o dia de produção precisa correr como um cronograma de escritório, não como uma
           sessão criativa aberta — cada minuto de parada de um colaborador é um custo para o RH. A
-          rapidez aliada ao padrão é o que mantém empresas fotografando com o mesmo profissional
-          ano após ano. Conheça a trajetória completa na página{" "}
+          rapidez aliada ao padrão é o que mantém empresas fotografando com o mesmo profissional ano
+          após ano. Conheça a trajetória completa na página{" "}
           <Link to="/quem-e-o-ale/" className="text-ember underline">
             quem é o Alê
           </Link>
@@ -577,58 +599,76 @@ function PortfolioIndex() {
           O que muda quando a empresa investe em fotografia profissional
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
-          A diferença aparece primeiro no site institucional: a página "quem somos" deixa de ser
-          uma fileira de retratos heterogêneos e passa a ser um conjunto coeso, com o mesmo fundo,
-          a mesma luz e o mesmo tratamento. Depois ela aparece no LinkedIn: quando todos os
+          A diferença aparece primeiro no site institucional: a página "quem somos" deixa de ser uma
+          fileira de retratos heterogêneos e passa a ser um conjunto coeso, com o mesmo fundo, a
+          mesma luz e o mesmo tratamento. Depois ela aparece no LinkedIn: quando todos os
           colaboradores da empresa usam fotos do mesmo padrão, o perfil de cada um reforça a marca
-          em vez de competir com ela. Depois nos materiais comerciais: propostas e apresentações
-          com fotos reais da equipe fecham mais conversas do que as mesmas fotos de banco de
-          imagens que os concorrentes também usam. E por fim na rotina do RH: campanhas de
-          recrutamento, comunicação interna e eventos passam a ter imagem própria sempre à mão, sem
-          correr atrás de foto no último minuto.
+          em vez de competir com ela. Depois nos materiais comerciais: propostas e apresentações com
+          fotos reais da equipe fecham mais conversas do que as mesmas fotos de banco de imagens que
+          os concorrentes também usam. E por fim na rotina do RH: campanhas de recrutamento,
+          comunicação interna e eventos passam a ter imagem própria sempre à mão, sem correr atrás
+          de foto no último minuto.
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           O investimento tem vida útil longa: um acervo corporativo bem produzido dura de dois a
           três anos antes de precisar de atualização — e a atualização, quando vem, é incremental
           (só as novas contratações e os novos cenários), não uma reforma completa. Comparado com
-          qualquer outra linha do orçamento de marketing — mídia paga, que some quando o investimento
-          para, ou evento, que dura uma noite — a fotografia corporativa é o ativo que continua
-          rendendo todos os dias, em todos os canais, sem custo recorrente.
+          qualquer outra linha do orçamento de marketing — mídia paga, que some quando o
+          investimento para, ou evento, que dura uma noite — a fotografia corporativa é o ativo que
+          continua rendendo todos os dias, em todos os canais, sem custo recorrente.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
           Como pedir orçamento (e o que responder em 1 dia útil)
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
-          O orçamento de fotografia corporativa não é tabela de preço — é proposta construída sobre o
-          seu briefing. O caminho mais curto: envie pelo WhatsApp (1) o que precisa fotografar
-          (retratos, equipe, evento, ambiente), (2) quantas pessoas ou quantas horas de evento,
-          (3) onde acontece — endereço ou bairro — e (4) quando, com a data ideal e a data limite.
-          Com esses quatro pontos, a proposta chega em até 1 dia útil, com escopo detalhado: o que
-          está incluído, o que é entregue, em quanto tempo e por quanto. Sem surpresa depois: o
-          valor fechado é o valor cobrado.
+          O orçamento de fotografia corporativa não é tabela de preço — é proposta construída sobre
+          o seu briefing. O caminho mais curto: envie pelo WhatsApp (1) o que precisa fotografar
+          (retratos, equipe, evento, ambiente), (2) quantas pessoas ou quantas horas de evento, (3)
+          onde acontece — endereço ou bairro — e (4) quando, com a data ideal e a data limite. Com
+          esses quatro pontos, a proposta chega em até 1 dia útil, com escopo detalhado: o que está
+          incluído, o que é entregue, em quanto tempo e por quanto. Sem surpresa depois: o valor
+          fechado é o valor cobrado.
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
           Checklist do dia da sessão para equipes
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
-          Para o RH ou marketing que organiza o dia de fotos da equipe, este é o checklist que
-          faz a produção correr sem fricção:
+          Para o RH ou marketing que organiza o dia de fotos da equipe, este é o checklist que faz a
+          produção correr sem fricção:
         </p>
         <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground leading-relaxed">
-          <li>Reserve uma sala ou área livre de trânsito (2m x 3m já permitem a montagem do estúdio móvel);</li>
-          <li>Envie o guia de looks aos participantes com 2 dias de antecedência — tons sólidos, roupa passada, sem estampa grande;</li>
-          <li>Organize a ordem das pessoas por disponibilidade, não por hierarquia: quem tem reunião marcada passa no horário dele;</li>
-          <li>Avise os participantes de que a direção de pose faz parte do serviço — ninguém precisa saber posar;</li>
+          <li>
+            Reserve uma sala ou área livre de trânsito (2m x 3m já permitem a montagem do estúdio
+            móvel);
+          </li>
+          <li>
+            Envie o guia de looks aos participantes com 2 dias de antecedência — tons sólidos, roupa
+            passada, sem estampa grande;
+          </li>
+          <li>
+            Organize a ordem das pessoas por disponibilidade, não por hierarquia: quem tem reunião
+            marcada passa no horário dele;
+          </li>
+          <li>
+            Avise os participantes de que a direção de pose faz parte do serviço — ninguém precisa
+            saber posar;
+          </li>
           <li>Defina quem recebe e distribui a galeria depois da entrega (comunicação ou RH);</li>
-          <li>Em caso de evento, alinhe com a produção do espaço os horários de montagem e desmontação do set.</li>
+          <li>
+            Em caso de evento, alinhe com a produção do espaço os horários de montagem e desmontação
+            do set.
+          </li>
         </ul>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Com esses pontos resolvidos, uma equipe de 30 pessoas fotografa em uma manhã — cada
-          colaborador perde menos de 20 minutos do expediente. O checklist completo, com detalhes
-          de look e cuidados pessoais, está no post{" "}
-          <Link to="/blog/o-que-levar-para-o-dia-do-ensaio-corporativo/" className="text-ember underline">
+          colaborador perde menos de 20 minutos do expediente. O checklist completo, com detalhes de
+          look e cuidados pessoais, está no post{" "}
+          <Link
+            to="/blog/o-que-levar-para-o-dia-do-ensaio-corporativo/"
+            className="text-ember underline"
+          >
             o que levar para o dia do ensaio corporativo
           </Link>
           .
@@ -639,15 +679,17 @@ function PortfolioIndex() {
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Se a sua empresa nunca contratou um fotógrafo corporativo, estas são as dúvidas que todos
-          têm — e as respostas diretas. <strong className="text-foreground">"Vai atrapalhar o
-          expediente?"</strong> Não: o estúdio móvel monta no escritório e cada pessoa passa poucos
-          minutos. <strong className="text-foreground">"E se alguém não gostar da foto?"</strong> A
-          seleção inclui várias opções por pessoa, e a direção de pose existe justamente para que a
-          foto aprovada seja a que a pessoa gostaria de usar. <strong className="text-foreground">
-          "Precisamos decidir tudo antes?"</strong> Não: o briefing define o essencial (objetivo,
-          data, local) e os detalhes de estilo são conduzidos no dia. <strong className="text-foreground">
-          "Podemos começar pequeno?"</strong> Sim — muitos acervos começam com a diretoria e crescem
-          por ciclos. A porta de entrada pode ser uma única manhã de retratos.
+          têm — e as respostas diretas.{" "}
+          <strong className="text-foreground">"Vai atrapalhar o expediente?"</strong> Não: o estúdio
+          móvel monta no escritório e cada pessoa passa poucos minutos.{" "}
+          <strong className="text-foreground">"E se alguém não gostar da foto?"</strong> A seleção
+          inclui várias opções por pessoa, e a direção de pose existe justamente para que a foto
+          aprovada seja a que a pessoa gostaria de usar.{" "}
+          <strong className="text-foreground">"Precisamos decidir tudo antes?"</strong> Não: o
+          briefing define o essencial (objetivo, data, local) e os detalhes de estilo são conduzidos
+          no dia. <strong className="text-foreground">"Podemos começar pequeno?"</strong> Sim —
+          muitos acervos começam com a diretoria e crescem por ciclos. A porta de entrada pode ser
+          uma única manhã de retratos.
         </p>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Por fim, uma observação que pouca gente faz antes de contratar: fotografia corporativa é
@@ -669,7 +711,11 @@ function PortfolioIndex() {
           enquadramento, a frota alinhada vista de cima, o empreendimento em relação à cidade. As
           imagens aéreas ilustram sites institucionais, apresentações para investidores e materiais
           de venda de operações logísticas e industriais. Veja exemplos na galeria de{" "}
-          <Link to="/fotografo-corporativo/$slug/" params={{ slug: "fotos-aereas" }} className="text-ember underline">
+          <Link
+            to="/fotografo-corporativo/$slug/"
+            params={{ slug: "fotos-aereas" }}
+            className="text-ember underline"
+          >
             fotos aéreas
           </Link>
           .
@@ -691,19 +737,31 @@ function PortfolioIndex() {
         <p className="mt-4 text-muted-foreground leading-relaxed">
           O atendimento cobre toda a cidade de São Paulo e Grande SP, com produção frequente nos
           eixos corporativos da cidade — Faria Lima, Itaim Bibi, Vila Olímpia, Avenida Paulista,
-          Jardins, Moema, Brooklin, Berrini — e deslocamento para unidades no ABC, Osasco, Barueri
-          e região. Para empresas com várias unidades, o estúdio móvel monta o mesmo cenário em
-          cada endereço, em dias diferentes, mantendo o padrão visual unificado entre sedes. Para
+          Jardins, Moema, Brooklin, Berrini — e deslocamento para unidades no ABC, Osasco, Barueri e
+          região. Para empresas com várias unidades, o estúdio móvel monta o mesmo cenário em cada
+          endereço, em dias diferentes, mantendo o padrão visual unificado entre sedes. Para
           encontrar o trabalho por especialidade, explore as páginas de{" "}
-          <Link to="/fotografo-corporativo/$slug/" params={{ slug: "fotografo-de-eventos-corporativos" }} className="text-ember underline">
+          <Link
+            to="/fotografo-corporativo/$slug/"
+            params={{ slug: "fotografo-de-eventos-corporativos" }}
+            className="text-ember underline"
+          >
             eventos corporativos
           </Link>
           ,{" "}
-          <Link to="/fotografo-corporativo/$slug/" params={{ slug: "retrato-corporativo" }} className="text-ember underline">
+          <Link
+            to="/fotografo-corporativo/$slug/"
+            params={{ slug: "retrato-corporativo" }}
+            className="text-ember underline"
+          >
             retrato corporativo
           </Link>{" "}
           e{" "}
-          <Link to="/fotografo-corporativo/$slug/" params={{ slug: "banco-de-imagens-para-empresas" }} className="text-ember underline">
+          <Link
+            to="/fotografo-corporativo/$slug/"
+            params={{ slug: "banco-de-imagens-para-empresas" }}
+            className="text-ember underline"
+          >
             banco de imagens para empresas
           </Link>{" "}
           no portfólio abaixo.

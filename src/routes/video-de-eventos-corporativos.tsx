@@ -266,10 +266,7 @@ function VideoEventosCorporativos() {
       </section>
 
       {/* Entregas */}
-      <section
-        className="border-b border-border bg-surface"
-        aria-labelledby="entregas"
-      >
+      <section className="border-b border-border bg-surface" aria-labelledby="entregas">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
           <h2
             id="entregas"

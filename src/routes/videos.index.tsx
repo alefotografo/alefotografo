@@ -49,6 +49,7 @@ export const Route = createFileRoute("/videos/")({
       description:
         "Produção de vídeos corporativos em São Paulo para empresas: institucional, eventos, treinamento e comunicação interna, com roteiro, captação e edição.",
       path: "/videos/",
+      type: "article",
     }),
     links: [
       { rel: "canonical", href: "https://alefotografo.com.br/videos/" },

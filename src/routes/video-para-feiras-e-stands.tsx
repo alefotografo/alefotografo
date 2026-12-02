@@ -68,6 +68,25 @@ const CASES: { slug: string; label: string; tipo: string }[] = [
   },
 ];
 
+const ENTREGAS: { h: string; p: string }[] = [
+  {
+    h: "Vídeo da participação na feira",
+    p: "O resumo da feira em cenas: o stand, o movimento de público, as conversas de negócio e os bastidores, contados em poucos minutos.",
+  },
+  {
+    h: "Cortes para Stories e Reels",
+    p: "Versões verticais gravadas durante os dias de feira, prontas para alimentar as redes da marca ainda durante o evento.",
+  },
+  {
+    h: "Material para a próxima edição",
+    p: "O vídeo da feira vira prova social: divulgação da participação, cases para o site e argumento para patrocinar a próxima edição.",
+  },
+  {
+    h: "Foto + vídeo no mesmo planejamento",
+    p: "Stand, equipe e produtos registrados em foto e vídeo com um único briefing — como na cobertura da Febrava e da Beauty Fair.",
+  },
+];
+
 const PROCESSO: { h: string; p: string }[] = [
   {
     h: "1. Briefing",
@@ -116,7 +135,7 @@ const FAQS: Faq[] = [
 
 export const Route = createFileRoute("/video-para-feiras-e-stands")({
   head: () => ({
-    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH }),
+    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH, type: "article" }),
     links: [
       { rel: "canonical", href: `${SITE_ORIGIN}${PATH}` },
       { rel: "dns-prefetch", href: "https://i.ytimg.com" },
@@ -238,6 +257,33 @@ function VideoFeirasStands() {
             {APLICACOES.map((a) => (
               <li key={a} className="rounded-sm border border-border bg-surface px-4 py-3 text-sm">
                 {a}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* Entregas */}
+      <section
+        className="border-b border-border bg-surface"
+        aria-labelledby="entregas"
+      >
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2
+            id="entregas"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
+          >
+            O que a cobertura de feira em vídeo entrega
+          </h2>
+          <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
+            A feira dura poucos dias, mas o material trabalha o ano inteiro. O escopo é definido no
+            orçamento e pode incluir as seguintes entregas.
+          </p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {ENTREGAS.map((f) => (
+              <li key={f.h} className="rounded-sm border border-border bg-background px-4 py-4">
+                <h3 className="font-display text-lg font-semibold">{f.h}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{f.p}</p>
               </li>
             ))}
           </ul>

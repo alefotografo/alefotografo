@@ -132,11 +132,19 @@ const FAQS: Faq[] = [
     q: "O material rende versões curtas para redes sociais?",
     a: "Sim. Além da versão principal, a edição pode gerar cortes curtos e verticais para LinkedIn, Instagram e comunicação interna, definidos no escopo antes da produção.",
   },
+  {
+    q: "Qual é o prazo de entrega do vídeo do evento?",
+    a: "O prazo é definido no orçamento, levando em conta a duração do evento, o volume de material captado e a complexidade da edição, e é informado antes do início da produção.",
+  },
+  {
+    q: "Quem detém os direitos de uso do vídeo do evento?",
+    a: "A cessão de uso é definida em contrato antes da produção. Normalmente, a empresa contratante recebe autorização para usar o vídeo nos seus canais — site, redes sociais, apresentações e divulgação de próximas edições — conforme o escopo contratado.",
+  },
 ];
 
 export const Route = createFileRoute("/video-de-eventos-corporativos")({
   head: () => ({
-    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH }),
+    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH, type: "article" }),
     links: [
       { rel: "canonical", href: `${SITE_ORIGIN}${PATH}` },
       { rel: "dns-prefetch", href: "https://i.ytimg.com" },

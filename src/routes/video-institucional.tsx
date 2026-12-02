@@ -138,11 +138,19 @@ const FAQS: Faq[] = [
     q: "A produção pode incluir fotografia corporativa no mesmo projeto?",
     a: "Sim. A mesma produção pode reunir vídeo institucional, retratos profissionais, fotografia de ambientes, equipes e operações, aproveitando a preparação já feita no local.",
   },
+  {
+    q: "Quem detém os direitos de uso do vídeo?",
+    a: "A cessão de uso é definida em contrato antes da produção. Normalmente, a empresa contratante recebe autorização para usar o vídeo nos seus canais — site, redes sociais, apresentações e eventos — conforme o escopo contratado.",
+  },
+  {
+    q: "Quantas rodadas de ajuste estão incluídas na edição?",
+    a: "O escopo de revisões é combinado no orçamento, antes do início da produção, para que o processo de aprovação fique claro para as duas partes.",
+  },
 ];
 
 export const Route = createFileRoute("/video-institucional")({
   head: () => ({
-    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH }),
+    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH, type: "article" }),
     links: [
       { rel: "canonical", href: `${SITE_ORIGIN}${PATH}` },
       { rel: "dns-prefetch", href: "https://i.ytimg.com" },

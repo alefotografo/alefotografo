@@ -39,6 +39,10 @@ const TestimonialsCarousel = lazyAfterInteractive(() =>
   })),
 );
 
+const Concierge = lazyAfterInteractive(() =>
+  import("../components/site/Concierge").then((module) => ({ default: module.Concierge })),
+);
+
 function NotFoundComponent() {
   return (
     <>
@@ -456,6 +460,9 @@ function RootComponent() {
         <Footer />
       </Suspense>
       <WhatsappCta />
+      <Suspense fallback={null}>
+        <Concierge />
+      </Suspense>
       <DeferredAnalytics />
       <Tracking />
     </QueryClientProvider>

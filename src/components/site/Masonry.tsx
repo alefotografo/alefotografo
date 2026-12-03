@@ -7,6 +7,62 @@ import categoryDims from "@/data/categoryImageDims.json";
 // é o que elimina o reflow/tremor quando a imagem conclui o download.
 const GALLERY_DIMS = categoryDims as unknown as Record<string, number[]>;
 
+// Alt específico por foto: deriva um descritor do nome do arquivo
+// ("…_cristalia-latino-farma-convencao-2022-169.jpg" → "cristalia latino farma convencao").
+// Tokens genéricos (fotografo, dsc0123, números de sequência no fim) são
+// descartados; quando não há descritor útil, usa só o título base — nunca o
+// padrão "foto 1", que não descreve nada para SEO nem para leitor de tela.
+const STOP_TOKENS = new Set([
+  "fotografo",
+  "fotografia",
+  "fotos",
+  "foto",
+  "de",
+  "da",
+  "do",
+  "das",
+  "dos",
+  "para",
+  "em",
+  "e",
+  "com",
+  "no",
+  "na",
+  "o",
+  "a",
+  "os",
+  "as",
+  "um",
+  "uma",
+  "ensaio",
+  "alefotografo",
+  "profissional",
+  "profissionais",
+  "corporativo",
+  "corporativa",
+  "corporativos",
+  "corporativas",
+  "sao",
+  "paulo",
+  "sp",
+]);
+const CAMERA_TOKEN = /^(dscn?|img|image|pxl|whatsapp|whats|jpe?g|screenshot|captura)\d*[a-z]*\d*$/i;
+
+function fileDescriptor(src: string): string {
+  const file = src.split("/").pop() ?? "";
+  const base = file.replace(/\.(jpe?g|png|webp)$/i, "");
+  const part = base.includes("_") ? base.slice(base.indexOf("_") + 1) : base;
+  const tokens = part.split("-");
+  while (tokens.length && /^\d+$/.test(tokens[tokens.length - 1]!)) tokens.pop();
+  const clean: string[] = [];
+  for (const t of tokens) {
+    const stem = t.replace(/\d+$/, "");
+    if (!stem || STOP_TOKENS.has(stem) || CAMERA_TOKEN.test(t)) continue;
+    clean.push(t);
+  }
+  return clean.join(" ");
+}
+
 // Todas as figuras são renderizadas de uma vez: com as proporções reais
 // reservadas, o CSS columns balanceia as colunas uma única vez, antes da
 // pintura. A paginação incremental foi removida porque cada lote adicionado
@@ -30,7 +86,14 @@ export function Masonry({ images, alt }: { images: string[]; alt: string | strin
           >
             <SmartImage
               src={src}
-              alt={Array.isArray(alt) ? alt[i] : `${alt} — foto ${i + 1}`}
+              alt={
+                Array.isArray(alt)
+                  ? alt[i]
+                  : (() => {
+                      const d = fileDescriptor(src);
+                      return d ? `${alt} — ${d}` : alt;
+                    })()
+              }
               priority={i === 0}
               baseWidth={768}
               placeholderRatio={d && d.length >= 2 ? `${d[0]} / ${d[1]}` : "4 / 3"}

@@ -16,7 +16,7 @@ const CDN = "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.c
 
 const paths: Record<string, string> = {
   "o-que-vestir-sessao-de-fotos-corporativa":
-    "GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+    "GaleriaImagem/66874/retrato-corporativo_murilo-e-francisco-adv-8.jpg",
   "retrato-posado-ou-fotografia-documental":
     "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0004.JPG",
   "manual-de-uso-de-imagem-corporativa":
@@ -26,11 +26,11 @@ const paths: Record<string, string> = {
   "fotografia-integracao-pos-fusao-aquisicao":
     "GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-1.jpg",
   "digitalizacao-restauracao-acervo-historico-empresa":
-    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-224.jpg",
+    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-113.jpg",
   "fotografia-entrega-no-cliente-antes-e-depois": "GaleriaImagem/66655/industrial_dsc7266.jpg",
-  "fotografia-processo-tecnico-metodo": "GaleriaImagem/66655/industrial_vrantec.jpg",
+  "fotografia-processo-tecnico-metodo": "GaleriaImagem/66655/industrial_foto1.jpg",
   "como-medir-retorno-fotografia-corporativa":
-    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-21.jpg",
+    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-494.jpg",
   "onde-publicar-suas-fotos-pontos-de-contato":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-349.jpg",
   "fotografia-ambientes-com-clientes-privacidade-lgpd":
@@ -57,23 +57,23 @@ const paths: Record<string, string> = {
   "registro-fotografico-periodico-de-obra":
     "GaleriaImagem/130742/fotografias-de-empreendimentos-imobiliarios_captura-de-tela-2023-06-07-135716.png",
   "portfolio-visual-projetos-entregues-concorrencias":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-29.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-20.jpg",
   "fotografia-produtos-digitais-software-mockup":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-332.jpg",
   "fotografia-conceitual-corporativa-abstrato":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-306.jpg",
   "fotografia-materiais-integracao-onboarding":
-    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-317.jpg",
+    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-11.jpg",
   "fotografia-um-dia-na-vida-recrutamento":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-294.jpg",
   "fotografia-golden-hour-noturna-corporativa":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-28.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-19.jpg",
   "foto-e-video-juntos-producao-integrada":
     "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-118.jpg",
   "fotografia-visita-tecnica-clientes-planta":
     "GaleriaImagem/66655/industrial_fotografo-industrial.jpg",
   "30-anos-fotografia-corporativa-licoes":
-    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-135.jpg",
+    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-597.jpg",
   "fotografia-inauguracao-marcos-empresa":
     "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
   "variedade-visual-redes-sociais-corporativas":
@@ -81,33 +81,33 @@ const paths: Record<string, string> = {
   "fotografia-convencao-de-vendas":
     "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-274.jpg",
   "luz-escritorio-fotos-internas-corporativas":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-27.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-17.jpg",
   "fotografia-treinamentos-workshops-corporativos":
     "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-248.jpg",
   "fotografo-pontual-ou-parceiro-continuo":
-    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-150.jpg",
+    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-218.jpg",
   "fotografia-premiacoes-cerimonias-corporativas":
     "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-236.jpg",
   "tour-virtual-360-fotografia-imersiva":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-26.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-16.jpg",
   "fotografia-acoes-sociais-esg-impacto":
     "GaleriaImagem/66838/editorial_fotos-editoriais-escola-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-24.jpg",
   "fotos-google-perfil-empresa-conversao":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-25.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-13.jpg",
   "fotografia-estande-feiras-eventos-setor":
     "GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
   "fotografia-embalagem-packaging-marca":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-289.jpg",
   "enquadramento-multiplos-formatos-redes-sociais":
-    "GaleriaImagem/132797/pacote-influencer_influencer-feminina-vertical.jpg",
+    "GaleriaImagem/132797/pacote-influencer_era-digital-233.jpg",
   "fotografia-palestrantes-speakers-corporativos":
-    "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-213.jpg",
+    "GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-171.jpg",
   "fotografia-press-kit-assessoria-imprensa":
-    "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0046.jpg",
+    "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0015.JPG",
   "apresentacao-comercial-imagem-material-vendas":
     "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-7.jpg",
   "retrato-executivo-lideranca-feminina":
-    "GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-70.JPG",
+    "GaleriaImagem/66874/retrato-corporativo_siliane-costa-29.JPG",
   "vagas-poucos-candidatos-qualificados-imagem":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-279.jpg",
   "fotografia-conselho-administracao-board":
@@ -117,9 +117,9 @@ const paths: Record<string, string> = {
   "fotografia-coworking-espacos-compartilhados":
     "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-24.jpg",
   "imagem-do-ceo-ativo-da-empresa":
-    "GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_paulo-henrique-gomes-camara-8.jpg",
+    "GaleriaImagem/90047/fotografo-de-retratos-corporativos_yuri-71.jpg",
   "fotografia-franquias-padronizacao-imagem":
-    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-23.jpg",
+    "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-9.jpg",
   "fotografia-casos-de-sucesso-depoimentos":
     "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0045.jpg",
   "fotografia-cooperativas-associacoes":
@@ -133,7 +133,7 @@ const paths: Record<string, string> = {
   "fotografia-laboratorios-industria-farmaceutica":
     "GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-63.JPG",
   "com-que-frequencia-atualizar-fotos-da-empresa":
-    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-267.jpg",
+    "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-34.jpg",
   "fotografia-varejo-redes-de-lojas":
     "GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-22.jpg",
   "fotografia-despesa-ou-investimento-orcamento":
@@ -145,7 +145,7 @@ const paths: Record<string, string> = {
   "fotografia-energia-infraestrutura-usinas": "GaleriaImagem/66655/industrial_foto3.jpg",
   "storytelling-visual-fotografia-corporativa":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-260.jpg",
-  "fotografia-agronegocio-corporativo": "GaleriaImagem/66655/industrial_foto2.jpg",
+  "fotografia-agronegocio-corporativo": "GaleriaImagem/66655/industrial_foto-maquina-industrail-bekum-extrusora.jpg",
   "fotografia-logistica-centros-distribuicao":
     "GaleriaImagem/124025/fotografia-de-logistica_fotografo-de-logistica-1.jpg",
   "calendario-producao-fotografica-anual":
@@ -155,7 +155,7 @@ const paths: Record<string, string> = {
   "organizacao-acervo-fotografico-corporativo":
     "GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-241.jpg",
   "fotografia-bancos-fintechs-instituicoes-financeiras":
-    "GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_gustavo-pereira-13.jpg",
+    "GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-30.jpg",
   "selecao-aprovacao-fotos-corporativas":
     "GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0044.jpg",
   "fotografia-startups-empresas-tecnologia":
@@ -165,15 +165,15 @@ const paths: Record<string, string> = {
   "fotografia-consultorias-auditorias":
     "GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
   "como-preparar-empresa-sessao-fotos-corporativa":
-    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-275.jpg",
+    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-222.jpg",
   "fotografia-escritorios-advocacia":
     "GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-de-advogados-4.jpg",
   "fotografo-interno-ou-profissional-contratado":
     "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-380.jpg",
   "como-comparar-orcamentos-fotografia-corporativa":
-    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-454.jpg",
+    "GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-259.jpg",
   "retrato-ambientado-executivo-contexto":
-    "GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-104.JPG",
+    "GaleriaImagem/66874/retrato-corporativo_siliane-costa-22.JPG",
   "case-ativa-logistica-fotografia-video":
     "GaleriaImagem/124025/fotografia-de-logistica_fotografo-de-logistica-9.jpg",
   "fotografia-para-transportadoras":

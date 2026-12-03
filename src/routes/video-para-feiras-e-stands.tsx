@@ -314,8 +314,9 @@ function VideoFeirasStands() {
               return (
                 <li key={c.slug}>
                   <Link
-                    to="/videos/$slug/"
-                    params={{ slug: c.slug }}
+                    to="/videos/"
+                    search={{ categoria: "feiras" }}
+                    hash={`v-${c.slug}`}
                     preload="intent"
                     className="group block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
                     aria-label={`Assistir: ${video.title}`}
@@ -338,6 +339,14 @@ function VideoFeirasStands() {
                           className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-100"
                         />
                       )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <span className="rounded-full bg-ember/90 p-4 text-accent-foreground shadow-lg transition-transform group-hover:scale-110">
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M8 5v14l11-7z" />
+                          </svg>
+                        </span>
+                      </div>
                     </div>
                     <div className="p-5">
                       <p className="text-xs uppercase tracking-[0.18em] text-ember">{c.tipo}</p>
@@ -352,6 +361,7 @@ function VideoFeirasStands() {
           </ul>
           <Link
             to="/videos/"
+            search={{ categoria: "feiras" }}
             className="mt-8 inline-flex text-sm text-muted-foreground hover:text-foreground"
           >
             Ver todas as produções de vídeo corporativo →

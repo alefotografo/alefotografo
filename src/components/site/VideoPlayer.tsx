@@ -1,14 +1,24 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { videoThumb, ytFallback } from "@/lib/videoThumb";
 import type { Video } from "@/data/catalog";
 
-type Props = { video: Pick<Video, "title" | "youtube" | "vimeo"> };
+type Props = {
+  video: Pick<Video, "title" | "youtube" | "vimeo">;
+  /** Pula a fachada e já renderiza o player embedado (deep-link #v-<slug>). */
+  auto?: boolean;
+  /** sm (mqdefault, ~10KB) para grids; lg (hqdefault) para destaque. */
+  size?: "sm" | "lg";
+};
 
 // Facade: mostra somente a capa + botão Play até o usuário clicar.
 // Evita carregar ~1-2MB de scripts do YouTube/Vimeo no load inicial.
-export function VideoPlayer({ video }: Props) {
-  const [active, setActive] = useState(false);
-  const thumb = videoThumb(video, "lg");
+export function VideoPlayer({ video, auto = false, size = "lg" }: Props) {
+  const [active, setActive] = useState(auto);
+  const thumb = videoThumb(video, size);
+
+  useEffect(() => {
+    if (auto) setActive(true);
+  }, [auto]);
 
   if (active) {
     if (video.youtube) {
@@ -59,10 +69,10 @@ export function VideoPlayer({ video }: Props) {
         <img
           src={thumb}
           alt={`Capa do vídeo ${video.title}`}
-          width={1280}
-          height={720}
-          loading="eager"
-          fetchPriority="high"
+          width={size === "sm" ? 320 : 1280}
+          height={size === "sm" ? 180 : 720}
+          loading={size === "sm" ? "lazy" : "eager"}
+          fetchPriority={size === "sm" ? "auto" : "high"}
           decoding="async"
           referrerPolicy="no-referrer"
           onError={(e) => {

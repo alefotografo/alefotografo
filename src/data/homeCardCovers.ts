@@ -1,9 +1,12 @@
+// import do pool no topo (hoisted pelo bundler)
+import { CARD_COVER_POOL } from "@/data/cardCoverPool";
 // Capas dos cards da seção "Soluções" da home — ROTAÇÃO DIÁRIA automática.
 //
-// A rotina agendada (9h) avança cada `pointer` para a próxima foto da galeria
-// de origem (src/data/categoryImages.json) e grava o novo estado neste arquivo,
-// junto num PR diário. Fotos vetadas pelo usuário entram em `skip` e nunca
-// voltam à rotação.
+// A rotação NÃO exige mais rodada de agente: a capa do dia é escolhida em
+// runtime por dayOfYear % pool.length (ver dailyCover abaixo e
+// src/data/cardCoverPool.ts). O campo `current`/`pointer` abaixo serve como
+// fallback e como referência da última foto servida. Fotos vetadas pelo
+// usuário saem do pool (cardCoverPool.ts) ou entram em `skip`.
 //
 // ORIENTAÇÃO (regra de UX): os 4 cards usam slots 4:3 em paisagem — a rotina só
 // seleciona fotos horizontais. O filtro usa src/data/categoryImageDims.json
@@ -33,6 +36,22 @@ export interface CardCover {
   orientation: "horizontal";
   /** fotos vetadas pelo usuário — excluídas da rotação */
   skip: string[];
+}
+
+/**
+ * Capa do dia: índice determinístico por dia do ano (fuso de São Paulo).
+ * Zero build, zero commit — a home troca a foto sozinha a cada dia.
+ * O deslocamento por card (índice do array) evita que todos os cards
+ * sincronizem a mesma cadência.
+ */
+export function dailyCover(cover: CardCover): CardCover {
+  const pool = (CARD_COVER_POOL[cover.card] ?? []).filter((u) => !cover.skip.includes(u));
+  if (pool.length === 0) return cover;
+  const now = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+  const start = new Date(now.getFullYear(), 0, 0);
+  const dayOfYear = Math.floor((now.getTime() - start.getTime()) / 86400000);
+  const idx = (dayOfYear + CARD_COVERS.indexOf(cover)) % pool.length;
+  return { ...cover, current: pool[idx] };
 }
 
 export const CARD_COVERS: CardCover[] = [

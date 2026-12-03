@@ -1,10 +1,10 @@
 import { Link } from "@tanstack/react-router";
 import { SmartImage } from "@/components/site/SmartImage";
-import { CARD_COVERS, coverAlt, type CardCover } from "@/data/homeCardCovers";
+import { CARD_COVERS, coverAlt, dailyCover, type CardCover } from "@/data/homeCardCovers";
 
 // Capas dos 4 cards fotográficos vêm da rotação diária (src/data/homeCardCovers.ts):
 // a rotina das 9h avança o ponteiro e grava a nova foto aqui via PR.
-const cover = (card: CardCover["card"]) => CARD_COVERS.find((c) => c.card === card)!;
+const cover = (card: CardCover["card"]) => dailyCover(CARD_COVERS.find((c) => c.card === card)!);
 
 const CARDS = [
   {

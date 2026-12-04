@@ -11,7 +11,7 @@ const ALLOWED_ORIGINS = [
 
 const MODEL = process.env.CONCIERGE_MODEL || "kimi-k3";
 const MAX_HISTORY = 12; // mensagens enviadas ao modelo (6 trocas)
-const MAX_OUTPUT = 560;
+const MAX_OUTPUT = 720;
 const WINDOW_MS = 60_000;
 const MAX_REQ_PER_WINDOW = 12; // por IP, por instância
 

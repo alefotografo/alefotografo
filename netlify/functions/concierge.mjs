@@ -9,7 +9,7 @@ const ALLOWED_ORIGINS = [
   "https://www.alefotografo.com.br",
 ];
 
-const MODEL = process.env.CONCIERGE_MODEL || "kimi-k2-0905-preview";
+const MODEL = process.env.CONCIERGE_MODEL || "kimi-k3";
 const MAX_HISTORY = 12; // mensagens enviadas ao modelo (6 trocas)
 const MAX_OUTPUT = 420;
 const WINDOW_MS = 60_000;
@@ -158,7 +158,6 @@ export default async (req, context) => {
       },
       body: JSON.stringify({
         model: MODEL,
-        temperature: 0.4,
         max_tokens: MAX_OUTPUT,
         messages: [{ role: "system", content: SYSTEM_PROMPT }, ...messages],
       }),

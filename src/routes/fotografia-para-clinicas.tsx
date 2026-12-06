@@ -12,6 +12,7 @@ import { StatsBand } from "@/components/site/StatsBand";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import { BlockText } from "@/components/site/BlockText";
+import { SectionCta } from "@/components/site/SectionCta";
 
 const URL_PATH = "/fotografia-para-clinicas/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
@@ -375,6 +376,8 @@ function FotografiaParaClinicasPage() {
           })}
         </div>
       </section>
+
+      <SectionCta message="Olá Alexandre, quero um orçamento de fotografia para minha clínica. Pode me ajudar?" title="Orçamento para clínicas" />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="font-display text-2xl font-semibold md:text-4xl">Galerias relacionadas</h2>

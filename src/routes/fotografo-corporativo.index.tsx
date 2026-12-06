@@ -757,6 +757,8 @@ function PortfolioIndex() {
         </div>
       </section>
 
+      <ClientsWall />
+
       {/* FAQ visível */}
       <section className="border-t border-border bg-surface">
         <div className="mx-auto max-w-3xl px-5 py-16 md:px-8 md:py-20">

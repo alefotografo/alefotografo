@@ -8,6 +8,7 @@ import { aggregateRatingSchema, reviewSchema } from "@/data/reviews";
 import { waLink } from "@/lib/whatsapp";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
+import { SectionCta } from "@/components/site/SectionCta";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import type { Faq } from "@/lib/faqs";
@@ -284,6 +285,8 @@ function FotoProfissionalPage() {
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <SectionCta message="Olá Alexandre, quero agendar uma sessão de foto profissional. Pode me passar valores e disponibilidade?" title="Agendar sessão de foto profissional" />
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

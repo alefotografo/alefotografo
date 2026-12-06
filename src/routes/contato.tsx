@@ -251,6 +251,8 @@ function Contato() {
                   {site.address.district}, {site.address.locality} — {site.address.region}
                   <br />
                   Atendemos toda a Grande São Paulo e outras regiões do Brasil sob consulta
+                  <br />
+                  CNPJ {site.cnpj} — emissão de nota fiscal
                 </span>
               </li>
               <li className="flex items-start gap-3">

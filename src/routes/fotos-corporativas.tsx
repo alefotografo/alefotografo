@@ -9,6 +9,7 @@ import { FaqList } from "@/components/site/Faq";
 import type { Faq } from "@/lib/faqs";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
+import { SectionCta } from "@/components/site/SectionCta";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import { BlockText } from "@/components/site/BlockText";
@@ -261,6 +262,8 @@ function FotosCorporativasPage() {
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <SectionCta message="Olá Alexandre, quero um orçamento de fotos corporativas para minha empresa. Pode me ajudar?" title="Orçamento para fotos corporativas" />
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

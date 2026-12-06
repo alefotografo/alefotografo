@@ -133,8 +133,13 @@ function buildSystemPrompt(kb) {
 }
 
 function originAllowed(headers) {
+  // Todo POST de browser (mesma origem ou não) envia o header Origin —
+  // é a Fetch spec, não um detalhe do nosso front-end. Sem ele, a
+  // requisição não veio de um navegador chamando o widget: é curl,
+  // script ou bot batendo direto na function para gastar a cota da
+  // Moonshot de graça. Por isso Origin vazio NÃO é mais permitido.
   const o = headers.get("origin") || "";
-  if (!o) return true; // mesmo origem / curl
+  if (!o) return false;
   if (ALLOWED_ORIGINS.some((a) => o === a)) return true;
   // previews netlify.app do próprio site
   return /^https:\/\/[a-z0-9-]+--regal-rugelach-6c3e39\.netlify\.app$/.test(o);

@@ -149,9 +149,7 @@ export const Route = createFileRoute("/quanto-custa")({
 function QuantoCustaPage() {
   return (
     <>
-      <Breadcrumbs
-        items={[{ label: "Início", to: "/" }, { label: "Quanto custa" }]}
-      />
+      <Breadcrumbs items={[{ label: "Início", to: "/" }, { label: "Quanto custa" }]} />
       <section className="border-b border-border">
         <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-ember">
@@ -161,8 +159,8 @@ function QuantoCustaPage() {
             Quanto custa um fotógrafo corporativo em São Paulo?
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Faixas de preço praticadas no mercado paulista em 2026, os fatores que movem o valor
-            e como pedir orçamento fechado sem surpresa — com ou sem a gente.
+            Faixas de preço praticadas no mercado paulista em 2026, os fatores que movem o valor e
+            como pedir orçamento fechado sem surpresa — com ou sem a gente.
           </p>
         </div>
       </section>
@@ -172,9 +170,9 @@ function QuantoCustaPage() {
           data-answer-block
           className="max-w-3xl border-l-2 border-ember pl-5 text-lg font-medium text-foreground md:text-xl"
         >
-          Em São Paulo, uma diária de fotógrafo corporativo custa entre R$ 1.200 e R$ 4.000,
-          hora avulsa entre R$ 350 e R$ 450, e cobertura de eventos e feiras com equipe e vídeo
-          entre R$ 2.290 e R$ 7.400. O valor final depende de escopo, prazo e experiência.
+          Em São Paulo, uma diária de fotógrafo corporativo custa entre R$ 1.200 e R$ 4.000, hora
+          avulsa entre R$ 350 e R$ 450, e cobertura de eventos e feiras com equipe e vídeo entre R$
+          2.290 e R$ 7.400. O valor final depende de escopo, prazo e experiência.
         </p>
         <p className="mt-4 max-w-3xl text-xs text-muted-foreground">
           Faixas compiladas de levantamentos públicos de mercado de novembro/2026 e da prática

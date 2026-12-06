@@ -22,7 +22,7 @@ const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
 // 64.837 impressões, CTR 0,28%. Rollback: reverter este commit. Não alterar H1.
 const TITLE = "Foto Profissional em SP: Orçamento em 1 Dia Útil";
 const DESCRIPTION =
-  "Retrato profissional com direção de pose no seu escritório ou locação. Fotos tratadas em até 1 dia útil. 30+ anos de experiência. Peça orçamento pelo WhatsApp.";
+  "Retrato profissional com direção de pose no seu escritório ou locação. Fotos tratadas em até 1 dia útil. 35+ anos de experiência. Peça orçamento pelo WhatsApp.";
 
 const GALLERY_SLUGS = [
   "retrato-corporativo",
@@ -251,8 +251,8 @@ function FotoProfissionalPage() {
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
             Retratos com direção de pose, luz controlada e enquadramentos prontos para LinkedIn,
-            currículo, site e imprensa. Produção por {site.fullName}, com mais de 30 anos
-            fotografando executivos, médicos, advogados e empresas.
+            currículo, site e imprensa. Produção por {site.fullName}, com 35 anos fotografando
+            executivos, médicos, advogados e empresas.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -278,7 +278,7 @@ function FotoProfissionalPage() {
             </Link>
           </div>
           <p className="mt-6 text-sm text-muted-foreground">
-            30+ anos de experiência · Atendimento em São Paulo · Executivos, médicos, advogados e
+            35+ anos de experiência · Atendimento em São Paulo · Executivos, médicos, advogados e
             empresas
           </p>
         </div>
@@ -286,7 +286,10 @@ function FotoProfissionalPage() {
 
       <StatsBand items={serviceStats()} />
 
-      <SectionCta message="Olá Alexandre, quero agendar uma sessão de foto profissional. Pode me passar valores e disponibilidade?" title="Agendar sessão de foto profissional" />
+      <SectionCta
+        message="Olá Alexandre, quero agendar uma sessão de foto profissional. Pode me passar valores e disponibilidade?"
+        title="Agendar sessão de foto profissional"
+      />
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

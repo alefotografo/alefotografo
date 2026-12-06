@@ -34,8 +34,8 @@ export function ClientsWall() {
           ))}
         </ul>
         <p className="mt-8 text-sm text-muted-foreground">
-          Atendimento com contrato, emissão de nota fiscal e cessão de uso das imagens para os
-          canais da empresa.
+          Atendimento com contrato, nota fiscal e cessão de uso das imagens. CNPJ ativo há 25 anos —
+          a mesma empresa desde 2001.
         </p>
       </div>
     </section>

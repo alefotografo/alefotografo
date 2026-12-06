@@ -377,7 +377,10 @@ function FotografiaParaClinicasPage() {
         </div>
       </section>
 
-      <SectionCta message="Olá Alexandre, quero um orçamento de fotografia para minha clínica. Pode me ajudar?" title="Orçamento para clínicas" />
+      <SectionCta
+        message="Olá Alexandre, quero um orçamento de fotografia para minha clínica. Pode me ajudar?"
+        title="Orçamento para clínicas"
+      />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="font-display text-2xl font-semibold md:text-4xl">Galerias relacionadas</h2>

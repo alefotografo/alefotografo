@@ -134,7 +134,12 @@ export const Route = createFileRoute("/fotografia-de-produto")({
               "@type": "BreadcrumbList",
               itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-                { "@type": "ListItem", position: 2, name: "Serviços", item: `${SITE_ORIGIN}/servicos/` },
+                {
+                  "@type": "ListItem",
+                  position: 2,
+                  name: "Serviços",
+                  item: `${SITE_ORIGIN}/servicos/`,
+                },
                 {
                   "@type": "ListItem",
                   position: 3,
@@ -178,7 +183,7 @@ function FotografiaDeProdutoPage() {
               sizes="100vw"
               className="h-full w-full object-cover opacity-40"
             />
-          : null}
+          ) : null}
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/50" />
         </div>
         <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">

@@ -172,7 +172,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         {
           name: "description",
           content:
-            "Alexandre Machado dirige retratos profissionais e fotografia corporativa em São Paulo: headshots para LinkedIn, fotos de executivos e equipes. Mais de 30 anos de experiência.",
+            "Alexandre Machado dirige retratos profissionais e fotografia corporativa em São Paulo: headshots para LinkedIn, fotos de executivos e equipes. Há 35 anos de experiência.",
         },
       ],
       links: [

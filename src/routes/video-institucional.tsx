@@ -273,10 +273,7 @@ function VideoInstitucional() {
       </section>
 
       {/* Investimento */}
-      <section
-        className="border-b border-border bg-surface"
-        aria-labelledby="investimento"
-      >
+      <section className="border-b border-border bg-surface" aria-labelledby="investimento">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
           <h2
             id="investimento"
@@ -285,8 +282,8 @@ function VideoInstitucional() {
             O que define o investimento em um vídeo institucional
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
-            Não existe valor único: cada produção é orçada a partir do projeto. Estes são os
-            fatores que mais pesam no valor final.
+            Não existe valor único: cada produção é orçada a partir do projeto. Estes são os fatores
+            que mais pesam no valor final.
           </p>
           <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {INVESTIMENTO.map((f) => (
@@ -459,7 +456,7 @@ function VideoInstitucional() {
             Experiência em produções para diferentes segmentos
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
-            São mais de 30 anos produzindo imagem corporativa para empresas de logística, indústria,
+            São 35 anos produzindo imagem corporativa para empresas de logística, indústria,
             química, financeiro e jurídico, entre outros setores. Essa bagagem permite entrar em
             operações, plantas, centros de distribuição e escritórios com agilidade, respeitando
             rotina, segurança e cronograma de cada empresa.

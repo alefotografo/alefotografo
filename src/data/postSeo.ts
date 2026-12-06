@@ -739,7 +739,7 @@ export const postSeo: Record<string, PostSeo> = {
   "fotografia-em-preto-e-branco-como-tirar-fotos-lindas": {
     title: "Fotografia em Preto e Branco: 7 Dicas Práticas",
     description:
-      "Como fazer fotos em preto e branco marcantes: leitura de luz, contraste, textura e conversão sem perder detalhe. Guia prático de um fotógrafo com 30 anos de estrada.",
+      "Como fazer fotos em preto e branco marcantes: leitura de luz, contraste, textura e conversão sem perder detalhe. Guia prático de um fotógrafo com 35 anos de estrada.",
   },
   "como-criar-conteudo-envolvente-para-suas-redes-sociais-a-partir-do-seu-proprio-banco-de-imagens":
     {
@@ -750,7 +750,7 @@ export const postSeo: Record<string, PostSeo> = {
   "case-ativa-logistica-fotografia-video": {
     title: "Case ATIVA Logística: Fotografia e Vídeo Corporativo",
     description:
-      "Case real: fotografia de estrutura e operação e vídeos institucionais produzidos para a ATIVA Logística — CD Itapevi, unidade Barueri e 30 anos.",
+      "Case real: fotografia de estrutura e operação e vídeos institucionais produzidos para a ATIVA Logística — CD Itapevi, unidade Barueri e 35 anos.",
   },
   "fotografia-para-transportadoras": {
     title: "Fotografia para Transportadoras: Frota, Operação e Equipe",
@@ -768,7 +768,7 @@ export const postSeo: Record<string, PostSeo> = {
     // CTR 0,26%). Title editorial congelado; só a description entra no teste.
     // Medir em 28 dias após publicação; rollback = reverter esta linha.
     description:
-      "Veja os 7 erros que prejudicam a foto de perfil do LinkedIn — e a correção de cada um, explicada por um fotógrafo corporativo com 30 anos de experiência.",
+      "Veja os 7 erros que prejudicam a foto de perfil do LinkedIn — e a correção de cada um, explicada por um fotógrafo corporativo com 35 anos de experiência.",
   },
   "headhunter-o-que-e-o-que-faz-e-qual-seu-papel-no-mundo-corporativo": {
     title: "Headhunter: O Que É e Por Que Sua Foto Importa",
@@ -918,7 +918,7 @@ export const postSeo: Record<string, PostSeo> = {
       "Foto e vídeo juntos na confraternização de fim de ano: quando faz sentido contratar os dois, o que cada serviço entrega e como um fornecedor único simplifica a logística.",
   },
   // Lote 1 do calendário editorial (publicação programada: 22 a 26/11/2026)
-"5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
+  "5-erros-que-fazem-sua-foto-de-perfil-parecer-amadora": {
     title: "5 Erros que Arruinam sua Foto de Perfil no LinkedIn",
     description:
       "Recorte apertado, fundo bagunçado, roupa errada, expressão forçada e foto antiga: os 5 erros mais comuns na foto de perfil e como corrigir cada um antes de perder o clique.",
@@ -1088,6 +1088,7 @@ export const postSeo: Record<string, PostSeo> = {
   },
   "faz-negocios-10-fazfarma-2026": {
     title: "10º Faz Negócios Faz Farma: Cobertura em Fotografia | Alê Fotógrafo",
-    description: "Em novembro de 2026, a Rede Fazfarma reuniu seus licenciados na 10ª edição da Convenção Faz Negócios, no Mavsa Resort, em Cesário Lange (SP). Veja como foi a cobertura completa em fotografia.",
+    description:
+      "Em novembro de 2026, a Rede Fazfarma reuniu seus licenciados na 10ª edição da Convenção Faz Negócios, no Mavsa Resort, em Cesário Lange (SP). Veja como foi a cobertura completa em fotografia.",
   },
 };

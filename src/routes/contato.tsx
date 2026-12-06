@@ -27,7 +27,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Alê Fotógrafo — Alexandre Machado",
   description:
-    "Fotógrafo corporativo em São Paulo, 30 anos de experiência: retratos profissionais, fotografia para empresas, eventos e vídeo institucional.",
+    "Fotógrafo corporativo em São Paulo, 35 anos de experiência: retratos profissionais, fotografia para empresas, eventos e vídeo institucional.",
   url: "https://alefotografo.com.br",
   telephone: "+55-11-91355-0533",
   email: "comercial@alefotografo.com.br",
@@ -252,7 +252,7 @@ function Contato() {
                   <br />
                   Atendemos toda a Grande São Paulo e outras regiões do Brasil sob consulta
                   <br />
-                  CNPJ {site.cnpj} — emissão de nota fiscal
+                  CNPJ {site.cnpj} — ativo há 25 anos — emissão de nota fiscal
                 </span>
               </li>
               <li className="flex items-start gap-3">

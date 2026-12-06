@@ -24,7 +24,7 @@ export const Route = createFileRoute("/fotografo-corporativo-em/$bairro")({
     const url = `https://alefotografo.com.br/fotografo-corporativo-em/${params.bairro}/`;
     const h1 = `Fotógrafo Corporativo em ${loaderData.nome}, São Paulo`;
     const title = `Fotógrafo Corporativo em ${loaderData.nome} SP | Alê Fotógrafo`;
-    const description = `Fotógrafo corporativo na ${loaderData.nome} (${loaderData.regiao}): retratos executivos, LinkedIn, eventos e vídeo institucional. 30 anos de experiência em SP.`;
+    const description = `Fotógrafo corporativo na ${loaderData.nome} (${loaderData.regiao}): retratos executivos, LinkedIn, eventos e vídeo institucional. 35 anos de experiência em SP.`;
     return {
       meta: buildMeta({
         title,

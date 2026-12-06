@@ -15,7 +15,7 @@ export const Route = createFileRoute("/quem-e-o-ale")({
     meta: buildMeta({
       title: "Quem é o Alê — o fotógrafo que dirige o seu retrato",
       description:
-        "Alexandre Machado, o Alê Fotógrafo: 30 anos fotografando pessoas em São Paulo. Direção de pose, atendimento direto e retratos que não parecem foto de crachá.",
+        "Alexandre Machado, o Alê Fotógrafo: 35 anos fotografando pessoas em São Paulo. Direção de pose, atendimento direto e retratos que não parecem foto de crachá.",
       path: "/quem-e-o-ale/",
       image: PORTRAIT,
       type: "article",
@@ -55,7 +55,7 @@ export const Route = createFileRoute("/quem-e-o-ale")({
               name: "Quem é o Alê Fotógrafo?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Alê Fotógrafo é Alexandre Machado, fotógrafo de retrato corporativo em São Paulo com mais de 30 anos de experiência. Dirige sessões de headshot, retrato executivo, foto para LinkedIn e coberturas de eventos e equipes.",
+                text: "Alê Fotógrafo é Alexandre Machado, fotógrafo de retrato corporativo em São Paulo com 35 anos de experiência. Dirige sessões de headshot, retrato executivo, foto para LinkedIn e coberturas de eventos e equipes.",
               },
             },
             {
@@ -100,7 +100,7 @@ function QuemEOAlePage() {
               Alexandre Machado — o fotógrafo por trás do Alê Fotógrafo
             </h1>
             <p className="mt-6 text-muted-foreground md:text-lg">
-              Conheça Alexandre Machado, o Alê Fotógrafo. 30 anos especializando em fotografia
+              Conheça Alexandre Machado, o Alê Fotógrafo. 35 anos especializando em fotografia
               corporativa, com centenas de empresas atendidas em São Paulo e no Brasil.
             </p>
           </div>
@@ -147,15 +147,14 @@ function QuemEOAlePage() {
         <div className="space-y-6 text-lg leading-relaxed text-foreground/90">
           <p>
             Alexandre Machado, conhecido como Alê Fotógrafo, é fotógrafo profissional em São Paulo
-            com mais de 30 anos de experiência, atendendo centenas de empresas com fotografia
-            corporativa, retratos profissionais, cobertura de eventos e produção de vídeo
-            institucional.
+            com 35 anos de experiência, atendendo centenas de empresas com fotografia corporativa,
+            retratos profissionais, cobertura de eventos e produção de vídeo institucional.
           </p>
           <p className="text-muted-foreground">
             Como fotógrafo profissional em São Paulo, seu trabalho é voltado para empresas e
             profissionais que precisam fortalecer sua imagem, transmitir autoridade e se posicionar
-            com mais consistência no mercado. Ao longo de três décadas, já produziu imagens para
-            empresas de diferentes segmentos, sempre com foco em resultado: gerar confiança, valor e
+            com mais consistência no mercado. Ao longo de 35 anos, já produziu imagens para empresas
+            de diferentes segmentos, sempre com foco em resultado: gerar confiança, valor e
             percepção profissional.
           </p>
           <p className="text-muted-foreground">
@@ -183,7 +182,7 @@ function QuemEOAlePage() {
               {
                 icon: Camera,
                 title: "Técnica",
-                desc: "30 anos de bagagem em iluminação, composição e pós-produção profissional.",
+                desc: "35 anos de bagagem em iluminação, composição e pós-produção profissional.",
               },
               {
                 icon: Zap,

@@ -51,7 +51,7 @@ export const personSchema = {
   alternateName: ["Alê Fotógrafo", "Alê"],
   jobTitle: "Fotógrafo de retrato corporativo",
   description:
-    "Fotógrafo em São Paulo com mais de 30 anos de experiência. Dirige retratos corporativos, headshots para LinkedIn, retratos de executivos, médicos e advogados, e produções audiovisuais institucionais — executadas por ele e/ou pela equipe, conforme o escopo; retratos individuais podem ser conduzidos pessoalmente, de acordo com o formato contratado e a disponibilidade.",
+    "Fotógrafo em São Paulo desde 1991 — 35 anos de experiência. Dirige retratos corporativos, headshots para LinkedIn, retratos de executivos, médicos e advogados, e produções audiovisuais institucionais — executadas por ele e/ou pela equipe, conforme o escopo; retratos individuais podem ser conduzidos pessoalmente, de acordo com o formato contratado e a disponibilidade.",
   image: personImage,
   url: `${ORIGIN}/quem-e-o-ale`,
   mainEntityOfPage: { "@id": `${ORIGIN}/quem-e-o-ale` },
@@ -90,7 +90,7 @@ export const personFacts: { term: string; value: string }[] = [
   { term: "Nome", value: "Alexandre Machado" },
   { term: "Também conhecido como", value: "Alê Fotógrafo" },
   { term: "Atuação", value: "Fotógrafo de retrato corporativo e executivo" },
-  { term: "Anos de experiência", value: "Mais de 30 anos em fotografia e produção de imagem" },
+  { term: "Anos de experiência", value: "Desde 1991 — 35 anos em fotografia e produção de imagem" },
   {
     term: "Base",
     value: `${site.address.street} — ${site.address.district}, ${site.address.locality}/${site.address.region}`,

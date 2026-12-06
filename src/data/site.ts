@@ -4,7 +4,7 @@ export const site = {
   fullName: "Alexandre Machado — Alê Fotógrafo",
   tagline: "Retrato corporativo autoral em São Paulo",
   description:
-    "Alexandre Machado — Alê Fotógrafo — realiza retratos profissionais em São Paulo: headshot para LinkedIn, executivos, sócios e equipes, com direção de pose. Mais de 30 anos de experiência em fotografia e produção de imagem.",
+    "Alexandre Machado — Alê Fotógrafo — realiza retratos profissionais em São Paulo: headshot para LinkedIn, executivos, sócios e equipes, com direção de pose. Fotografa profissionalmente desde 1991 — há 35 anos na fotografia e produção de imagem.",
   city: "São Paulo",
   state: "SP",
   whatsapp: "5511913550533",

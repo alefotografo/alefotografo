@@ -183,7 +183,7 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
             </Link>
           </div>
           <p className="mt-5 text-sm text-muted-foreground">
-            30+ anos de experiência · Atendimento em São Paulo · Empresas, médicos, advogados e
+            35+ anos de experiência · Atendimento em São Paulo · Empresas, médicos, advogados e
             executivos
           </p>
         </div>

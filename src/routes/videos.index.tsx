@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { videos, videoBySlug } from "@/data/catalog";
 import { site } from "@/data/site";
 import { buildMeta } from "@/lib/seo";
@@ -43,12 +43,16 @@ const featuredFaqs: Faq[] = [
 const SHOWREEL_SLUG = "ativa-log";
 
 export const Route = createFileRoute("/videos/")({
+  validateSearch: (s: Record<string, unknown>): { categoria?: string } => ({
+    categoria: typeof s.categoria === "string" ? s.categoria : undefined,
+  }),
   head: () => ({
     meta: buildMeta({
       title: "Vídeos Corporativos em São Paulo | Produção para Empresas",
       description:
         "Produção de vídeos corporativos em São Paulo para empresas: institucional, eventos, treinamento e comunicação interna, com roteiro, captação e edição.",
       path: "/videos/",
+      type: "article",
     }),
     links: [
       { rel: "canonical", href: "https://alefotografo.com.br/videos/" },
@@ -115,10 +119,43 @@ export const Route = createFileRoute("/videos/")({
 /* ------------------------------------------------------------------ */
 
 function VideosIndex() {
+  const search = Route.useSearch();
   const [q, setQ] = useState("");
-  const [active, setActive] = useState<string>("institucional");
+  const [active, setActive] = useState<string>(search.categoria ?? "institucional");
   const [expanded, setExpanded] = useState(false);
   const [indiceOpen, setIndiceOpen] = useState(false);
+  /** slug aberto via deep-link (#v-<slug>): já renderiza embedado e rola até ele. */
+  const [openSlug, setOpenSlug] = useState<string | null>(null);
+
+  /* Deep-link: /videos/?categoria=eventos#v-<slug> vindo das capas de outros
+     cantos do site. Seleciona a categoria do vídeo e abre o player inline. */
+  useEffect(() => {
+    const h = window.location.hash.replace(/^#/, "");
+    if (!h.startsWith("v-")) return;
+    const slug = h.slice(2);
+    const v = videos.find((x) => x.slug === slug);
+    if (!v) return;
+    setQ("");
+    const text = `${v.title} ${v.subtitle ?? ""}`;
+    const g =
+      GROUP_DEFS.find((g) => g.id === "reels" && g.test(text)) ??
+      GROUP_DEFS.find((g) => g.id === "feiras" && g.test(text)) ??
+      GROUP_DEFS.find((g) => g.id === "depoimentos" && g.test(text)) ??
+      GROUP_DEFS.find((g) => g.id === "eventos" && g.test(text)) ??
+      GROUP_DEFS[0];
+    setActive(g.id);
+    setExpanded(true);
+    setOpenSlug(slug);
+    const t = window.setTimeout(() => {
+      document.getElementById(`v-${slug}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 300);
+    return () => window.clearTimeout(t);
+  }, []);
+
+  /* Link interno com ?categoria= seleciona a aba correspondente. */
+  useEffect(() => {
+    if (search.categoria) setActive(search.categoria);
+  }, [search.categoria]);
 
   const showreel = videoBySlug(SHOWREEL_SLUG) ?? videos[0];
 
@@ -450,8 +487,9 @@ function VideosIndex() {
             Frentes de produção, um único padrão de qualidade.
           </h2>
           <p className="mt-4 max-w-2xl text-muted-foreground text-pretty">
-            Escolha a frente e veja trabalhos reais entregues para empresas. Expanda cada seção para
-            conferir mais cases do mesmo serviço.
+            Todos os vídeos podem ser assistidos aqui mesmo, organizados por categoria — é só
+            tocar no play da capa. Expanda cada categoria para conferir mais cases do mesmo
+            serviço.
           </p>
 
           {q ? (
@@ -474,7 +512,7 @@ function VideosIndex() {
                   </button>
                 </div>
               ) : (
-                <VideoGrid items={filtered} className="mt-6" />
+                <VideoGrid items={filtered} openSlug={openSlug} className="mt-6" />
               )}
             </>
           ) : (
@@ -511,6 +549,7 @@ function VideosIndex() {
                   <p className="max-w-2xl text-muted-foreground text-pretty">{activeGroup.blurb}</p>
                   <VideoGrid
                     items={expanded ? activeGroup.items : activeGroup.items.slice(0, 4)}
+                    openSlug={openSlug}
                     className="mt-6"
                   />
                   {activeGroup.items.length > 4 && (
@@ -825,74 +864,48 @@ function VideosIndex() {
   );
 }
 
-function VideoGrid({ items, className = "" }: { items: typeof videos; className?: string }) {
+function VideoGrid({
+  items,
+  openSlug,
+  className = "",
+}: {
+  items: typeof videos;
+  /** vídeo aberto via deep-link (#v-<slug>) — já renderiza embedado. */
+  openSlug?: string | null;
+  className?: string;
+}) {
   return (
     <ul className={`grid gap-5 sm:grid-cols-2 lg:grid-cols-4 ${className}`}>
-      {items.map((v, i) => {
-        const thumb = videoThumb(v, "sm");
-        const eager = i < 4;
-        return (
-          <li
-            key={v.slug}
-            style={{
-              contentVisibility: i < 8 ? "visible" : "auto",
-              containIntrinsicSize: "320px 280px",
-            }}
-          >
-            <Link
-              to="/videos/$slug/"
-              params={{ slug: v.slug }}
-              preload="intent"
-              className="group block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
-              aria-label={`Assistir: ${v.title}`}
-            >
-              <div className="relative aspect-video overflow-hidden bg-black">
-                {thumb ? (
-                  <img
-                    src={thumb}
-                    alt={`Capa do vídeo: ${v.title}`}
-                    width={320}
-                    height={180}
-                    loading={eager ? "eager" : "lazy"}
-                    fetchPriority={i < 2 ? "high" : "auto"}
-                    decoding="async"
-                    referrerPolicy="no-referrer"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-                      const next = ytFallback(img.src);
-                      if (next && next !== img.src) img.src = next;
-                    }}
-                    className="h-full w-full object-cover opacity-90 transition-transform duration-700 group-hover:scale-105 group-hover:opacity-100"
-                  />
-                ) : (
-                  <div className="flex h-full items-center justify-center bg-gradient-to-br from-surface to-background">
-                    <Video size={40} className="text-ember/70" aria-hidden="true" />
-                  </div>
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="rounded-full bg-ember/90 p-4 text-accent-foreground shadow-lg transition-transform group-hover:scale-110">
-                    <svg
-                      viewBox="0 0 24 24"
-                      width="18"
-                      height="18"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path d="M8 5v14l11-7z" />
-                    </svg>
-                  </span>
-                </div>
-              </div>
-              <div className="p-5">
-                <h3 className="line-clamp-2 font-display text-base font-semibold leading-snug group-hover:text-ember">
-                  {v.title}
-                </h3>
-              </div>
-            </Link>
-          </li>
-        );
-      })}
+      {items.map((v, i) => (
+        <li
+          key={v.slug}
+          id={`v-${v.slug}`}
+          className="scroll-mt-24"
+          style={{
+            contentVisibility: i < 8 ? "visible" : "auto",
+            containIntrinsicSize: "320px 280px",
+          }}
+        >
+          <article className="group overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember">
+            {/* Capa com play: o vídeo toca aqui mesmo, sem sair da página. */}
+            <div className="relative aspect-video overflow-hidden bg-black">
+              <VideoPlayer video={v} size="sm" auto={openSlug === v.slug} />
+            </div>
+            <div className="p-5">
+              <h3 className="line-clamp-2 font-display text-base font-semibold leading-snug">
+                {v.title}
+              </h3>
+              <Link
+                to="/videos/$slug/"
+                params={{ slug: v.slug }}
+                className="mt-2 inline-block text-xs text-muted-foreground underline-offset-2 hover:text-ember hover:underline"
+              >
+                Página do vídeo →
+              </Link>
+            </div>
+          </article>
+        </li>
+      ))}
     </ul>
   );
 }

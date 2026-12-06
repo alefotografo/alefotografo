@@ -4,6 +4,7 @@ const items = [
   { to: "/admin/desempenho/", label: "Desempenho" },
   { to: "/admin/indexacao/", label: "Indexação" },
   { to: "/admin/monitoramento/", label: "Monitoramento" },
+  { to: "/admin/prospex/", label: "Prospex Black Week" },
 ] as const;
 
 /** Navegação entre os painéis internos de administração. */

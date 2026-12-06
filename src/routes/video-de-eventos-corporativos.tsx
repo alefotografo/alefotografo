@@ -132,11 +132,19 @@ const FAQS: Faq[] = [
     q: "O material rende versões curtas para redes sociais?",
     a: "Sim. Além da versão principal, a edição pode gerar cortes curtos e verticais para LinkedIn, Instagram e comunicação interna, definidos no escopo antes da produção.",
   },
+  {
+    q: "Qual é o prazo de entrega do vídeo do evento?",
+    a: "O prazo é definido no orçamento, levando em conta a duração do evento, o volume de material captado e a complexidade da edição, e é informado antes do início da produção.",
+  },
+  {
+    q: "Quem detém os direitos de uso do vídeo do evento?",
+    a: "A cessão de uso é definida em contrato antes da produção. Normalmente, a empresa contratante recebe autorização para usar o vídeo nos seus canais — site, redes sociais, apresentações e divulgação de próximas edições — conforme o escopo contratado.",
+  },
 ];
 
 export const Route = createFileRoute("/video-de-eventos-corporativos")({
   head: () => ({
-    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH }),
+    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH, type: "article" }),
     links: [
       { rel: "canonical", href: `${SITE_ORIGIN}${PATH}` },
       { rel: "dns-prefetch", href: "https://i.ytimg.com" },
@@ -320,8 +328,9 @@ function VideoEventosCorporativos() {
               return (
                 <li key={c.slug}>
                   <Link
-                    to="/videos/$slug/"
-                    params={{ slug: c.slug }}
+                    to="/videos/"
+                    search={{ categoria: "eventos" }}
+                    hash={`v-${c.slug}`}
                     preload="intent"
                     className="group block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
                     aria-label={`Assistir: ${video.title}`}
@@ -344,6 +353,14 @@ function VideoEventosCorporativos() {
                           className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-100"
                         />
                       )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <span className="rounded-full bg-ember/90 p-4 text-accent-foreground shadow-lg transition-transform group-hover:scale-110">
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M8 5v14l11-7z" />
+                          </svg>
+                        </span>
+                      </div>
                     </div>
                     <div className="p-5">
                       <p className="text-xs uppercase tracking-[0.18em] text-ember">{c.tipo}</p>
@@ -358,6 +375,7 @@ function VideoEventosCorporativos() {
           </ul>
           <Link
             to="/videos/"
+            search={{ categoria: "eventos" }}
             className="mt-8 inline-flex text-sm text-muted-foreground hover:text-foreground"
           >
             Ver todas as produções de vídeo corporativo →

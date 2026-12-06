@@ -86,6 +86,8 @@ export function Header() {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
+  const mobileSearchRef = useRef<HTMLDivElement | null>(null);
+  const headerSearchInputRef = useRef<HTMLInputElement | null>(null);
   const [term, setTerm] = useState("");
   const [debouncedTerm, setDebouncedTerm] = useState("");
   const [results, setResults] = useState<SearchResultsModel>(EMPTY_RESULTS);
@@ -232,7 +234,9 @@ export function Header() {
     // click e o alvo original sai do DOM, o que faria o contains() falhar.
     const onPointerDown = (e: MouseEvent) => {
       if (!navRef.current?.contains(e.target as Node)) setOpenGroup(null);
-      if (!searchRef.current?.contains(e.target as Node)) setSearchOpen(false);
+      const t = e.target as Node;
+      if (!searchRef.current?.contains(t) && !mobileSearchRef.current?.contains(t))
+        setSearchOpen(false);
     };
     document.addEventListener("keydown", onKey);
     document.addEventListener("mousedown", onPointerDown);
@@ -245,7 +249,11 @@ export function Header() {
   // foco automático na busca desktop ao abrir
   useEffect(() => {
     if (!searchOpen) return;
-    if (window.matchMedia("(min-width: 1280px)").matches) inputRef.current?.focus();
+    const t = window.setTimeout(() => {
+      if (window.matchMedia("(min-width: 1280px)").matches) inputRef.current?.focus();
+      else headerSearchInputRef.current?.focus();
+    }, 50);
+    return () => window.clearTimeout(t);
   }, [searchOpen]);
 
   return (
@@ -429,6 +437,15 @@ export function Header() {
 
           {/* Ações mobile/tablet (< 1280px): só Orçamento + Menu */}
           <div className="flex items-center gap-2 xl:hidden">
+            <button
+              type="button"
+              aria-label="Abrir busca"
+              aria-expanded={searchOpen}
+              onClick={() => setSearchOpen((v) => !v)}
+              className="inline-flex h-12 w-12 items-center justify-center rounded-sm border border-border text-foreground transition-colors hover:text-ember"
+            >
+              <Search size={18} />
+            </button>
             <Link
               to="/contato/"
               className="flex min-h-12 items-center whitespace-nowrap rounded-sm bg-ember px-3 py-2 text-xs font-medium text-accent-foreground hover:bg-ember-glow"
@@ -449,6 +466,60 @@ export function Header() {
           </div>
         </div>
       </header>
+
+      {/* Busca mobile/tablet (< 1280px): painel fixo sob o cabeçalho */}
+      {searchOpen && (
+        <div ref={mobileSearchRef} className="fixed inset-x-3 top-16 z-[70] xl:hidden">
+          <form
+            role="search"
+            onSubmit={(e) => {
+              e.preventDefault();
+              submitSearch();
+            }}
+            className="flex items-center gap-2 rounded-sm border border-border bg-surface px-3 py-2 shadow-xl shadow-background/60 focus-within:border-ember"
+          >
+            <Search size={16} className="shrink-0 text-muted-foreground" aria-hidden="true" />
+            <label htmlFor="mobile-header-search" className="sr-only">
+              Buscar no site
+            </label>
+            <input
+              id="mobile-header-search"
+              ref={headerSearchInputRef}
+              type="text"
+              inputMode="search"
+              value={term}
+              onChange={(e) => setTerm(e.target.value.slice(0, 120))}
+              placeholder="Buscar no site"
+              className="min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground"
+            />
+            {term ? (
+              <button
+                type="button"
+                aria-label="Limpar busca"
+                onClick={() => {
+                  setTerm("");
+                  headerSearchInputRef.current?.focus();
+                }}
+                className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-sm text-muted-foreground hover:text-foreground"
+              >
+                <X size={14} />
+              </button>
+            ) : null}
+          </form>
+          <div className="mt-2 max-h-[min(65vh,40rem)] overflow-y-auto overscroll-contain rounded-sm border border-border bg-background shadow-xl shadow-background/60">
+            <Suspense
+              fallback={<p className="p-5 text-sm text-muted-foreground">Preparando busca…</p>}
+            >
+              <SearchResults
+                query={debouncedTerm}
+                results={results}
+                compact
+                onSelect={closeSearch}
+              />
+            </Suspense>
+          </div>
+        </div>
+      )}
 
       {/* Painel de navegação em tela cheia (< 1280px) */}
       {mobileOpen && (

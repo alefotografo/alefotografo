@@ -68,6 +68,25 @@ const CASES: { slug: string; label: string; tipo: string }[] = [
   },
 ];
 
+const ENTREGAS: { h: string; p: string }[] = [
+  {
+    h: "Vídeo da participação na feira",
+    p: "O resumo da feira em cenas: o stand, o movimento de público, as conversas de negócio e os bastidores, contados em poucos minutos.",
+  },
+  {
+    h: "Cortes para Stories e Reels",
+    p: "Versões verticais gravadas durante os dias de feira, prontas para alimentar as redes da marca ainda durante o evento.",
+  },
+  {
+    h: "Material para a próxima edição",
+    p: "O vídeo da feira vira prova social: divulgação da participação, cases para o site e argumento para patrocinar a próxima edição.",
+  },
+  {
+    h: "Foto + vídeo no mesmo planejamento",
+    p: "Stand, equipe e produtos registrados em foto e vídeo com um único briefing — como na cobertura da Febrava e da Beauty Fair.",
+  },
+];
+
 const PROCESSO: { h: string; p: string }[] = [
   {
     h: "1. Briefing",
@@ -116,7 +135,7 @@ const FAQS: Faq[] = [
 
 export const Route = createFileRoute("/video-para-feiras-e-stands")({
   head: () => ({
-    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH }),
+    meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: PATH, type: "article" }),
     links: [
       { rel: "canonical", href: `${SITE_ORIGIN}${PATH}` },
       { rel: "dns-prefetch", href: "https://i.ytimg.com" },
@@ -244,6 +263,33 @@ function VideoFeirasStands() {
         </div>
       </section>
 
+      {/* Entregas */}
+      <section
+        className="border-b border-border bg-surface"
+        aria-labelledby="entregas"
+      >
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2
+            id="entregas"
+            className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
+          >
+            O que a cobertura de feira em vídeo entrega
+          </h2>
+          <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
+            A feira dura poucos dias, mas o material trabalha o ano inteiro. O escopo é definido no
+            orçamento e pode incluir as seguintes entregas.
+          </p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {ENTREGAS.map((f) => (
+              <li key={f.h} className="rounded-sm border border-border bg-background px-4 py-4">
+                <h3 className="font-display text-lg font-semibold">{f.h}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{f.p}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Cases */}
       <section
         id="trabalhos"
@@ -268,8 +314,9 @@ function VideoFeirasStands() {
               return (
                 <li key={c.slug}>
                   <Link
-                    to="/videos/$slug/"
-                    params={{ slug: c.slug }}
+                    to="/videos/"
+                    search={{ categoria: "feiras" }}
+                    hash={`v-${c.slug}`}
                     preload="intent"
                     className="group block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
                     aria-label={`Assistir: ${video.title}`}
@@ -292,6 +339,14 @@ function VideoFeirasStands() {
                           className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-100"
                         />
                       )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+                      <div className="absolute inset-0 flex items-center justify-center">
+                        <span className="rounded-full bg-ember/90 p-4 text-accent-foreground shadow-lg transition-transform group-hover:scale-110">
+                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                            <path d="M8 5v14l11-7z" />
+                          </svg>
+                        </span>
+                      </div>
                     </div>
                     <div className="p-5">
                       <p className="text-xs uppercase tracking-[0.18em] text-ember">{c.tipo}</p>
@@ -306,6 +361,7 @@ function VideoFeirasStands() {
           </ul>
           <Link
             to="/videos/"
+            search={{ categoria: "feiras" }}
             className="mt-8 inline-flex text-sm text-muted-foreground hover:text-foreground"
           >
             Ver todas as produções de vídeo corporativo →

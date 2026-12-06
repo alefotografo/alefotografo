@@ -4,10 +4,10 @@ import { SmartImage } from "@/components/site/SmartImage";
 
 const FOTOS = [
   {
-    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_roberto-santos-de-araujo-15.JPG",
-    alt: "Retrato profissional de homem executivo em ambiente corporativo",
-    w: 1068,
-    h: 1600,
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-27.jpg",
+    alt: "Retrato profissional feminino para LinkedIn e comunicação corporativa",
+    w: 1920,
+    h: 1280,
   },
 ];
 

@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { bairroBySlug, bairros } from "@/data/bairros";
-import { bairroContexto, bairroLinks } from "@/data/bairroContexto";
+import { bairroContexto, bairroContextoLinks, bairroLinks } from "@/data/bairroContexto";
 import { buildBreadcrumbList, buildMeta } from "@/lib/seo";
 import { categories } from "@/data/catalog";
 import { bairroServiceGraph } from "@/data/bairroSchema";
@@ -62,10 +62,43 @@ export const Route = createFileRoute("/fotografo-corporativo-em/$bairro")({
   component: BairroPage,
 });
 
+/** nome exato → slug, para transformar landmarks com página própria em link. */
+const nomeParaSlug = new Map(bairros.map((x) => [x.nome, x.slug]));
+
+/**
+ * Renderiza um parágrafo de contexto trocando as menções curadas a outros
+ * bairros (bairroContextoLinks) por links internos. Só a primeira
+ * ocorrência de cada `match` vira âncora; o restante do texto fica intacto.
+ */
+function renderContexto(p: string, links?: { match: string; bairro: string }[]) {
+  if (!links || links.length === 0) return p;
+  const parts = [];
+  let rest = p;
+  for (const { match, bairro } of links) {
+    const i = rest.indexOf(match);
+    if (i === -1) continue;
+    parts.push(rest.slice(0, i));
+    parts.push(
+      <Link
+        key={`${bairro}-${i}`}
+        to="/fotografo-corporativo-em/$bairro/"
+        params={{ bairro }}
+        className="text-ember underline decoration-ember/40 underline-offset-2 hover:decoration-ember"
+      >
+        {match}
+      </Link>,
+    );
+    rest = rest.slice(i + match.length);
+  }
+  parts.push(rest);
+  return parts;
+}
+
 function BairroPage() {
   const b = Route.useLoaderData();
   const cats = categories.slice(0, 8);
   const contexto: string[] = bairroContexto[b.slug] ?? [];
+  const contextoLinks = bairroContextoLinks[b.slug];
   const logisticaLink = bairroLinks[b.slug];
   const vizinhos = bairros.filter((x) => x.regiao === b.regiao && x.slug !== b.slug);
 
@@ -87,6 +120,12 @@ function BairroPage() {
           <h1 className="font-display text-4xl font-semibold leading-tight text-balance md:text-6xl">
             Fotógrafo Corporativo em {b.nome}, São Paulo
           </h1>
+          <p
+            data-answer-block
+            className="bairro-lead mt-6 max-w-3xl border-l-2 border-ember pl-5 text-lg font-medium text-foreground md:text-xl"
+          >
+            {b.answerBlock}
+          </p>
           <p className="mt-6 max-w-3xl text-muted-foreground md:text-lg">{b.intro}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
@@ -114,7 +153,7 @@ function BairroPage() {
             <div className="mt-6 space-y-5">
               {contexto.map((p) => (
                 <p key={p.slice(0, 40)} className="text-muted-foreground md:text-lg">
-                  {p}
+                  {renderContexto(p, contextoLinks)}
                 </p>
               ))}
               {logisticaLink && (
@@ -173,14 +212,26 @@ function BairroPage() {
         <div className="mx-auto max-w-4xl px-5 py-16 md:px-8">
           <p className="text-xs uppercase tracking-wider text-muted-foreground">Também atendemos</p>
           <div className="mt-4 flex flex-wrap gap-2">
-            {b.landmarks.map((l: string) => (
-              <span
-                key={l}
-                className="rounded-full border border-border bg-surface px-3 py-1.5 text-xs text-muted-foreground"
-              >
-                {l}
-              </span>
-            ))}
+            {b.landmarks.map((l: string) => {
+              const alvo = nomeParaSlug.get(l);
+              return alvo && alvo !== b.slug ? (
+                <Link
+                  key={l}
+                  to="/fotografo-corporativo-em/$bairro/"
+                  params={{ bairro: alvo }}
+                  className="rounded-full border border-border bg-surface px-3 py-1.5 text-xs text-muted-foreground hover:border-ember hover:text-ember"
+                >
+                  {l}
+                </Link>
+              ) : (
+                <span
+                  key={l}
+                  className="rounded-full border border-border bg-surface px-3 py-1.5 text-xs text-muted-foreground"
+                >
+                  {l}
+                </span>
+              );
+            })}
           </div>
           {vizinhos.length > 0 && (
             <>

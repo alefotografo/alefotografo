@@ -162,10 +162,13 @@ export const categorySeo: Record<string, CategorySeo> = {
     description:
       "Fotografia de drinks e coquetéis em São Paulo para bares, restaurantes e marcas de bebidas: gelo, textura e cor tratados para cardápio e redes sociais.",
   },
+  // MISSÃO-CTR-002 (teste 28 dias a partir de 2026-11-30): promessa de processo
+  // (look → foto aprovada), padrão vencedor do GSC 16 meses (29/11/2026).
+  // Rollback: reverter este commit. Não alterar H1.
   "ensaio-feminino": {
-    title: "Ensaio Fotográfico Feminino Corporativo em São Paulo",
+    title: "Ensaio Corporativo Feminino em SP: do Look à Foto Aprovada",
     description:
-      "Ensaio feminino corporativo em São Paulo: retratos com presença e naturalidade para LinkedIn, site e imprensa. Direção de pose do começo ao fim.",
+      "Direção de poses, orientação de look e escolha das fotos junto com você. Ensaio executivo em estúdio ou escritório. Orçamento em 1 dia útil.",
   },
   "fotos-de-hamburguer": {
     title: "Fotos de Hambúrguer em São Paulo | Food Photography",

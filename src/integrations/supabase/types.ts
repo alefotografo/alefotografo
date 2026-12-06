@@ -134,6 +134,63 @@ export type Database = {
         };
         Relationships: [];
       };
+      prospex_blackweek: {
+        Row: {
+          campanha: string | null;
+          created_at: string | null;
+          email: string | null;
+          email_aberto_at: string | null;
+          email_aberturas: number | null;
+          email_enviado_at: string | null;
+          followup_email_enviado_at: string | null;
+          followup_whatsapp_enviado_at: string | null;
+          id: string;
+          nome: string;
+          notas: string | null;
+          status: Database["public"]["Enums"]["prospex_status"] | null;
+          telefone: string | null;
+          updated_at: string | null;
+          whatsapp_enviado_at: string | null;
+          whatsapp_respondido_at: string | null;
+        };
+        Insert: {
+          campanha?: string | null;
+          created_at?: string | null;
+          email?: string | null;
+          email_aberto_at?: string | null;
+          email_aberturas?: number | null;
+          email_enviado_at?: string | null;
+          followup_email_enviado_at?: string | null;
+          followup_whatsapp_enviado_at?: string | null;
+          id?: string;
+          nome: string;
+          notas?: string | null;
+          status?: Database["public"]["Enums"]["prospex_status"] | null;
+          telefone?: string | null;
+          updated_at?: string | null;
+          whatsapp_enviado_at?: string | null;
+          whatsapp_respondido_at?: string | null;
+        };
+        Update: {
+          campanha?: string | null;
+          created_at?: string | null;
+          email?: string | null;
+          email_aberto_at?: string | null;
+          email_aberturas?: number | null;
+          email_enviado_at?: string | null;
+          followup_email_enviado_at?: string | null;
+          followup_whatsapp_enviado_at?: string | null;
+          id?: string;
+          nome?: string;
+          notas?: string | null;
+          status?: Database["public"]["Enums"]["prospex_status"] | null;
+          telefone?: string | null;
+          updated_at?: string | null;
+          whatsapp_enviado_at?: string | null;
+          whatsapp_respondido_at?: string | null;
+        };
+        Relationships: [];
+      };
     };
     Views: {
       [_ in never]: never;
@@ -150,6 +207,16 @@ export type Database = {
     };
     Enums: {
       app_role: "admin" | "user";
+      prospex_status:
+        | "pendente"
+        | "email_enviado"
+        | "whatsapp_enviado"
+        | "ambos_enviados"
+        | "email_aberto"
+        | "respondido"
+        | "agendado"
+        | "convertido"
+        | "sem_interesse";
     };
     CompositeTypes: {
       [_ in never]: never;
@@ -272,6 +339,17 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["admin", "user"],
+      prospex_status: [
+        "pendente",
+        "email_enviado",
+        "whatsapp_enviado",
+        "ambos_enviados",
+        "email_aberto",
+        "respondido",
+        "agendado",
+        "convertido",
+        "sem_interesse",
+      ],
     },
   },
 } as const;

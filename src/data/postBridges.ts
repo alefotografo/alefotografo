@@ -547,7 +547,6 @@ export const postBridges: Record<string, PostBridge> = {
     ],
   },
 
-
   "o-que-profissionais-procuram-numa-foto-profissional": {
     paragraphs: [
       [
@@ -570,7 +569,6 @@ export const postBridges: Record<string, PostBridge> = {
       ],
     ],
   },
-
 };
 
 export function bridgeFor(slug: string): PostBridge | undefined {

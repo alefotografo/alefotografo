@@ -11,6 +11,8 @@ import { StatsBand } from "@/components/site/StatsBand";
 import { serviceStats } from "@/data/stats";
 import { BlockText } from "@/components/site/BlockText";
 import { SectionCta } from "@/components/site/SectionCta";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 
 const URL_PATH = "/fotografia-de-produto/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
@@ -218,6 +220,10 @@ function FotografiaDeProdutoPage() {
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <div className="pt-10">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/fotografia-de-produto/"] ?? []} />
+      </div>
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

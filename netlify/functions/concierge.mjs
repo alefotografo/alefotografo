@@ -4,10 +4,7 @@
 // estúdio e devolve a resposta. A chave fica em MOONSHOT_API_KEY (env da
 // Netlify) e NUNCA vai para o cliente.
 
-const ALLOWED_ORIGINS = [
-  "https://alefotografo.com.br",
-  "https://www.alefotografo.com.br",
-];
+const ALLOWED_ORIGINS = ["https://alefotografo.com.br", "https://www.alefotografo.com.br"];
 
 const MODEL = process.env.CONCIERGE_MODEL || "kimi-k3";
 const MAX_HISTORY = 12; // mensagens enviadas ao modelo (6 trocas)
@@ -98,7 +95,6 @@ function rateLimit(ip) {
   return true;
 }
 
-
 // Base de conhecimento viva: o site publica /llms.txt gerado dos dados reais
 // (serviços, FAQ, cases, cobertura por bairro, índice do blog). O concierge
 // busca esse arquivo e mantém cache por 1h por instância; se a busca falhar,
@@ -155,7 +151,10 @@ export default async (req, context) => {
   }
   if (!rateLimit(context.ip)) {
     return Response.json(
-      { error: "Muitas mensagens em sequência. Aguarde um minuto ou fale no WhatsApp (11) 91355-0533." },
+      {
+        error:
+          "Muitas mensagens em sequência. Aguarde um minuto ou fale no WhatsApp (11) 91355-0533.",
+      },
       { status: 429, headers: corsHeaders(req) },
     );
   }
@@ -183,7 +182,10 @@ export default async (req, context) => {
     .slice(-MAX_HISTORY)
     .map((m) => ({ role: m.role, content: m.content.slice(0, 1200) }));
   if (!messages.length || messages[messages.length - 1].role !== "user") {
-    return Response.json({ error: "Mensagens inválidas" }, { status: 400, headers: corsHeaders(req) });
+    return Response.json(
+      { error: "Mensagens inválidas" },
+      { status: 400, headers: corsHeaders(req) },
+    );
   }
 
   try {
@@ -196,7 +198,10 @@ export default async (req, context) => {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: MAX_OUTPUT,
-        messages: [{ role: "system", content: buildSystemPrompt(await loadKnowledge()) }, ...messages],
+        messages: [
+          { role: "system", content: buildSystemPrompt(await loadKnowledge()) },
+          ...messages,
+        ],
       }),
     });
     if (!r.ok) {

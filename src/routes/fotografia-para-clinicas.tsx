@@ -13,6 +13,8 @@ import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import { BlockText } from "@/components/site/BlockText";
 import { SectionCta } from "@/components/site/SectionCta";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 
 const URL_PATH = "/fotografia-para-clinicas/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
@@ -376,6 +378,10 @@ function FotografiaParaClinicasPage() {
           })}
         </div>
       </section>
+
+      <div className="pb-4">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/fotografia-para-clinicas/"] ?? []} />
+      </div>
 
       <SectionCta
         message="Olá Alexandre, quero um orçamento de fotografia para minha clínica. Pode me ajudar?"

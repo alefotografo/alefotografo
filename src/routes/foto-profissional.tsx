@@ -9,6 +9,8 @@ import { waLink } from "@/lib/whatsapp";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
 import { SectionCta } from "@/components/site/SectionCta";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import type { Faq } from "@/lib/faqs";
@@ -286,6 +288,10 @@ function FotoProfissionalPage() {
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <div className="pt-10">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/foto-profissional/"] ?? []} />
+      </div>
 
       <SectionCta
         message="Olá Alexandre, quero agendar uma sessão de foto profissional. Pode me passar valores e disponibilidade?"

@@ -55,10 +55,7 @@ Deno.serve(async (req: Request) => {
           Deno.env.get("SUPABASE_URL")!,
           Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
         );
-        await supabase
-          .from("prospex_blackweek")
-          .update({ status: "sem_interesse" })
-          .eq("id", id);
+        await supabase.from("prospex_blackweek").update({ status: "sem_interesse" }).eq("id", id);
       } catch (_) {
         // Silencia — a página de confirmação sempre retorna
       }

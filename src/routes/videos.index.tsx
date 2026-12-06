@@ -487,9 +487,8 @@ function VideosIndex() {
             Frentes de produção, um único padrão de qualidade.
           </h2>
           <p className="mt-4 max-w-2xl text-muted-foreground text-pretty">
-            Todos os vídeos podem ser assistidos aqui mesmo, organizados por categoria — é só
-            tocar no play da capa. Expanda cada categoria para conferir mais cases do mesmo
-            serviço.
+            Todos os vídeos podem ser assistidos aqui mesmo, organizados por categoria — é só tocar
+            no play da capa. Expanda cada categoria para conferir mais cases do mesmo serviço.
           </p>
 
           {q ? (

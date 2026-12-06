@@ -13,6 +13,8 @@ import { deliveryKindForPath, serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import type { Faq } from "@/lib/faqs";
 import { BlockText } from "@/components/site/BlockText";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 
 export interface ServicePageConfig {
   path: string;
@@ -244,6 +246,8 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
         </div>
       </section>
 
+      <PhotoStrip photos={(SERVICE_PHOTO_STRIPS[cfg.path] ?? []).slice(1)} />
+
       <section className="border-y border-border bg-surface">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 md:px-8 md:py-20">
           <div>
@@ -273,6 +277,10 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
       </section>
 
       <FormatsTable items={cfg.formats} />
+
+      <div className="pb-4">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS[cfg.path] ?? []} />
+      </div>
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="font-display text-2xl font-semibold md:text-3xl">Como funciona</h2>

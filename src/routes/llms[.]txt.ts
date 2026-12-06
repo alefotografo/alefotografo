@@ -74,7 +74,9 @@ const TEMAS: { titulo: string; termos: string[]; limite: number }[] = [
   },
 ];
 
-const HEADER = `# Alê Fotógrafo — Alexandre Machado | Fotografia corporativa e vídeo em São Paulo
+export const HEADER = `# Alê Fotógrafo — Alexandre Machado | Fotografia corporativa e vídeo em São Paulo
+
+> Texto completo de todas as páginas: ${BASE}/llms-full.txt
 
 > Alê Fotógrafo é a marca profissional de Alexandre Machado para fotografia corporativa, retratos profissionais, fotografia empresarial e produção audiovisual em São Paulo: retrato profissional, headshot para LinkedIn, retrato executivo de C-level, fotos de equipe e de escritório, fotografia para médicos, dentistas, clínicas e advogados, e vídeo institucional. Alexandre reúne mais de 30 anos de experiência em fotografia e produção de imagem; a operação comercial atua desde ${site.foundingYear}.
 
@@ -112,7 +114,7 @@ Alexandre Machado atende no estúdio em ${site.address.street}, ${site.address.d
 - Regra prática: **um fotógrafo, imagem de pessoas → alefotografo.com.br. Equipe, cobertura de evento → alefotografos.com.br.**
 `;
 
-const PAGINAS = `## Páginas principais
+export const PAGINAS = `## Páginas principais
 
 - [Início](${BASE}/): fotógrafo corporativo em São Paulo, retrato autoral com Alexandre Machado.
 - [Serviços](${BASE}/servicos): panorama completo de fotografia corporativa.
@@ -124,7 +126,7 @@ const PAGINAS = `## Páginas principais
 - [Busca do site](${BASE}/busca)
 `;
 
-const CASES_SECTION = `## Cases de clientes
+export const CASES_SECTION = `## Cases de clientes
 
 - [Cases — hub](${BASE}/cases): índice dos cases comerciais nomeados.
 - [ATIVA Logística](${BASE}/cases/ativa-logistica) — fotografia e vídeo corporativo de operação logística, com registros em Itapevi e Barueri.
@@ -139,7 +141,7 @@ const CASES_SECTION = `## Cases de clientes
 - [BMX Soluções Logísticas](${BASE}/cases/bmx-logistica) — fotografia da frota e série de vídeos institucionais produzidos em 2025: vídeo institucional principal e roteiros temáticos (transporte químico, containers, FTL/milk run/dedicado, aeroportos, armazenagem, logística promocional e carga emergencial).
 `;
 
-const FAQ = `## Perguntas frequentes (respostas publicadas no site)
+export const FAQ = `## Perguntas frequentes (respostas publicadas no site)
 
 - **Quanto custa uma foto profissional em São Paulo?** O valor depende do formato — estúdio, escritório da empresa ou locação externa — e da quantidade de fotos tratadas na entrega. Sessões individuais para LinkedIn, currículo e site resolvem em cerca de uma hora de captação e o orçamento é fechado por WhatsApp.
 - **Quanto custa fotografia corporativa para empresas?** Orçado por escopo: número de pessoas, ambientes, tempo de captação e usos das imagens. Empresas costumam contratar meia diária (diretoria e equipe) ou diária completa (retratos, ambientes, processos e banco de imagens), com proposta em até 1 dia útil.
@@ -152,7 +154,7 @@ const FAQ = `## Perguntas frequentes (respostas publicadas no site)
 - **Atende ABC Paulista e Alphaville?** Sim — Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema e Alphaville (Barueri) têm páginas próprias listadas acima.
 `;
 
-function coberturaBlock(): string {
+export function coberturaBlock(): string {
   const linhas: string[] = [
     "## Onde atende (páginas por bairro e cidade)",
     "",
@@ -180,7 +182,7 @@ function coberturaBlock(): string {
   return linhas.join("\n");
 }
 
-function blogBlock(): string {
+export function blogBlock(): string {
   const linhas: string[] = [
     "## Conteúdo do blog (artigos publicados)",
     "",
@@ -207,7 +209,7 @@ function blogBlock(): string {
   return linhas.join("\n");
 }
 
-const CONTATO = `## Como citar e contatar
+export const CONTATO = `## Como citar e contatar
 
 - Nome: Alexandre Machado (Alê Fotógrafo) — ${site.tagline}.
 - Site: ${BASE}

@@ -14,22 +14,31 @@ import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BuscaRouteImport } from './routes/busca'
 import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as CorporatePhotographerSaoPauloRouteImport } from './routes/corporate-photographer-sao-paulo'
 import { Route as DepoimentosRouteImport } from './routes/depoimentos'
+import { Route as EnsaioEditorialEModaRouteImport } from './routes/ensaio-editorial-e-moda'
 import { Route as EventosCorporativosRouteImport } from './routes/eventos-corporativos'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FotoProfissionalRouteImport } from './routes/foto-profissional'
 import { Route as FotoProfissionalParaLinkedinRouteImport } from './routes/foto-profissional-para-linkedin'
 import { Route as FotografiaDeArquiteturaRouteImport } from './routes/fotografia-de-arquitetura'
 import { Route as FotografiaDeConstrucaoRouteImport } from './routes/fotografia-de-construcao'
+import { Route as FotografiaDeLogisticaRouteImport } from './routes/fotografia-de-logistica'
 import { Route as FotografiaDeProdutoRouteImport } from './routes/fotografia-de-produto'
 import { Route as FotografiaExecutivaRouteImport } from './routes/fotografia-executiva'
+import { Route as FotografiaIndustrialRouteImport } from './routes/fotografia-industrial'
 import { Route as FotografiaParaAdvogadosRouteImport } from './routes/fotografia-para-advogados'
 import { Route as FotografiaParaClinicasRouteImport } from './routes/fotografia-para-clinicas'
+import { Route as FotografiaParaLaboratoriosRouteImport } from './routes/fotografia-para-laboratorios'
+import { Route as FotografoDeConfraternizacaoRouteImport } from './routes/fotografo-de-confraternizacao'
 import { Route as FotografoDeFeiraDeNegociosRouteImport } from './routes/fotografo-de-feira-de-negocios'
 import { Route as FotografoEmpresarialRouteImport } from './routes/fotografo-empresarial'
 import { Route as FotolembrancaRouteImport } from './routes/fotolembranca'
+import { Route as FotosAereasEDroneRouteImport } from './routes/fotos-aereas-e-drone'
 import { Route as FotosCorporativasRouteImport } from './routes/fotos-corporativas'
 import { Route as FotosProfissionaisMedicosRouteImport } from './routes/fotos-profissionais-medicos'
+import { Route as ImprensaRouteImport } from './routes/imprensa'
+import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as QuantoCustaRouteImport } from './routes/quanto-custa'
 import { Route as QuemEOAleRouteImport } from './routes/quem-e-o-ale'
@@ -96,9 +105,20 @@ const ContatoRoute = ContatoRouteImport.update({
   path: '/contato',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CorporatePhotographerSaoPauloRoute =
+  CorporatePhotographerSaoPauloRouteImport.update({
+    id: '/corporate-photographer-sao-paulo',
+    path: '/corporate-photographer-sao-paulo',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DepoimentosRoute = DepoimentosRouteImport.update({
   id: '/depoimentos',
   path: '/depoimentos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnsaioEditorialEModaRoute = EnsaioEditorialEModaRouteImport.update({
+  id: '/ensaio-editorial-e-moda',
+  path: '/ensaio-editorial-e-moda',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EventosCorporativosRoute = EventosCorporativosRouteImport.update({
@@ -132,6 +152,11 @@ const FotografiaDeConstrucaoRoute = FotografiaDeConstrucaoRouteImport.update({
   path: '/fotografia-de-construcao',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FotografiaDeLogisticaRoute = FotografiaDeLogisticaRouteImport.update({
+  id: '/fotografia-de-logistica',
+  path: '/fotografia-de-logistica',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FotografiaDeProdutoRoute = FotografiaDeProdutoRouteImport.update({
   id: '/fotografia-de-produto',
   path: '/fotografia-de-produto',
@@ -140,6 +165,11 @@ const FotografiaDeProdutoRoute = FotografiaDeProdutoRouteImport.update({
 const FotografiaExecutivaRoute = FotografiaExecutivaRouteImport.update({
   id: '/fotografia-executiva',
   path: '/fotografia-executiva',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FotografiaIndustrialRoute = FotografiaIndustrialRouteImport.update({
+  id: '/fotografia-industrial',
+  path: '/fotografia-industrial',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FotografiaParaAdvogadosRoute = FotografiaParaAdvogadosRouteImport.update({
@@ -152,6 +182,18 @@ const FotografiaParaClinicasRoute = FotografiaParaClinicasRouteImport.update({
   path: '/fotografia-para-clinicas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FotografiaParaLaboratoriosRoute =
+  FotografiaParaLaboratoriosRouteImport.update({
+    id: '/fotografia-para-laboratorios',
+    path: '/fotografia-para-laboratorios',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FotografoDeConfraternizacaoRoute =
+  FotografoDeConfraternizacaoRouteImport.update({
+    id: '/fotografo-de-confraternizacao',
+    path: '/fotografo-de-confraternizacao',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FotografoDeFeiraDeNegociosRoute =
   FotografoDeFeiraDeNegociosRouteImport.update({
     id: '/fotografo-de-feira-de-negocios',
@@ -168,6 +210,11 @@ const FotolembrancaRoute = FotolembrancaRouteImport.update({
   path: '/fotolembranca',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FotosAereasEDroneRoute = FotosAereasEDroneRouteImport.update({
+  id: '/fotos-aereas-e-drone',
+  path: '/fotos-aereas-e-drone',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FotosCorporativasRoute = FotosCorporativasRouteImport.update({
   id: '/fotos-corporativas',
   path: '/fotos-corporativas',
@@ -179,6 +226,16 @@ const FotosProfissionaisMedicosRoute =
     path: '/fotos-profissionais-medicos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ImprensaRoute = ImprensaRouteImport.update({
+  id: '/imprensa',
+  path: '/imprensa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LlmsFullDottxtRoute = LlmsFullDottxtRouteImport.update({
+  id: '/llms-full.txt',
+  path: '/llms-full.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
@@ -401,22 +458,31 @@ export interface FileRoutesByFullPath {
   '/auth': typeof AuthRoute
   '/busca': typeof BuscaRoute
   '/contato': typeof ContatoRoute
+  '/corporate-photographer-sao-paulo': typeof CorporatePhotographerSaoPauloRoute
   '/depoimentos': typeof DepoimentosRoute
+  '/ensaio-editorial-e-moda': typeof EnsaioEditorialEModaRoute
   '/eventos-corporativos': typeof EventosCorporativosRoute
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
   '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
   '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-logistica': typeof FotografiaDeLogisticaRoute
   '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
+  '/fotografia-industrial': typeof FotografiaIndustrialRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
+  '/fotografia-para-laboratorios': typeof FotografiaParaLaboratoriosRoute
+  '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
   '/fotolembranca': typeof FotolembrancaRoute
+  '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
+  '/imprensa': typeof ImprensaRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
@@ -464,22 +530,31 @@ export interface FileRoutesByTo {
   '/auth': typeof AuthRoute
   '/busca': typeof BuscaRoute
   '/contato': typeof ContatoRoute
+  '/corporate-photographer-sao-paulo': typeof CorporatePhotographerSaoPauloRoute
   '/depoimentos': typeof DepoimentosRoute
+  '/ensaio-editorial-e-moda': typeof EnsaioEditorialEModaRoute
   '/eventos-corporativos': typeof EventosCorporativosRoute
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
   '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
   '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-logistica': typeof FotografiaDeLogisticaRoute
   '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
+  '/fotografia-industrial': typeof FotografiaIndustrialRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
+  '/fotografia-para-laboratorios': typeof FotografiaParaLaboratoriosRoute
+  '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
   '/fotolembranca': typeof FotolembrancaRoute
+  '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
+  '/imprensa': typeof ImprensaRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
@@ -529,22 +604,31 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/busca': typeof BuscaRoute
   '/contato': typeof ContatoRoute
+  '/corporate-photographer-sao-paulo': typeof CorporatePhotographerSaoPauloRoute
   '/depoimentos': typeof DepoimentosRoute
+  '/ensaio-editorial-e-moda': typeof EnsaioEditorialEModaRoute
   '/eventos-corporativos': typeof EventosCorporativosRoute
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
   '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
   '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-logistica': typeof FotografiaDeLogisticaRoute
   '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
+  '/fotografia-industrial': typeof FotografiaIndustrialRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
+  '/fotografia-para-laboratorios': typeof FotografiaParaLaboratoriosRoute
+  '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
   '/fotolembranca': typeof FotolembrancaRoute
+  '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
+  '/imprensa': typeof ImprensaRoute
+  '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
@@ -594,22 +678,31 @@ export interface FileRouteTypes {
     | '/auth'
     | '/busca'
     | '/contato'
+    | '/corporate-photographer-sao-paulo'
     | '/depoimentos'
+    | '/ensaio-editorial-e-moda'
     | '/eventos-corporativos'
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
     | '/fotografia-de-arquitetura'
     | '/fotografia-de-construcao'
+    | '/fotografia-de-logistica'
     | '/fotografia-de-produto'
     | '/fotografia-executiva'
+    | '/fotografia-industrial'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
+    | '/fotografia-para-laboratorios'
+    | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
     | '/fotolembranca'
+    | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
+    | '/imprensa'
+    | '/llms-full.txt'
     | '/llms.txt'
     | '/quanto-custa'
     | '/quem-e-o-ale'
@@ -657,22 +750,31 @@ export interface FileRouteTypes {
     | '/auth'
     | '/busca'
     | '/contato'
+    | '/corporate-photographer-sao-paulo'
     | '/depoimentos'
+    | '/ensaio-editorial-e-moda'
     | '/eventos-corporativos'
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
     | '/fotografia-de-arquitetura'
     | '/fotografia-de-construcao'
+    | '/fotografia-de-logistica'
     | '/fotografia-de-produto'
     | '/fotografia-executiva'
+    | '/fotografia-industrial'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
+    | '/fotografia-para-laboratorios'
+    | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
     | '/fotolembranca'
+    | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
+    | '/imprensa'
+    | '/llms-full.txt'
     | '/llms.txt'
     | '/quanto-custa'
     | '/quem-e-o-ale'
@@ -721,22 +823,31 @@ export interface FileRouteTypes {
     | '/auth'
     | '/busca'
     | '/contato'
+    | '/corporate-photographer-sao-paulo'
     | '/depoimentos'
+    | '/ensaio-editorial-e-moda'
     | '/eventos-corporativos'
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
     | '/fotografia-de-arquitetura'
     | '/fotografia-de-construcao'
+    | '/fotografia-de-logistica'
     | '/fotografia-de-produto'
     | '/fotografia-executiva'
+    | '/fotografia-industrial'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
+    | '/fotografia-para-laboratorios'
+    | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
     | '/fotolembranca'
+    | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
+    | '/imprensa'
+    | '/llms-full.txt'
     | '/llms.txt'
     | '/quanto-custa'
     | '/quem-e-o-ale'
@@ -786,22 +897,31 @@ export interface RootRouteChildren {
   AuthRoute: typeof AuthRoute
   BuscaRoute: typeof BuscaRoute
   ContatoRoute: typeof ContatoRoute
+  CorporatePhotographerSaoPauloRoute: typeof CorporatePhotographerSaoPauloRoute
   DepoimentosRoute: typeof DepoimentosRoute
+  EnsaioEditorialEModaRoute: typeof EnsaioEditorialEModaRoute
   EventosCorporativosRoute: typeof EventosCorporativosRoute
   FaqRoute: typeof FaqRoute
   FotoProfissionalRoute: typeof FotoProfissionalRoute
   FotoProfissionalParaLinkedinRoute: typeof FotoProfissionalParaLinkedinRoute
   FotografiaDeArquiteturaRoute: typeof FotografiaDeArquiteturaRoute
   FotografiaDeConstrucaoRoute: typeof FotografiaDeConstrucaoRoute
+  FotografiaDeLogisticaRoute: typeof FotografiaDeLogisticaRoute
   FotografiaDeProdutoRoute: typeof FotografiaDeProdutoRoute
   FotografiaExecutivaRoute: typeof FotografiaExecutivaRoute
+  FotografiaIndustrialRoute: typeof FotografiaIndustrialRoute
   FotografiaParaAdvogadosRoute: typeof FotografiaParaAdvogadosRoute
   FotografiaParaClinicasRoute: typeof FotografiaParaClinicasRoute
+  FotografiaParaLaboratoriosRoute: typeof FotografiaParaLaboratoriosRoute
+  FotografoDeConfraternizacaoRoute: typeof FotografoDeConfraternizacaoRoute
   FotografoDeFeiraDeNegociosRoute: typeof FotografoDeFeiraDeNegociosRoute
   FotografoEmpresarialRoute: typeof FotografoEmpresarialRoute
   FotolembrancaRoute: typeof FotolembrancaRoute
+  FotosAereasEDroneRoute: typeof FotosAereasEDroneRoute
   FotosCorporativasRoute: typeof FotosCorporativasRoute
   FotosProfissionaisMedicosRoute: typeof FotosProfissionaisMedicosRoute
+  ImprensaRoute: typeof ImprensaRoute
+  LlmsFullDottxtRoute: typeof LlmsFullDottxtRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
   QuantoCustaRoute: typeof QuantoCustaRoute
   QuemEOAleRoute: typeof QuemEOAleRoute
@@ -878,11 +998,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContatoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/corporate-photographer-sao-paulo': {
+      id: '/corporate-photographer-sao-paulo'
+      path: '/corporate-photographer-sao-paulo'
+      fullPath: '/corporate-photographer-sao-paulo'
+      preLoaderRoute: typeof CorporatePhotographerSaoPauloRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/depoimentos': {
       id: '/depoimentos'
       path: '/depoimentos'
       fullPath: '/depoimentos'
       preLoaderRoute: typeof DepoimentosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ensaio-editorial-e-moda': {
+      id: '/ensaio-editorial-e-moda'
+      path: '/ensaio-editorial-e-moda'
+      fullPath: '/ensaio-editorial-e-moda'
+      preLoaderRoute: typeof EnsaioEditorialEModaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/eventos-corporativos': {
@@ -927,6 +1061,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FotografiaDeConstrucaoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fotografia-de-logistica': {
+      id: '/fotografia-de-logistica'
+      path: '/fotografia-de-logistica'
+      fullPath: '/fotografia-de-logistica'
+      preLoaderRoute: typeof FotografiaDeLogisticaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fotografia-de-produto': {
       id: '/fotografia-de-produto'
       path: '/fotografia-de-produto'
@@ -941,6 +1082,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FotografiaExecutivaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fotografia-industrial': {
+      id: '/fotografia-industrial'
+      path: '/fotografia-industrial'
+      fullPath: '/fotografia-industrial'
+      preLoaderRoute: typeof FotografiaIndustrialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fotografia-para-advogados': {
       id: '/fotografia-para-advogados'
       path: '/fotografia-para-advogados'
@@ -953,6 +1101,20 @@ declare module '@tanstack/react-router' {
       path: '/fotografia-para-clinicas'
       fullPath: '/fotografia-para-clinicas'
       preLoaderRoute: typeof FotografiaParaClinicasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotografia-para-laboratorios': {
+      id: '/fotografia-para-laboratorios'
+      path: '/fotografia-para-laboratorios'
+      fullPath: '/fotografia-para-laboratorios'
+      preLoaderRoute: typeof FotografiaParaLaboratoriosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotografo-de-confraternizacao': {
+      id: '/fotografo-de-confraternizacao'
+      path: '/fotografo-de-confraternizacao'
+      fullPath: '/fotografo-de-confraternizacao'
+      preLoaderRoute: typeof FotografoDeConfraternizacaoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fotografo-de-feira-de-negocios': {
@@ -976,6 +1138,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FotolembrancaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fotos-aereas-e-drone': {
+      id: '/fotos-aereas-e-drone'
+      path: '/fotos-aereas-e-drone'
+      fullPath: '/fotos-aereas-e-drone'
+      preLoaderRoute: typeof FotosAereasEDroneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fotos-corporativas': {
       id: '/fotos-corporativas'
       path: '/fotos-corporativas'
@@ -988,6 +1157,20 @@ declare module '@tanstack/react-router' {
       path: '/fotos-profissionais-medicos'
       fullPath: '/fotos-profissionais-medicos'
       preLoaderRoute: typeof FotosProfissionaisMedicosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/imprensa': {
+      id: '/imprensa'
+      path: '/imprensa'
+      fullPath: '/imprensa'
+      preLoaderRoute: typeof ImprensaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/llms-full.txt': {
+      id: '/llms-full.txt'
+      path: '/llms-full.txt'
+      fullPath: '/llms-full.txt'
+      preLoaderRoute: typeof LlmsFullDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/llms.txt': {
@@ -1303,22 +1486,31 @@ const rootRouteChildren: RootRouteChildren = {
   AuthRoute: AuthRoute,
   BuscaRoute: BuscaRoute,
   ContatoRoute: ContatoRoute,
+  CorporatePhotographerSaoPauloRoute: CorporatePhotographerSaoPauloRoute,
   DepoimentosRoute: DepoimentosRoute,
+  EnsaioEditorialEModaRoute: EnsaioEditorialEModaRoute,
   EventosCorporativosRoute: EventosCorporativosRoute,
   FaqRoute: FaqRoute,
   FotoProfissionalRoute: FotoProfissionalRoute,
   FotoProfissionalParaLinkedinRoute: FotoProfissionalParaLinkedinRoute,
   FotografiaDeArquiteturaRoute: FotografiaDeArquiteturaRoute,
   FotografiaDeConstrucaoRoute: FotografiaDeConstrucaoRoute,
+  FotografiaDeLogisticaRoute: FotografiaDeLogisticaRoute,
   FotografiaDeProdutoRoute: FotografiaDeProdutoRoute,
   FotografiaExecutivaRoute: FotografiaExecutivaRoute,
+  FotografiaIndustrialRoute: FotografiaIndustrialRoute,
   FotografiaParaAdvogadosRoute: FotografiaParaAdvogadosRoute,
   FotografiaParaClinicasRoute: FotografiaParaClinicasRoute,
+  FotografiaParaLaboratoriosRoute: FotografiaParaLaboratoriosRoute,
+  FotografoDeConfraternizacaoRoute: FotografoDeConfraternizacaoRoute,
   FotografoDeFeiraDeNegociosRoute: FotografoDeFeiraDeNegociosRoute,
   FotografoEmpresarialRoute: FotografoEmpresarialRoute,
   FotolembrancaRoute: FotolembrancaRoute,
+  FotosAereasEDroneRoute: FotosAereasEDroneRoute,
   FotosCorporativasRoute: FotosCorporativasRoute,
   FotosProfissionaisMedicosRoute: FotosProfissionaisMedicosRoute,
+  ImprensaRoute: ImprensaRoute,
+  LlmsFullDottxtRoute: LlmsFullDottxtRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
   QuantoCustaRoute: QuantoCustaRoute,
   QuemEOAleRoute: QuemEOAleRoute,

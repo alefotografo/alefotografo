@@ -134,6 +134,63 @@ export type Database = {
         };
         Relationships: [];
       };
+      carteira_jobs: {
+        Row: {
+          ano: number;
+          cliente: string;
+          contato: string | null;
+          created_at: string;
+          data: string;
+          data_job: string | null;
+          email: string | null;
+          id: string;
+          nota_fiscal: string | null;
+          origem: string | null;
+          status: string;
+          telefone: string | null;
+          tipo_servico: string;
+          trabalho: string | null;
+          updated_at: string;
+          valor: number | null;
+        };
+        Insert: {
+          ano: number;
+          cliente: string;
+          contato?: string | null;
+          created_at?: string;
+          data?: string;
+          data_job?: string | null;
+          email?: string | null;
+          id?: string;
+          nota_fiscal?: string | null;
+          origem?: string | null;
+          status?: string;
+          telefone?: string | null;
+          tipo_servico: string;
+          trabalho?: string | null;
+          updated_at?: string;
+          valor?: number | null;
+        };
+        Update: {
+          ano?: number;
+          cliente?: string;
+          contato?: string | null;
+          created_at?: string;
+          data?: string;
+          data_job?: string | null;
+          email?: string | null;
+          id?: string;
+          nota_fiscal?: string | null;
+          origem?: string | null;
+          status?: string;
+          telefone?: string | null;
+          tipo_servico?: string;
+          trabalho?: string | null;
+          updated_at?: string;
+          valor?: number | null;
+        };
+        Relationships: [];
+      };
       prospex_blackweek: {
         Row: {
           campanha: string | null;

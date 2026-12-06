@@ -15,7 +15,7 @@ export const Route = createFileRoute("/sobre")({
     meta: buildMeta({
       title: "Alexandre Machado — fotógrafo de retrato corporativo",
       description:
-        "Sou Alexandre Machado, fotógrafo e diretor de imagem em São Paulo, com mais de 30 anos de experiência. Dirijo projetos de retrato e fotografia corporativa, executados por mim e/ou pela equipe conforme o escopo.",
+        "Sou Alexandre Machado, fotógrafo e diretor de imagem em São Paulo, com 35 anos de experiência. Dirijo projetos de retrato e fotografia corporativa, executados por mim e/ou pela equipe conforme o escopo.",
       path: "/sobre/",
       image:
         "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/PaginaConteudo/alexandre-machado-1.JPG",
@@ -44,7 +44,7 @@ export const Route = createFileRoute("/sobre")({
             alternateName: "Alê Fotógrafo",
             jobTitle: "Fotógrafo de retrato corporativo",
             description:
-              "Fotógrafo com mais de 30 anos de carreira em São Paulo, especializado em retrato profissional, headshot para LinkedIn e retratos de executivos e equipes.",
+              "Fotógrafo com 35 anos de carreira em São Paulo, especializado em retrato profissional, headshot para LinkedIn e retratos de executivos e equipes.",
             image:
               "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/PaginaConteudo/alexandre-machado-1.JPG",
             url: "https://alefotografo.com.br/quem-e-o-ale",
@@ -88,7 +88,7 @@ export const Route = createFileRoute("/sobre")({
               name: "Quem é Alexandre Machado, o Alê Fotógrafo?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Alexandre Machado, conhecido como Alê Fotógrafo, é fotógrafo de retrato corporativo e diretor de imagem em São Paulo com mais de 30 anos de experiência. Especializado em headshots para LinkedIn, retratos executivos, fotografia de médicos e advogados, e produções audiovisuais institucionais.",
+                text: "Alexandre Machado, conhecido como Alê Fotógrafo, é fotógrafo de retrato corporativo e diretor de imagem em São Paulo com 35 anos de experiência. Especializado em headshots para LinkedIn, retratos executivos, fotografia de médicos e advogados, e produções audiovisuais institucionais.",
               },
             },
             {
@@ -104,7 +104,7 @@ export const Route = createFileRoute("/sobre")({
               name: "Quanto tempo de experiência tem o Alê Fotógrafo?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Alexandre Machado tem mais de 30 anos de experiência em fotografia e produção de imagem, com centenas de projetos realizados para empresas, executivos, médicos, advogados e agências em São Paulo.",
+                text: "Alexandre Machado tem 35 anos de experiência em fotografia e produção de imagem, com centenas de projetos realizados para empresas, executivos, médicos, advogados e agências em São Paulo.",
               },
             },
           ],
@@ -135,7 +135,7 @@ function SobrePage() {
               Sou Alexandre Machado e dirijo projetos de fotografia corporativa
             </h1>
             <p className="mt-6 text-muted-foreground md:text-lg">
-              Mais de 30 anos fotografando pessoas em São Paulo: retrato profissional, headshot para
+              Há 35 anos fotografando pessoas em São Paulo: retrato profissional, headshot para
               LinkedIn, executivos, sócios e equipes. Em retratos individuais posso fotografar
               pessoalmente, conforme o formato contratado; em produções maiores, dirijo a execução
               com a equipe participando conforme o escopo.
@@ -208,7 +208,7 @@ function SobrePage() {
               {
                 icon: Camera,
                 title: "Luz de retrato",
-                desc: "30 anos de bagagem em iluminação de rosto, composição e retoque natural de pele.",
+                desc: "35 anos de bagagem em iluminação de rosto, composição e retoque natural de pele.",
               },
               {
                 icon: Zap,

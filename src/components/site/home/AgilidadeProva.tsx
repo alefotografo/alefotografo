@@ -37,9 +37,9 @@ export default function AgilidadeProva() {
               Experiência que acompanha cada produção
             </h2>
             <p className="mt-4 text-[16px] leading-[1.6] text-muted-foreground md:mt-6 md:text-[17px]">
-              Mais de três décadas de atuação profissional trouxeram experiência em diferentes
-              ambientes, segmentos e desafios de produção. Esse repertório orienta o planejamento, a
-              execução e a entrega de cada projeto.
+              35 anos de atuação profissional trouxeram experiência em diferentes ambientes,
+              segmentos e desafios de produção. Esse repertório orienta o planejamento, a execução e
+              a entrega de cada projeto.
             </p>
           </div>
 

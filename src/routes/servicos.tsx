@@ -78,7 +78,10 @@ type CardLink =
         | "/fotografia-para-clinicas/"
         | "/fotografia-para-advogados/"
         | "/fotografo-empresarial/"
-        | "/fotografo-de-feira-de-negocios/";
+        | "/fotografo-de-feira-de-negocios/"
+        | "/fotografia-de-arquitetura/"
+        | "/fotografia-de-construcao/"
+        | "/fotografia-de-produto/";
     }
   | { kind: "gallery"; slug: string };
 
@@ -169,6 +172,24 @@ const PUBLICOS: ServiceCard[] = [
     line: "Fotos de grupo em estúdio ou no escritório.",
     cover: cover("fotografo-de-grupos-times-e-equipes"),
     link: { kind: "gallery", slug: "fotografo-de-grupos-times-e-equipes" },
+  },
+  {
+    title: "Arquitetura e interiores",
+    line: "Edifícios, ambientes e empreendimentos.",
+    cover: cover("fotografo-de-arquitetura-e-interiores"),
+    link: { kind: "route", to: "/fotografia-de-arquitetura/" },
+  },
+  {
+    title: "Obras e construção",
+    line: "Acompanhamento datado de etapas.",
+    cover: cover("fotografia-industrial"),
+    link: { kind: "route", to: "/fotografia-de-construcao/" },
+  },
+  {
+    title: "Produto e still",
+    line: "Food, catálogo e e-commerce.",
+    cover: cover("fotografo-de-culinaria"),
+    link: { kind: "route", to: "/fotografia-de-produto/" },
   },
 ];
 

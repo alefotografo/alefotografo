@@ -9,6 +9,9 @@ import { FaqList } from "@/components/site/Faq";
 import type { Faq } from "@/lib/faqs";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
+import { SectionCta } from "@/components/site/SectionCta";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import { BlockText } from "@/components/site/BlockText";
@@ -231,7 +234,7 @@ function FotosCorporativasPage() {
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
             Retratos profissionais, equipes, escritório, eventos e produtos — produzidos por{" "}
-            {site.fullName}, com 30 anos fotografando empresas na Grande São Paulo. Na operação
+            {site.fullName}, com 35 anos fotografando empresas na Grande São Paulo. Na operação
             logística, esse material inclui frota, armazéns e centros de distribuição, como mostra a
             página de{" "}
             <Link
@@ -261,6 +264,15 @@ function FotosCorporativasPage() {
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <div className="pt-10">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/fotos-corporativas/"] ?? []} />
+      </div>
+
+      <SectionCta
+        message="Olá Alexandre, quero um orçamento de fotos corporativas para minha empresa. Pode me ajudar?"
+        title="Orçamento para fotos corporativas"
+      />
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

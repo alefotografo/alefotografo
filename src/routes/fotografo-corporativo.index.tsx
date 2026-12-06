@@ -67,7 +67,7 @@ export const Route = createFileRoute("/fotografo-corporativo/")({
     meta: buildMeta({
       title: "Fotógrafo Corporativo SP | 30 Anos, Nota 4,9",
       description:
-        "Fotógrafo corporativo em São Paulo com mais de 30 anos de experiência. Veja trabalhos para empresas, executivos, indústria, logística, saúde e eventos.",
+        "Fotógrafo corporativo em São Paulo com 35 anos de experiência. Veja trabalhos para empresas, executivos, indústria, logística, saúde e eventos.",
       path: "/fotografo-corporativo/",
     }),
     links: [{ rel: "canonical", href: "https://alefotografo.com.br/fotografo-corporativo/" }],
@@ -123,9 +123,9 @@ function PortfolioIndex() {
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg" data-answer-block>
             Fotógrafo corporativo em São Paulo é o profissional que produz retratos de executivos,
             fotos de equipe, ambientes de trabalho e eventos empresariais para comunicação da
-            empresa. O Alê Fotógrafo atende há mais de 30 anos empresas de todos os portes em São
-            Paulo e Grande SP, com direção de pose, entrega rápida e nota fiscal — do retrato
-            individual para o LinkedIn à cobertura completa de convenções.
+            empresa. O Alê Fotógrafo atende há 35 anos empresas de todos os portes em São Paulo e
+            Grande SP, com direção de pose, entrega rápida e nota fiscal — do retrato individual
+            para o LinkedIn à cobertura completa de convenções.
           </p>
         </div>
       </section>
@@ -570,7 +570,7 @@ function PortfolioIndex() {
         </p>
 
         <h2 className="mt-12 font-display text-2xl font-semibold md:text-3xl">
-          30 anos de fotografia corporativa em São Paulo
+          35 anos de fotografia corporativa em São Paulo
         </h2>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Experiência em fotografia corporativa não é um número de marketing — é o que resolve o
@@ -814,6 +814,8 @@ function PortfolioIndex() {
             ))}
         </div>
       </section>
+
+      <ClientsWall />
 
       {/* FAQ visível */}
       <section className="border-t border-border bg-surface">

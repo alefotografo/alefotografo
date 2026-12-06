@@ -254,7 +254,7 @@ export const PROCESSO = [
 
 export const DIFERENCIAIS = [
   {
-    title: "Mais de 30 anos em imagem corporativa",
+    title: "Há 35 anos em imagem corporativa",
     text: "Repertório em indústria, logística, saúde, jurídico e eventos.",
   },
   {

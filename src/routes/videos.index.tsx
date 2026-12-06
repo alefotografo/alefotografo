@@ -197,7 +197,7 @@ function VideosIndex() {
       <section className="border-b border-border">
         <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-ember">
-            +30 anos produzindo imagem corporativa
+            +35 anos produzindo imagem corporativa
           </p>
           <h1 className="max-w-4xl font-display text-4xl font-semibold leading-tight text-balance md:text-6xl">
             Vídeos corporativos em {site.city} para empresas que precisam vender, treinar e
@@ -205,8 +205,8 @@ function VideosIndex() {
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg text-pretty">
             Produção de vídeo institucional, treinamento, integração, depoimentos, eventos
-            corporativos e conteúdo para comunicação empresarial. Roteiro, captação e edição com
-            mais de 30 anos de bagagem — em {site.city} e em todo o Brasil.
+            corporativos e conteúdo para comunicação empresarial. Roteiro, captação e edição com 35
+            anos de bagagem — em {site.city} e em todo o Brasil.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
@@ -282,8 +282,7 @@ function VideosIndex() {
       <section className="border-b border-border bg-surface" aria-label="Empresas atendidas">
         <div className="mx-auto max-w-7xl px-5 py-10 md:px-8 md:py-12">
           <p className="text-sm text-muted-foreground text-pretty md:text-base">
-            Mais de 30 anos atendendo empresas como{" "}
-            <strong className="text-foreground">Tecnisa</strong>,{" "}
+            Há 35 anos atendendo empresas como <strong className="text-foreground">Tecnisa</strong>,{" "}
             <strong className="text-foreground">Convatec</strong>,{" "}
             <strong className="text-foreground">Accor</strong>,{" "}
             <strong className="text-foreground">ABRADILAN</strong>,{" "}
@@ -488,9 +487,8 @@ function VideosIndex() {
             Frentes de produção, um único padrão de qualidade.
           </h2>
           <p className="mt-4 max-w-2xl text-muted-foreground text-pretty">
-            Todos os vídeos podem ser assistidos aqui mesmo, organizados por categoria — é só
-            tocar no play da capa. Expanda cada categoria para conferir mais cases do mesmo
-            serviço.
+            Todos os vídeos podem ser assistidos aqui mesmo, organizados por categoria — é só tocar
+            no play da capa. Expanda cada categoria para conferir mais cases do mesmo serviço.
           </p>
 
           {q ? (
@@ -757,9 +755,9 @@ function VideosIndex() {
                 Imagem corporativa com intenção estratégica, não apenas estética.
               </h2>
               <p className="mt-5 text-muted-foreground text-pretty">
-                Sou Alexandre Machado, o Alê Fotógrafo. Há mais de 30 anos atendo empresas em{" "}
-                {site.city} com fotografia corporativa, retratos profissionais, cobertura de eventos
-                e vídeo institucional.
+                Sou Alexandre Machado, o Alê Fotógrafo. Há 35 anos atendo empresas em {site.city}{" "}
+                com fotografia corporativa, retratos profissionais, cobertura de eventos e vídeo
+                institucional.
               </p>
               <p className="mt-4 text-muted-foreground text-pretty">
                 Entendo o posicionamento, o público e o objetivo da comunicação antes de iniciar

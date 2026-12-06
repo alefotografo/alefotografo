@@ -78,7 +78,7 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
             "Fotografia corporativa é tudo aquilo que a empresa usa para se apresentar sem estar presente: o retrato do sócio na proposta comercial, a foto da equipe na página “quem somos”, o registro do escritório, da linha de produção, de uma reunião real acontecendo. Não é uma foto bonita isolada — é um conjunto coerente, com a mesma luz, o mesmo tratamento e a mesma intenção.",
           ],
           [
-            "Sou Alexandre Machado. Trabalho com fotografia corporativa em São Paulo há mais de 30 anos e participo da direção dos projetos. Conforme o escopo, a produção é executada por mim e/ou pela equipe, mantendo o mesmo padrão de direção, iluminação e tratamento. Quando o assunto é ",
+            "Sou Alexandre Machado. Trabalho com fotografia corporativa em São Paulo há 35 anos e participo da direção dos projetos. Conforme o escopo, a produção é executada por mim e/ou pela equipe, mantendo o mesmo padrão de direção, iluminação e tratamento. Quando o assunto é ",
             { to: RETRATO, label: "retratos de liderança e equipe" },
             ", essa continuidade importa mais do que equipamento — é o que faz o CEO e o analista recém-contratado parecerem parte da mesma empresa.",
           ],

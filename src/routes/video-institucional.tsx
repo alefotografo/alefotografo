@@ -385,7 +385,13 @@ function VideoInstitucional() {
                       <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                       <div className="absolute inset-0 flex items-center justify-center">
                         <span className="rounded-full bg-ember/90 p-4 text-accent-foreground shadow-lg transition-transform group-hover:scale-110">
-                          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                          <svg
+                            viewBox="0 0 24 24"
+                            width="18"
+                            height="18"
+                            fill="currentColor"
+                            aria-hidden="true"
+                          >
                             <path d="M8 5v14l11-7z" />
                           </svg>
                         </span>
@@ -474,7 +480,7 @@ function VideoInstitucional() {
             Experiência em produções para diferentes segmentos
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
-            São mais de 30 anos produzindo imagem corporativa para empresas de logística, indústria,
+            São 35 anos produzindo imagem corporativa para empresas de logística, indústria,
             química, financeiro e jurídico, entre outros setores. Essa bagagem permite entrar em
             operações, plantas, centros de distribuição e escritórios com agilidade, respeitando
             rotina, segurança e cronograma de cada empresa.

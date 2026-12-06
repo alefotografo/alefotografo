@@ -145,7 +145,10 @@ export function Concierge() {
           {/* Mensagens */}
           <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4">
             {msgs.map((m, i) => (
-              <div key={i} className={m.role === "user" ? "flex justify-end" : "flex justify-start"}>
+              <div
+                key={i}
+                className={m.role === "user" ? "flex justify-end" : "flex justify-start"}
+              >
                 <p
                   className={`max-w-[85%] whitespace-pre-line rounded-sm px-3 py-2 text-sm leading-relaxed ${
                     m.role === "user"

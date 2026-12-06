@@ -28,6 +28,9 @@ const HomeAbout = lazyAfterInteractive(() => import("@/components/site/home/Home
 const HomeBlog = lazyAfterInteractive(() => import("@/components/site/home/HomeBlog"));
 const HomeFaq = lazyAfterInteractive(() => import("@/components/site/home/HomeFaq"));
 const HomeCta = lazyAfterInteractive(() => import("@/components/site/home/HomeCta"));
+const ClientsWall = lazyAfterInteractive(() =>
+  import("@/components/site/ClientsWall").then((module) => ({ default: module.ClientsWall })),
+);
 
 const HOME_TITLE = "Fotógrafo Corporativo em São Paulo | Fotografia Profissional";
 const HOME_DESCRIPTION =
@@ -110,6 +113,7 @@ function Home() {
         <RetratoProfissional />
         <HomeSelectedWorks />
         <SegmentGrid />
+        <ClientsWall />
         <HomeAbout />
         <HomeBlog />
         <HomeFaq />

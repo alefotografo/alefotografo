@@ -382,7 +382,7 @@ export function Footer() {
               </a>
             </div>
             <p className="text-center md:text-left">
-              Alexandre Machado Fotografia — CNPJ {site.cnpj} — 30+ anos de experiência
+              Alexandre Machado Fotografia — CNPJ {site.cnpj} — 35+ anos de experiência
             </p>
           </div>
           <p>

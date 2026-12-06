@@ -93,6 +93,30 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.9",
           },
           {
+            path: "/fotografia-de-arquitetura/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
+            path: "/fotografia-de-construcao/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
+            path: "/fotografia-de-produto/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
+            path: "/quanto-custa/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "monthly",
+            priority: "0.8",
+          },
+          {
             path: "/fotografia-para-advogados/",
             lastmod: CORE_LASTMOD,
             changefreq: "weekly",

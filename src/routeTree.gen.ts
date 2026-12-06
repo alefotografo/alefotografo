@@ -19,6 +19,9 @@ import { Route as EventosCorporativosRouteImport } from './routes/eventos-corpor
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FotoProfissionalRouteImport } from './routes/foto-profissional'
 import { Route as FotoProfissionalParaLinkedinRouteImport } from './routes/foto-profissional-para-linkedin'
+import { Route as FotografiaDeArquiteturaRouteImport } from './routes/fotografia-de-arquitetura'
+import { Route as FotografiaDeConstrucaoRouteImport } from './routes/fotografia-de-construcao'
+import { Route as FotografiaDeProdutoRouteImport } from './routes/fotografia-de-produto'
 import { Route as FotografiaExecutivaRouteImport } from './routes/fotografia-executiva'
 import { Route as FotografiaParaAdvogadosRouteImport } from './routes/fotografia-para-advogados'
 import { Route as FotografiaParaClinicasRouteImport } from './routes/fotografia-para-clinicas'
@@ -28,6 +31,7 @@ import { Route as FotolembrancaRouteImport } from './routes/fotolembranca'
 import { Route as FotosCorporativasRouteImport } from './routes/fotos-corporativas'
 import { Route as FotosProfissionaisMedicosRouteImport } from './routes/fotos-profissionais-medicos'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as QuantoCustaRouteImport } from './routes/quanto-custa'
 import { Route as QuemEOAleRouteImport } from './routes/quem-e-o-ale'
 import { Route as ServicosRouteImport } from './routes/servicos'
 import { Route as SitemapIndexDotxmlRouteImport } from './routes/sitemap-index[.]xml'
@@ -118,6 +122,21 @@ const FotoProfissionalParaLinkedinRoute =
     path: '/foto-profissional-para-linkedin',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FotografiaDeArquiteturaRoute = FotografiaDeArquiteturaRouteImport.update({
+  id: '/fotografia-de-arquitetura',
+  path: '/fotografia-de-arquitetura',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FotografiaDeConstrucaoRoute = FotografiaDeConstrucaoRouteImport.update({
+  id: '/fotografia-de-construcao',
+  path: '/fotografia-de-construcao',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FotografiaDeProdutoRoute = FotografiaDeProdutoRouteImport.update({
+  id: '/fotografia-de-produto',
+  path: '/fotografia-de-produto',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FotografiaExecutivaRoute = FotografiaExecutivaRouteImport.update({
   id: '/fotografia-executiva',
   path: '/fotografia-executiva',
@@ -163,6 +182,11 @@ const FotosProfissionaisMedicosRoute =
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuantoCustaRoute = QuantoCustaRouteImport.update({
+  id: '/quanto-custa',
+  path: '/quanto-custa',
   getParentRoute: () => rootRouteImport,
 } as any)
 const QuemEOAleRoute = QuemEOAleRouteImport.update({
@@ -382,6 +406,9 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
+  '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
+  '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
@@ -391,6 +418,7 @@ export interface FileRoutesByFullPath {
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
   '/sitemap-index.xml': typeof SitemapIndexDotxmlRoute
@@ -441,6 +469,9 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
+  '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
+  '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
@@ -450,6 +481,7 @@ export interface FileRoutesByTo {
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
   '/sitemap-index.xml': typeof SitemapIndexDotxmlRoute
@@ -502,6 +534,9 @@ export interface FileRoutesById {
   '/faq': typeof FaqRoute
   '/foto-profissional': typeof FotoProfissionalRoute
   '/foto-profissional-para-linkedin': typeof FotoProfissionalParaLinkedinRoute
+  '/fotografia-de-arquitetura': typeof FotografiaDeArquiteturaRoute
+  '/fotografia-de-construcao': typeof FotografiaDeConstrucaoRoute
+  '/fotografia-de-produto': typeof FotografiaDeProdutoRoute
   '/fotografia-executiva': typeof FotografiaExecutivaRoute
   '/fotografia-para-advogados': typeof FotografiaParaAdvogadosRoute
   '/fotografia-para-clinicas': typeof FotografiaParaClinicasRoute
@@ -511,6 +546,7 @@ export interface FileRoutesById {
   '/fotos-corporativas': typeof FotosCorporativasRoute
   '/fotos-profissionais-medicos': typeof FotosProfissionaisMedicosRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
   '/sitemap-index.xml': typeof SitemapIndexDotxmlRoute
@@ -563,6 +599,9 @@ export interface FileRouteTypes {
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
+    | '/fotografia-de-arquitetura'
+    | '/fotografia-de-construcao'
+    | '/fotografia-de-produto'
     | '/fotografia-executiva'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
@@ -572,6 +611,7 @@ export interface FileRouteTypes {
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
+    | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
     | '/sitemap-index.xml'
@@ -622,6 +662,9 @@ export interface FileRouteTypes {
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
+    | '/fotografia-de-arquitetura'
+    | '/fotografia-de-construcao'
+    | '/fotografia-de-produto'
     | '/fotografia-executiva'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
@@ -631,6 +674,7 @@ export interface FileRouteTypes {
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
+    | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
     | '/sitemap-index.xml'
@@ -682,6 +726,9 @@ export interface FileRouteTypes {
     | '/faq'
     | '/foto-profissional'
     | '/foto-profissional-para-linkedin'
+    | '/fotografia-de-arquitetura'
+    | '/fotografia-de-construcao'
+    | '/fotografia-de-produto'
     | '/fotografia-executiva'
     | '/fotografia-para-advogados'
     | '/fotografia-para-clinicas'
@@ -691,6 +738,7 @@ export interface FileRouteTypes {
     | '/fotos-corporativas'
     | '/fotos-profissionais-medicos'
     | '/llms.txt'
+    | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
     | '/sitemap-index.xml'
@@ -743,6 +791,9 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRoute
   FotoProfissionalRoute: typeof FotoProfissionalRoute
   FotoProfissionalParaLinkedinRoute: typeof FotoProfissionalParaLinkedinRoute
+  FotografiaDeArquiteturaRoute: typeof FotografiaDeArquiteturaRoute
+  FotografiaDeConstrucaoRoute: typeof FotografiaDeConstrucaoRoute
+  FotografiaDeProdutoRoute: typeof FotografiaDeProdutoRoute
   FotografiaExecutivaRoute: typeof FotografiaExecutivaRoute
   FotografiaParaAdvogadosRoute: typeof FotografiaParaAdvogadosRoute
   FotografiaParaClinicasRoute: typeof FotografiaParaClinicasRoute
@@ -752,6 +803,7 @@ export interface RootRouteChildren {
   FotosCorporativasRoute: typeof FotosCorporativasRoute
   FotosProfissionaisMedicosRoute: typeof FotosProfissionaisMedicosRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  QuantoCustaRoute: typeof QuantoCustaRoute
   QuemEOAleRoute: typeof QuemEOAleRoute
   ServicosRoute: typeof ServicosRoute
   SitemapIndexDotxmlRoute: typeof SitemapIndexDotxmlRoute
@@ -861,6 +913,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FotoProfissionalParaLinkedinRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fotografia-de-arquitetura': {
+      id: '/fotografia-de-arquitetura'
+      path: '/fotografia-de-arquitetura'
+      fullPath: '/fotografia-de-arquitetura'
+      preLoaderRoute: typeof FotografiaDeArquiteturaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotografia-de-construcao': {
+      id: '/fotografia-de-construcao'
+      path: '/fotografia-de-construcao'
+      fullPath: '/fotografia-de-construcao'
+      preLoaderRoute: typeof FotografiaDeConstrucaoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotografia-de-produto': {
+      id: '/fotografia-de-produto'
+      path: '/fotografia-de-produto'
+      fullPath: '/fotografia-de-produto'
+      preLoaderRoute: typeof FotografiaDeProdutoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fotografia-executiva': {
       id: '/fotografia-executiva'
       path: '/fotografia-executiva'
@@ -922,6 +995,13 @@ declare module '@tanstack/react-router' {
       path: '/llms.txt'
       fullPath: '/llms.txt'
       preLoaderRoute: typeof LlmsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quanto-custa': {
+      id: '/quanto-custa'
+      path: '/quanto-custa'
+      fullPath: '/quanto-custa'
+      preLoaderRoute: typeof QuantoCustaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/quem-e-o-ale': {
@@ -1228,6 +1308,9 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRoute,
   FotoProfissionalRoute: FotoProfissionalRoute,
   FotoProfissionalParaLinkedinRoute: FotoProfissionalParaLinkedinRoute,
+  FotografiaDeArquiteturaRoute: FotografiaDeArquiteturaRoute,
+  FotografiaDeConstrucaoRoute: FotografiaDeConstrucaoRoute,
+  FotografiaDeProdutoRoute: FotografiaDeProdutoRoute,
   FotografiaExecutivaRoute: FotografiaExecutivaRoute,
   FotografiaParaAdvogadosRoute: FotografiaParaAdvogadosRoute,
   FotografiaParaClinicasRoute: FotografiaParaClinicasRoute,
@@ -1237,6 +1320,7 @@ const rootRouteChildren: RootRouteChildren = {
   FotosCorporativasRoute: FotosCorporativasRoute,
   FotosProfissionaisMedicosRoute: FotosProfissionaisMedicosRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  QuantoCustaRoute: QuantoCustaRoute,
   QuemEOAleRoute: QuemEOAleRoute,
   ServicosRoute: ServicosRoute,
   SitemapIndexDotxmlRoute: SitemapIndexDotxmlRoute,
@@ -1277,3 +1361,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

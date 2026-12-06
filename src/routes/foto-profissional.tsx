@@ -8,6 +8,9 @@ import { aggregateRatingSchema, reviewSchema } from "@/data/reviews";
 import { waLink } from "@/lib/whatsapp";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
+import { SectionCta } from "@/components/site/SectionCta";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+import { SERVICE_PHOTO_STRIPS } from "@/data/servicePhotoStrips";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
 import type { Faq } from "@/lib/faqs";
@@ -22,7 +25,7 @@ const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
 // CTR 0,28% (itr.1). Rollback: reverter este commit. Não alterar H1.
 const TITLE = "Foto Profissional em SP: Direção + Orçamento em 1 Dia Útil";
 const DESCRIPTION =
-  "Sessão executiva com direção de poses, em estúdio ou escritório. Foto para LinkedIn, site e comunicação corporativa. Orçamento em 1 dia útil.";
+  "Sessão executiva com direção de poses, em estúdio ou escritório. Foto para LinkedIn, site e comunicação corporativa. Orçamento em 1 dia útil. 35+ anos de experiência.";
 
 const GALLERY_SLUGS = [
   "retrato-corporativo",
@@ -251,8 +254,8 @@ function FotoProfissionalPage() {
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
             Retratos com direção de pose, luz controlada e enquadramentos prontos para LinkedIn,
-            currículo, site e imprensa. Produção por {site.fullName}, com mais de 30 anos
-            fotografando executivos, médicos, advogados e empresas.
+            currículo, site e imprensa. Produção por {site.fullName}, com 35 anos fotografando
+            executivos, médicos, advogados e empresas.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -278,13 +281,22 @@ function FotoProfissionalPage() {
             </Link>
           </div>
           <p className="mt-6 text-sm text-muted-foreground">
-            30+ anos de experiência · Atendimento em São Paulo · Executivos, médicos, advogados e
+            35+ anos de experiência · Atendimento em São Paulo · Executivos, médicos, advogados e
             empresas
           </p>
         </div>
       </section>
 
       <StatsBand items={serviceStats()} />
+
+      <div className="pt-10">
+        <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/foto-profissional/"] ?? []} />
+      </div>
+
+      <SectionCta
+        message="Olá Alexandre, quero agendar uma sessão de foto profissional. Pode me passar valores e disponibilidade?"
+        title="Agendar sessão de foto profissional"
+      />
 
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p

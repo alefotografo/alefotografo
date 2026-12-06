@@ -32,8 +32,8 @@ export default function HomeAbout() {
             Experiência à frente de cada projeto
           </h2>
           <p className="mt-6 text-base text-muted-foreground md:text-lg text-pretty">
-            Alexandre Machado atua com fotografia profissional há mais de três décadas e está à
-            frente da direção das produções da Ale Fotógrafo.
+            Alexandre Machado atua com fotografia profissional há 35 anos e está à frente da direção
+            das produções da Ale Fotógrafo.
           </p>
           <p className="mt-4 text-muted-foreground">
             A experiência construída em projetos para empresas, executivos, indústrias, eventos e

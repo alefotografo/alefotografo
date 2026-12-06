@@ -11,7 +11,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "retrato-corporativo": {
     title: "Retrato Corporativo em SP | Orçamento em 1 Dia Útil",
     description:
-      "Retrato corporativo em São Paulo e Grande SP: direção de pose, luz e edição para LinkedIn e site. 30 anos de experiência, nota 4,9 (144 avaliações) e orçamento em até 1 dia útil.",
+      "Retrato corporativo em São Paulo e Grande SP: direção de pose, luz e edição para LinkedIn e site. 35 anos de experiência, nota 4,9 (144 avaliações) e orçamento em até 1 dia útil.",
   },
   "fotografo-de-retratos-corporativos": {
     title: "Retratos Profissionais em São Paulo | Ensaio Executivo",
@@ -57,12 +57,12 @@ export const categorySeo: Record<string, CategorySeo> = {
   "fotografo-profissional-em-sao-paulo": {
     title: "Fotógrafo Profissional em São Paulo | Alexandre Machado",
     description:
-      "Fotógrafo profissional em São Paulo com mais de 30 anos de experiência em produções para empresas, executivos, profissionais, eventos e diferentes segmentos.",
+      "Fotógrafo profissional em São Paulo com 35 anos de experiência em produções para empresas, executivos, profissionais, eventos e diferentes segmentos.",
   },
   "fotografia-corporativa-em-sao-paulo": {
     title: "Fotografia Corporativa em SP | Orçamento em 1 Dia Útil",
     description:
-      "Fotografia corporativa em São Paulo: retratos de equipe, ambientes e operação na sua empresa. 30 anos de experiência, nota 4,9 (144 avaliações) e prévia das fotos no mesmo dia quando prevista no escopo.",
+      "Fotografia corporativa em São Paulo: retratos de equipe, ambientes e operação na sua empresa. 35 anos de experiência, nota 4,9 (144 avaliações) e prévia das fotos no mesmo dia quando prevista no escopo.",
   },
   "ensaio-fotografico-para-dentistas": {
     title: "Ensaio Fotográfico para Dentistas em SP | Consultório",

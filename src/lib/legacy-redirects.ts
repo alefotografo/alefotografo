@@ -100,6 +100,21 @@ const OWN_ROUTES = new Set([
   "/foto-profissional",
   "/foto-profissional-para-linkedin",
   "/fotografia-para-clinicas",
+  // Páginas dedicadas novas — protegem contra a regra legada de slug de
+  // galeria fora do prefixo (ex.: /fotografia-industrial/ existiria como
+  // redirect para a galeria sem estes itens).
+  "/fotografia-de-arquitetura",
+  "/fotografia-de-construcao",
+  "/fotografia-de-produto",
+  "/quanto-custa",
+  "/fotografia-industrial",
+  "/fotografia-de-logistica",
+  "/fotografo-de-confraternizacao",
+  "/fotos-aereas-e-drone",
+  "/ensaio-editorial-e-moda",
+  "/fotografia-para-laboratorios",
+  "/corporate-photographer-sao-paulo",
+  "/imprensa",
 ]);
 
 // Mapeamentos exatos.

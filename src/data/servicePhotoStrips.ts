@@ -135,4 +135,76 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Fotografia de feiras e stands em São Paulo — foto 1",
     },
   ],
+  "/fotografia-industrial/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Fotografia industrial em São Paulo — máquinas e planta fabril",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_dsc7266.jpg",
+      alt: "Fotografia industrial em São Paulo — equipe em operação",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_maqplashigh.jpg",
+      alt: "Fotografia industrial em São Paulo — linha de produção",
+    },
+  ],
+  "/fotografia-de-logistica/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
+      alt: "Fotografia de logística em São Paulo — centro de distribuição",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-12.JPG",
+      alt: "Fotografia de logística em São Paulo — operação de armazém",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_fotografo-de-logistica-1.jpg",
+      alt: "Fotografia de logística em São Paulo — frota e expedição",
+    },
+  ],
+  "/fotografo-de-confraternizacao/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-701.jpg",
+      alt: "Fotografia de confraternização de empresa em São Paulo — festa da firma",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
+      alt: "Fotografia de confraternização de empresa em São Paulo — integração da equipe",
+    },
+  ],
+  "/fotos-aereas-e-drone/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66650/fotos-aereas_fotos-aereas-de-empresas-empreendimentos-captadas-por-drone-helicopetero-fotografo-aereo-especializado-2.jpg",
+      alt: "Fotos aéreas com drone para empresas em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66650/fotos-aereas_fotos-aereas-de-empresas-empreendimentos-captadas-por-drone-helicopetero-fotografo-aereo-especializado-4.jpg",
+      alt: "Fotos aéreas com drone para empresas em São Paulo — foto 2",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66650/fotos-aereas_fotos-aereas-de-empresas-empreendimentos-captadas-por-drone-helicopetero-fotografo-aereo-especializado-5.jpg",
+      alt: "Fotos aéreas com drone para empresas em São Paulo — foto 3",
+    },
+  ],
+  "/ensaio-editorial-e-moda/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_mila-rodrigues-da-silva-4.jpg",
+      alt: "Ensaio editorial feminino em São Paulo — retrato autoral",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_ana-lucia-oliveira-di-bartolomeo-2.jpg",
+      alt: "Ensaio editorial em São Paulo — retrato em locação",
+    },
+  ],
+  "/corporate-photographer-sao-paulo/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-224.jpg",
+      alt: "Corporate photography in São Paulo — company image bank",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-39.jpg",
+      alt: "Corporate photography in São Paulo — business environments",
+    },
+  ],
 };

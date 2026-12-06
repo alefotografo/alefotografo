@@ -354,6 +354,44 @@ function ServicosPage() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-7xl px-5 py-14 md:px-8 md:py-16">
+        <h2 className="font-display text-2xl font-semibold md:text-3xl">
+          Especialidades com página dedicada
+        </h2>
+        <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+          Páginas completas com explicação do serviço, fotos do acervo, perguntas frequentes e
+          orçamento direto.
+        </p>
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { to: "/fotografia-de-arquitetura/", label: "Arquitetura e interiores" },
+            { to: "/fotografia-de-construcao/", label: "Construção civil e obras" },
+            { to: "/fotografia-de-produto/", label: "Produto e still" },
+            { to: "/fotografia-industrial/", label: "Industrial e fábricas" },
+            { to: "/fotografia-de-logistica/", label: "Logística e CD" },
+            { to: "/fotografo-de-confraternizacao/", label: "Confraternização e fim de ano" },
+            { to: "/fotos-aereas-e-drone/", label: "Fotos aéreas e drone" },
+            { to: "/ensaio-editorial-e-moda/", label: "Editorial e moda" },
+            { to: "/fotografia-para-laboratorios/", label: "Laboratórios e saúde" },
+            { to: "/quanto-custa/", label: "Quanto custa (guia 2026)" },
+            { to: "/corporate-photographer-sao-paulo/", label: "Corporate photographer (EN)" },
+            { to: "/imprensa/", label: "Imprensa e media kit" },
+          ].map((l) => (
+            <li key={l.to}>
+              <Link
+                to={l.to}
+                className="group flex items-center justify-between rounded-sm border border-border bg-surface px-5 py-4 transition-colors hover:border-ember"
+              >
+                <span className="font-display text-sm font-semibold group-hover:text-ember">
+                  {l.label}
+                </span>
+                <ArrowUpRight size={14} className="text-muted-foreground group-hover:text-ember" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <section className="border-t border-border bg-surface">
         <div className="mx-auto max-w-3xl px-5 py-16 text-center md:px-8">
           <h2 className="font-display text-2xl font-semibold md:text-3xl">

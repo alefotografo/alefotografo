@@ -366,6 +366,218 @@ export const FULL_PAGES: FullPage[] = [
       },
     ],
   },
+  {
+    url: `${B}/fotografia-de-arquitetura/`,
+    title: "Fotografia de arquitetura e interiores em São Paulo",
+    answer:
+      "Fotografia de arquitetura e interiores é o registro profissional de edifícios, ambientes corporativos, obras e empreendimentos, com correção de perspectiva e iluminação controlada. Atendemos arquitetos, construtoras, incorporadoras e empresas em São Paulo e região, com entrega tratada em até 3 dias úteis.",
+    sections: [
+      {
+        h: "Fachadas e externas",
+        p: "Diurnas, noturnas e em diferentes horários de luz, com linhas corrigidas e enquadramentos que valorizam volumetria, revestimentos e sinalização da marca no edifício.",
+      },
+      {
+        h: "Interiores corporativos",
+        p: "Recepções, salas de reunião, áreas de convivência, escritórios e plantas abertas fotografados com luz equilibrada — as imagens que acompanham matérias, recrutamento e comunicação institucional.",
+      },
+      {
+        h: "Empreendimentos imobiliários",
+        p: "Apartamento decorado, áreas comuns, fachada e implantação para lançamentos: material para portais imobiliários, folders de vendas e campanhas de lançamento.",
+      },
+      {
+        h: "Obras e cronologia",
+        p: "Séries datadas de acompanhamento de obra para construtoras e incorporadoras: registro de método construtivo, estrutura, avanço de etapas e condição do canteiro.",
+      },
+      {
+        h: "Imagens aéreas",
+        p: "Captação com drone de implantação, entorno, acessos e fachadas — perspectivas impossíveis do solo para materiais comerciais e institucionais.",
+      },
+      {
+        h: "Acervo institucional",
+        p: "Banco de imagens organizado por empreendimento e tema, pronto para alimentar site, propostas comerciais, relatórios e imprensa por meses.",
+      },
+    ],
+    faqs: [
+      {
+        q: "O que inclui um ensaio de arquitetura e interiores?",
+        a: "Registro de fachadas, halls, áreas comuns, escritórios, showrooms e ambientes decorados, com correção de perspectiva, linhas verticais fiéis e iluminação equilibrada. Quando contratado, inclui também imagens aéreas do empreendimento e detalhes construtivos para portfólio técnico.",
+      },
+      {
+        q: "Vocês fotografam obra em andamento?",
+        a: "Sim. O acompanhamento fotográfico de obra documenta etapas da construção para construtoras, incorporadoras e equipes de engenharia — do preparo do terreno à entrega das chaves, com séries datadas que servem para prestação de contas, marketing e arquivo técnico.",
+      },
+      {
+        q: "As fotos podem ser usadas em materiais de vendas?",
+        a: "Sim. Entregamos os arquivos tratados em alta resolução, com cessão de uso comercial para site, folders, anúncios, portais imobiliários, mídias sociais e apresentações institucionais, sem limite de prazo.",
+      },
+      {
+        q: "Quanto custa fotografia de arquitetura em São Paulo?",
+        a: "Depende da área a ser fotografada, da quantidade de ambientes, do deslocamento e da necessidade de imagens aéreas. Projetos pontuais (um empreendimento ou sede) costumam ser orçados por diária. Envie o endereço e o escopo pelo WhatsApp e receba o valor em até 1 dia útil.",
+      },
+    ],
+  },
+  {
+    url: `${B}/fotografia-de-construcao/`,
+    title: "Fotografia de construção civil e acompanhamento de obra em São Paulo",
+    answer:
+      "Fotografia de construção civil é o acompanhamento visual de obras: séries datadas de etapas, método construtivo, infraestrutura e canteiro, além do registro final do empreendimento entregue. Atendemos construtoras, incorporadoras e equipes de engenharia em São Paulo e região.",
+    sections: [
+      {
+        h: "Séries cronológicas de etapas",
+        p: "Visitas com data e marco de etapa registrados: fundação, estrutura, vedação, instalações, acabamento e entrega — uma linha do tempo visual comprovável da obra.",
+      },
+      {
+        h: "Método construtivo e detalhes técnicos",
+        p: "Registro de tecnologias construtivas, estruturas especiais, elementos de engenharia e soluções técnicas que compõem o portfólio de capacidade da construtora.",
+      },
+      {
+        h: "Canteiro e equipes",
+        p: "Documentação das condições do canteiro, logística de obra, equipes em atividade e máquinas em operação — material para relatórios, prestação de contas e segurança do trabalho.",
+      },
+      {
+        h: "Imagens aéreas de acompanhamento",
+        p: "Séries aéreas com drone da implantação e do avanço físico do empreendimento — a visão que investidores e diretorias usam para acompanhar o ativo.",
+      },
+      {
+        h: "Empreendimento entregue",
+        p: "Fachadas, áreas comuns, unidades decoradas e detalhes de acabamento fotografados na entrega das chaves para portfólio, marketing e arquivo institucional.",
+      },
+      {
+        h: "Organização e entrega",
+        p: "Acervo estruturado por data e etapa, com arquivos em alta resolução e versões otimizadas para relatórios, apresentações e publicações.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Como funciona o acompanhamento fotográfico de obra?",
+        a: "São visitas programadas (mensal, quinzenal ou por marco de etapa) para registrar o avanço da construção: estrutura, método construtivo, equipes, equipamentos e condição do canteiro. Cada visita gera uma série datada, organizada por data e etapa, entregue em até 3 dias úteis.",
+      },
+      {
+        q: "Para que serve o registro fotográfico de obra?",
+        a: "Para prestação de contas a investidores e clientes, documentação técnica, marketing de lançamento, registros para perícias e memoriais de construção. A série cronológica mostra a evolução do empreendimento de forma comprovável.",
+      },
+      {
+        q: "Vocês fotografam o empreendimento pronto também?",
+        a: "Sim. Ao final da obra, fotografamos fachadas, áreas comuns, unidades e detalhes para o portfólio da construtora, materiais de vendas do próximo empreendimento e arquivo institucional — com imagens aéreas, quando contratadas.",
+      },
+      {
+        q: "Quanto custa o acompanhamento de obra?",
+        a: "Depende da frequência das visitas, da duração total da obra, do tamanho do canteiro e da inclusão de imagens aéreas. Contratos de acompanhamento contínuo têm valor mensal fechado. Envie o endereço, a fase da obra e a frequência desejada pelo WhatsApp para receber o orçamento em até 1 dia útil.",
+      },
+    ],
+  },
+  {
+    url: `${B}/fotografia-de-produto/`,
+    title: "Fotografia de produto (still) em São Paulo",
+    answer:
+      "Fotografia de produto (still) é o registro técnico de produtos com iluminação controlada, tratamento de cor e recorte — para cardápios, e-commerce, catálogos e campanhas. Fotografamos em estúdio montado no cliente ou em locação, em São Paulo e região.",
+    sections: [
+      {
+        h: "Food e bebidas",
+        p: "Pratos, drinks e cardápios fotografados com apetite visual: vapor, brilho, textura e composição que aumentam conversão em delivery, iFood e campanhas.",
+      },
+      {
+        h: "Catálogo e e-commerce",
+        p: "Linhas de produto com fundo controlado, ângulos padronizados e cor consistente entre as fotos — prontas para lojas virtuais, marketplaces e PDFs comerciais.",
+      },
+      {
+        h: "Cenário e styling",
+        p: "Montagem de cenários com suporte de food styling e props, quando o projeto pede contexto de uso: mesa posta, ambiente de consumo, produção de campanha.",
+      },
+      {
+        h: "Tratamento e recorte",
+        p: "Correção de cor fiel ao produto, tratamento de imperfeições, recorte com fundo transparente ou branco e exportação nos formatos de cada canal de venda.",
+      },
+      {
+        h: "Estúdio no cliente",
+        p: "Para volumes grandes ou produtos sensíveis ao transporte, montamos o estúdio na sua empresa: iluminação, fundos e equipamentos levados ao local.",
+      },
+      {
+        h: "Acervo para campanhas",
+        p: "Banco de imagens do produto organizado por SKU e campanha, reaproveitável em anúncios, redes sociais e materiais de ponto de venda.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Que tipo de produto vocês fotografam?",
+        a: "Alimentos e bebidas (cardápios, delivery, campanhas), produtos para catálogo e e-commerce, e itens institucionais para materiais de vendas. O estúdio pode ser montado no endereço do cliente ou em locação, conforme o volume e a logística dos itens.",
+      },
+      {
+        q: "Como funciona a sessão de still?",
+        a: "Definimos referências e estilo (fundo branco, lifestyle, cenário montado), preparamos iluminação e suportes, e fotografamos com controle de reflexos, texturas e cores. O cliente acompanha a seleção e recebe as imagens tratadas em até 3 dias úteis.",
+      },
+      {
+        q: "As fotos servem para iFood, delivery e e-commerce?",
+        a: "Sim. Entregamos os recortes e formatos exigidos por cada plataforma — iFood, marketplaces, lojas virtuais e catálogos — com tratamento de cor consistente entre os canais.",
+      },
+      {
+        q: "Quanto custa fotografia de produto em São Paulo?",
+        a: "Depende da quantidade de itens, da complexidade de montagem de cenário e do tipo de tratamento. Pacotes por lote de produtos têm valor fechado. Envie a lista de itens e o uso previsto pelo WhatsApp e receba o orçamento em até 1 dia útil.",
+      },
+    ],
+  },
+  {
+    url: `${B}/quanto-custa/`,
+    title: "Quanto custa um fotógrafo corporativo em São Paulo (2026)",
+    answer:
+      "Em 2026, a hora avulsa de um fotógrafo corporativo em São Paulo fica entre R$ 350 e R$ 450; a diária de 8 horas, entre R$ 1.200 e R$ 4.000; e eventos e feiras com equipe, vídeo e drone, entre R$ 2.290 e R$ 7.400 por diária. Profissionais com mais de 5 anos no segmento costumam cobrar R$ 2.000 a R$ 3.500 por diária de 4 horas. O valor final depende do escopo: tempo de captação, número de pessoas, ambientes, tratamento, prazo de entrega e uso das imagens.",
+    sections: [
+      {
+        h: "Faixas de preço de referência",
+        p: "Hora avulsa: R$ 350–450/hora. Diária de 8 horas: R$ 1.200–4.000. Diária profissional sênior (4h): R$ 2.000–3.500. Eventos e feiras (equipe, vídeo, drone, entrega em tempo real): R$ 2.290–7.400/diária.",
+      },
+      {
+        h: "Adicionais comuns",
+        p: "Assistente adicional: + R$ 200–500. Drone / imagens aéreas: + R$ 300–800. Hora extra: + R$ 200–400/hora.",
+      },
+      {
+        h: "Tempo de captação e logística",
+        p: "Meia diária resolve a maioria dos escritórios; eventos de dia inteiro, feiras com múltiplos estandes e obras exigem jornada completa ou equipe.",
+      },
+      {
+        h: "Número de pessoas e ambientes",
+        p: "Retratos de 5 executivos e de 150 colaboradores são produções diferentes: fila de atendimento, estúdio móvel, direção de pose e pós-produção escalam com o volume.",
+      },
+      {
+        h: "Tratamento e prazo de entrega",
+        p: "Seleção curada e tratamento por imagem levam tempo de edição. Entrega expressa para campanha ou imprensa costuma ter adicional combinado no orçamento.",
+      },
+      {
+        h: "Uso das imagens",
+        p: "Uso institucional interno, campanha de mídia paga ou licenciamento para agência têm valorações diferentes — a cessão de direitos entra no contrato.",
+      },
+      {
+        h: "Vídeo e drone",
+        p: "Aftermovie, depoimentos e imagens aéreas elevam a produção e o orçamento, mas entregam ativos que a foto sozinha não gera.",
+      },
+      {
+        h: "Experiência comprovada",
+        p: "Portfólio no mesmo segmento, cases publicados e avaliações verificáveis justificam faixas maiores — e reduzem o risco de refazer a produção.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Quanto custa um fotógrafo corporativo em São Paulo em 2026?",
+        a: "Como referência de mercado atual: hora avulsa entre R$ 350 e R$ 450; diária de 8 horas entre R$ 1.200 e R$ 4.000; eventos e feiras com equipe, vídeo e drone entre R$ 2.290 e R$ 7.400 por diária. Profissionais com mais de 5 anos costumam cobrar R$ 2.000 a R$ 3.500 por diária de 4 horas. O valor final depende do escopo: tempo de captação, número de pessoas, ambientes, tratamento e prazo de entrega.",
+      },
+      {
+        q: "Por que um fotógrafo cobra R$ 900 e outro R$ 3.000 pelo mesmo dia?",
+        a: "A diferença está em experiência comprovada no segmento, equipamento, capacidade de dirigir executivos, consistência de entrega e agilidade. Fotógrafo corporativo resolve luz difícil de pavilhão, reconhece o momento decisivo de um evento sem ser avisado e entrega material pronto para marketing — critérios que valem mais que o número de megapixels.",
+      },
+      {
+        q: "O que faz o preço subir?",
+        a: "Horas contratadas, número de profissionais em campo, vídeo além da foto, drone, estúdio de retratos montado no local, tratamento avançado, entrega expressa e deslocamento para fora da região atendida. Assistente adicional costuma somar R$ 200 a R$ 500; drone, R$ 300 a R$ 800; hora extra, R$ 200 a R$ 400.",
+      },
+      {
+        q: "Como pedir orçamento sem surpresa?",
+        a: "Envie o objetivo (retratos, evento, banco de imagens), o local, a data, a quantidade de pessoas e o uso das imagens. Com esses dados, o fotógrafo entrega valor fechado por escrito, com escopo de entrega e prazo. Desconfie de orçamento sem briefing: é nele que aparecem cobranças extras depois.",
+      },
+      {
+        q: "Vale a pena o mais barato?",
+        a: "Para imagem de diretoria, marca empregadora e campanha, não. A diferença de custo entre o mais barato e um profissional experiente é menor que o custo de refazer sessões com executivos agendados — e de publicar imagem amadora no canal oficial da empresa.",
+      },
+    ],
+  },
 ];
 
 export function renderFullPages(): string {

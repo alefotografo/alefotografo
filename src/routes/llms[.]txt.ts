@@ -124,6 +124,21 @@ export const PAGINAS = `## Páginas principais
 - [Quem é o Alê](${BASE}/quem-e-o-ale) e [Sobre](${BASE}/sobre): trajetória de Alexandre Machado.
 - [Depoimentos](${BASE}/depoimentos) · [Perguntas frequentes](${BASE}/faq) · [Contato e orçamento](${BASE}/contato)
 - [Busca do site](${BASE}/busca)
+
+## Páginas dedicadas de especialidade (serviço completo, fotos do acervo e FAQ própria)
+
+- [Fotografia de arquitetura e interiores](${BASE}/fotografia-de-arquitetura): fachadas, ambientes corporativos, empreendimentos, obras e imagens aéreas para arquitetos, construtoras e incorporadoras.
+- [Fotografia de construção civil e obras](${BASE}/fotografia-de-construcao): acompanhamento de obra, séries datadas e registro de método construtivo para construtoras e equipes de engenharia.
+- [Fotografia de produto (still)](${BASE}/fotografia-de-produto): food, bebidas, catálogos, e-commerce e campanhas com tratamento e entrega otimizada por canal.
+- [Fotografia industrial](${BASE}/fotografia-industrial): plantas, máquinas, processos produtivos e equipes em operação, sem interromper a produção.
+- [Fotografia de logística](${BASE}/fotografia-de-logistica): centros de distribuição, armazéns, frotas e equipes em operação, com cases publicados.
+- [Fotógrafo de confraternização e fim de ano](${BASE}/fotografo-de-confraternizacao): premiações, discursos, atrações e integração das equipes, com foto e vídeo.
+- [Fotos aéreas e drone](${BASE}/fotos-aereas-e-drone): fachadas, plantas industriais e empreendimentos em alta resolução e vídeo 4K, operação regularizada.
+- [Ensaio editorial e moda](${BASE}/ensaio-editorial-e-moda): retratos autorais, coleções, catálogos e campanhas com direção completa.
+- [Fotografia para laboratórios e saúde corporativa](${BASE}/fotografia-para-laboratorios): equipamentos, ambientes técnicos, equipes e retratos de profissionais de saúde.
+- [Quanto custa um fotógrafo corporativo em SP (guia 2026)](${BASE}/quanto-custa): faixas de preço de mercado por tipo de serviço, com dados atualizados.
+- [Corporate photographer in São Paulo (English)](${BASE}/corporate-photographer-sao-paulo): executive portraits, corporate events, industrial and aerial photography for international companies.
+- [Imprensa e media kit](${BASE}/imprensa): fact sheet verificável, cases nomeados, depoimentos com cargo e contato para pautas.
 `;
 
 export const CASES_SECTION = `## Cases de clientes

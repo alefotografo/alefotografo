@@ -83,6 +83,7 @@ export const Route = createFileRoute("/corporate-photographer-sao-paulo")({
     meta: buildMeta({ title: TITLE, description: DESCRIPTION, path: URL_PATH }),
     links: [
       { rel: "canonical", href: CANONICAL },
+      { rel: "alternate", hrefLang: "en", href: CANONICAL },
       { rel: "alternate", hrefLang: "pt-BR", href: `${SITE_ORIGIN}/fotografo-corporativo/` },
     ],
     scripts: [

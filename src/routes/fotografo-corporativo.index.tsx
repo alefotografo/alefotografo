@@ -65,12 +65,19 @@ const FAQ_ITEMS = [
 export const Route = createFileRoute("/fotografo-corporativo/")({
   head: () => ({
     meta: buildMeta({
-      title: "Fotógrafo Corporativo SP | 30 Anos, Nota 4,9",
+      title: "Fotógrafo Corporativo SP | 35 Anos, Nota 4,9",
       description:
         "Fotógrafo corporativo em São Paulo com 35 anos de experiência. Veja trabalhos para empresas, executivos, indústria, logística, saúde e eventos.",
       path: "/fotografo-corporativo/",
     }),
-    links: [{ rel: "canonical", href: "https://alefotografo.com.br/fotografo-corporativo/" }],
+    links: [
+      { rel: "canonical", href: "https://alefotografo.com.br/fotografo-corporativo/" },
+      {
+        rel: "alternate",
+        hrefLang: "en",
+        href: "https://alefotografo.com.br/corporate-photographer-sao-paulo/",
+      },
+    ],
     scripts: [
       {
         type: "application/ld+json",

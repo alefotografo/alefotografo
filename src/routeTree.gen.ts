@@ -94,6 +94,7 @@ import { Route as PortfolioIndexRouteImport } from './routes/portfolio.index'
 import { Route as PortfolioSlugRouteImport } from './routes/portfolio.$slug'
 import { Route as VideosIndexRouteImport } from './routes/videos.index'
 import { Route as VideosSlugRouteImport } from './routes/videos.$slug'
+import { Route as AuthenticatedAdminCarteiraRouteImport } from './routes/_authenticated/admin.carteira'
 import { Route as AuthenticatedAdminDesempenhoRouteImport } from './routes/_authenticated/admin.desempenho'
 import { Route as AuthenticatedAdminIndexacaoRouteImport } from './routes/_authenticated/admin.indexacao'
 import { Route as AuthenticatedAdminMonitoramentoRouteImport } from './routes/_authenticated/admin.monitoramento'
@@ -556,6 +557,12 @@ const VideosSlugRoute = VideosSlugRouteImport.update({
   path: '/videos/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedAdminCarteiraRoute =
+  AuthenticatedAdminCarteiraRouteImport.update({
+    id: '/admin/carteira',
+    path: '/admin/carteira',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedAdminDesempenhoRoute =
   AuthenticatedAdminDesempenhoRouteImport.update({
     id: '/admin/desempenho',
@@ -687,6 +694,7 @@ export interface FileRoutesByFullPath {
   '/fotografo-corporativo/': typeof FotografoCorporativoIndexRoute
   '/portfolio/': typeof PortfolioIndexRoute
   '/videos/': typeof VideosIndexRoute
+  '/admin/carteira': typeof AuthenticatedAdminCarteiraRoute
   '/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
@@ -781,6 +789,7 @@ export interface FileRoutesByTo {
   '/fotografo-corporativo': typeof FotografoCorporativoIndexRoute
   '/portfolio': typeof PortfolioIndexRoute
   '/videos': typeof VideosIndexRoute
+  '/admin/carteira': typeof AuthenticatedAdminCarteiraRoute
   '/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
@@ -877,6 +886,7 @@ export interface FileRoutesById {
   '/fotografo-corporativo/': typeof FotografoCorporativoIndexRoute
   '/portfolio/': typeof PortfolioIndexRoute
   '/videos/': typeof VideosIndexRoute
+  '/_authenticated/admin/carteira': typeof AuthenticatedAdminCarteiraRoute
   '/_authenticated/admin/desempenho': typeof AuthenticatedAdminDesempenhoRoute
   '/_authenticated/admin/indexacao': typeof AuthenticatedAdminIndexacaoRoute
   '/_authenticated/admin/monitoramento': typeof AuthenticatedAdminMonitoramentoRoute
@@ -973,6 +983,7 @@ export interface FileRouteTypes {
     | '/fotografo-corporativo/'
     | '/portfolio/'
     | '/videos/'
+    | '/admin/carteira'
     | '/admin/desempenho'
     | '/admin/indexacao'
     | '/admin/monitoramento'
@@ -1067,6 +1078,7 @@ export interface FileRouteTypes {
     | '/fotografo-corporativo'
     | '/portfolio'
     | '/videos'
+    | '/admin/carteira'
     | '/admin/desempenho'
     | '/admin/indexacao'
     | '/admin/monitoramento'
@@ -1162,6 +1174,7 @@ export interface FileRouteTypes {
     | '/fotografo-corporativo/'
     | '/portfolio/'
     | '/videos/'
+    | '/_authenticated/admin/carteira'
     | '/_authenticated/admin/desempenho'
     | '/_authenticated/admin/indexacao'
     | '/_authenticated/admin/monitoramento'
@@ -1861,6 +1874,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VideosSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/admin/carteira': {
+      id: '/_authenticated/admin/carteira'
+      path: '/admin/carteira'
+      fullPath: '/admin/carteira'
+      preLoaderRoute: typeof AuthenticatedAdminCarteiraRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/admin/desempenho': {
       id: '/_authenticated/admin/desempenho'
       path: '/admin/desempenho'
@@ -1921,6 +1941,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface AuthenticatedRouteRouteChildren {
+  AuthenticatedAdminCarteiraRoute: typeof AuthenticatedAdminCarteiraRoute
   AuthenticatedAdminDesempenhoRoute: typeof AuthenticatedAdminDesempenhoRoute
   AuthenticatedAdminIndexacaoRoute: typeof AuthenticatedAdminIndexacaoRoute
   AuthenticatedAdminMonitoramentoRoute: typeof AuthenticatedAdminMonitoramentoRoute
@@ -1928,6 +1949,7 @@ interface AuthenticatedRouteRouteChildren {
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedAdminCarteiraRoute: AuthenticatedAdminCarteiraRoute,
   AuthenticatedAdminDesempenhoRoute: AuthenticatedAdminDesempenhoRoute,
   AuthenticatedAdminIndexacaoRoute: AuthenticatedAdminIndexacaoRoute,
   AuthenticatedAdminMonitoramentoRoute: AuthenticatedAdminMonitoramentoRoute,

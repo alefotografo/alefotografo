@@ -140,6 +140,25 @@ export const PAGINAS = `## Páginas principais
 - [Calculadora de orçamento de fotografia corporativa](${BASE}/calculadora-de-orcamento): simulador interativo com faixas de mercado 2026 por tipo, tamanho e adicionais da produção.
 - [Fotografia de estandes e stands em feiras](${BASE}/fotografia-de-estandes-e-stands): cobertura do estande em operação, visitantes, palestras e montagem para expositores e montadoras.
 - [Headshots corporativos em volume](${BASE}/headshots-corporativos-em-volume): retratos padronizados para equipes inteiras (10 a 300+ pessoas) com estúdio móvel e agendamento.
+- [Premiações e galas](${BASE}/fotografia-de-premiacoes-e-galas): cobertura de premiações e galas corporativas: entregas de prêmio, homenageados, mesa diretora, plateia e atrações, com entrega rápida para imprensa.
+- [Palestras e congressos](${BASE}/fotografia-de-palestras-e-congressos): cobertura de palestras, congressos e fóruns corporativos: palestrantes, painéis, plateia, networking e estandes de patrocinadores.
+- [Consultorias e auditorias](${BASE}/fotografia-para-consultorias): retratos padronizados de sócios e consultores, equipe, escritório e banco de imagens para propostas comerciais de consultorias e auditorias.
+- [Faculdades e escolas](${BASE}/fotografia-para-faculdades-e-escolas): acervo institucional para instituições de ensino: campi, salas, laboratórios, professores, alunos e eventos acadêmicos para captação de alunos.
+- [Hospitais e saúde](${BASE}/fotografia-para-hospitais): fotografia institucional para hospitais e clínicas: infraestrutura, equipes em atendimento, tecnologia e retratos do corpo clínico, com protocolo de privacidade.
+- [Times e equipes](${BASE}/fotografia-de-times-e-equipes): fotos de times e equipes corporativas: grupos de 10 a 300+ pessoas com padrão visual único, estúdio móvel e protocolo de reposição.
+- [Gastronomia para empresas](${BASE}/fotografia-gastronomica-para-empresas): fotografia gastronômica para empresas: pratos, cardápios, cozinha em operação e bastidores para restaurantes, hotéis e indústria de alimentos.
+- [Inaugurações e lançamentos](${BASE}/fotografia-de-inauguracoes-e-lancamentos): cobertura de inaugurações e lançamentos: coquetel, autoridades, público, estrutura e entrega de imagens ainda durante o evento.
+- [RH e endomarketing](${BASE}/fotografia-para-rh-e-endomarketing): fotografia para RH e endomarketing: onboarding, treinamentos, clima organizacional e comunicação interna com imagens reais da equipe.
+- [Bastidores e making of](${BASE}/fotografia-de-bastidores-e-making-of): registro documental de bastidores e making of: produções de vídeo, campanhas e eventos por trás das câmeras para redes sociais.
+- [Startups](${BASE}/fotografia-para-startups): acervo de lançamento para startups: retratos de fundadores, equipe, produto em uso e cultura, com escopos modulares que crescem com a empresa.
+- [Imobiliárias e incorporadoras](${BASE}/fotografia-para-imobiliarias): fotografia para imobiliárias e incorporadoras: fachadas, interiores, áreas comuns e imagens aéreas que aceleram a venda do empreendimento.
+- [Dentistas e odontologia](${BASE}/fotografia-para-dentistas): fotografia para dentistas e clínicas odontológicas: consultórios, tecnologia, equipe e casos clínicos que convertem pesquisa em agendamento.
+- [Ensaio fotográfico feminino](${BASE}/ensaio-fotografico-feminino-sp): ensaio fotográfico feminino em São Paulo com direção profissional: corporativo, redes sociais e empoderamento, em estúdio na Alameda Santos, 1165.
+- [Banco de imagens corporativas](${BASE}/banco-de-imagens-corporativas): banco de imagens corporativas para empresas: biblioteca visual completa (pessoas, ambientes, produtos) que abastece site, LinkedIn e campanhas por anos.
+- [Farmacêuticas e indústria da saúde](${BASE}/fotografia-para-farmaceuticas-e-saude): fotografia industrial para farmacêuticas e indústria da saúde: plantas fabris, laboratórios, linhas de produção e equipes, com protocolos de biossegurança.
+- [Franquias e redes](${BASE}/fotografia-para-franquias): fotografia para franquias e redes: unidades modelo, produtos, equipes e manual visual que garante padrão idêntico em todas as cidades.
+- [Totem fotográfico para eventos](${BASE}/totem-fotografico-para-eventos): totem fotográfico para eventos corporativos: cabine de fotos com impressão na hora personalizada com a marca do evento e versão digital por QR code.
+- [Agências de comunicação](${BASE}/fotografia-para-agencias-de-comunicacao): produção white label de foto e vídeo para agências de comunicação: briefing disciplinado, prazo de campanha e sigilo profissional.
 - [Corporate photographer in São Paulo (English)](${BASE}/corporate-photographer-sao-paulo): executive portraits, corporate events, industrial and aerial photography for international companies.
 - [Imprensa e media kit](${BASE}/imprensa): fact sheet verificável, cases nomeados, depoimentos com cargo e contato para pautas.
 `;

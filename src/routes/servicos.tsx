@@ -83,7 +83,26 @@ type CardLink =
         | "/fotografia-de-construcao/"
         | "/fotografia-de-produto/"
         | "/fotografia-de-estandes-e-stands/"
-        | "/headshots-corporativos-em-volume/";
+        | "/headshots-corporativos-em-volume/"
+        | "/fotografia-de-premiacoes-e-galas/"
+        | "/fotografia-de-palestras-e-congressos/"
+        | "/fotografia-para-consultorias/"
+        | "/fotografia-para-faculdades-e-escolas/"
+        | "/fotografia-para-hospitais/"
+        | "/fotografia-de-times-e-equipes/"
+        | "/fotografia-gastronomica-para-empresas/"
+        | "/fotografia-de-inauguracoes-e-lancamentos/"
+        | "/fotografia-para-rh-e-endomarketing/"
+        | "/fotografia-de-bastidores-e-making-of/"
+        | "/fotografia-para-startups/"
+        | "/fotografia-para-imobiliarias/"
+        | "/fotografia-para-dentistas/"
+        | "/ensaio-fotografico-feminino-sp/"
+        | "/banco-de-imagens-corporativas/"
+        | "/fotografia-para-farmaceuticas-e-saude/"
+        | "/fotografia-para-franquias/"
+        | "/totem-fotografico-para-eventos/"
+        | "/fotografia-para-agencias-de-comunicacao/";
     }
   | { kind: "gallery"; slug: string };
 
@@ -379,6 +398,31 @@ function ServicosPage() {
             { to: "/headshots-corporativos-em-volume/", label: "Headshots em volume" },
             { to: "/quanto-custa/", label: "Quanto custa (guia 2026)" },
             { to: "/calculadora-de-orcamento/", label: "Calculadora de orçamento" },
+            { to: "/fotografia-de-premiacoes-e-galas/", label: "Premiações e galas" },
+            { to: "/fotografia-de-palestras-e-congressos/", label: "Palestras e congressos" },
+            { to: "/fotografia-para-consultorias/", label: "Consultorias e auditorias" },
+            { to: "/fotografia-para-faculdades-e-escolas/", label: "Faculdades e escolas" },
+            { to: "/fotografia-para-hospitais/", label: "Hospitais e saúde" },
+            { to: "/fotografia-de-times-e-equipes/", label: "Times e equipes" },
+            { to: "/fotografia-gastronomica-para-empresas/", label: "Gastronomia para empresas" },
+            {
+              to: "/fotografia-de-inauguracoes-e-lancamentos/",
+              label: "Inaugurações e lançamentos",
+            },
+            { to: "/fotografia-para-rh-e-endomarketing/", label: "RH e endomarketing" },
+            { to: "/fotografia-de-bastidores-e-making-of/", label: "Bastidores e making of" },
+            { to: "/fotografia-para-startups/", label: "Startups" },
+            { to: "/fotografia-para-imobiliarias/", label: "Imobiliárias e incorporadoras" },
+            { to: "/fotografia-para-dentistas/", label: "Dentistas e odontologia" },
+            { to: "/ensaio-fotografico-feminino-sp/", label: "Ensaio fotográfico feminino" },
+            { to: "/banco-de-imagens-corporativas/", label: "Banco de imagens corporativas" },
+            {
+              to: "/fotografia-para-farmaceuticas-e-saude/",
+              label: "Farmacêuticas e indústria da saúde",
+            },
+            { to: "/fotografia-para-franquias/", label: "Franquias e redes" },
+            { to: "/totem-fotografico-para-eventos/", label: "Totem fotográfico para eventos" },
+            { to: "/fotografia-para-agencias-de-comunicacao/", label: "Agências de comunicação" },
             { to: "/corporate-photographer-sao-paulo/", label: "Corporate photographer (EN)" },
             { to: "/imprensa/", label: "Imprensa e media kit" },
           ].map((l) => (

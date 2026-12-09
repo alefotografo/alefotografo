@@ -119,6 +119,26 @@ const OWN_ROUTES = new Set([
   "/calculadora-de-orcamento",
   "/fotografia-de-estandes-e-stands",
   "/headshots-corporativos-em-volume",
+  // Verticais 19 — plano 2x (09/12): fecha as 34 páginas dedicadas.
+  "/fotografia-de-premiacoes-e-galas",
+  "/fotografia-de-palestras-e-congressos",
+  "/fotografia-para-consultorias",
+  "/fotografia-para-faculdades-e-escolas",
+  "/fotografia-para-hospitais",
+  "/fotografia-de-times-e-equipes",
+  "/fotografia-gastronomica-para-empresas",
+  "/fotografia-de-inauguracoes-e-lancamentos",
+  "/fotografia-para-rh-e-endomarketing",
+  "/fotografia-de-bastidores-e-making-of",
+  "/fotografia-para-startups",
+  "/fotografia-para-imobiliarias",
+  "/fotografia-para-dentistas",
+  "/ensaio-fotografico-feminino-sp",
+  "/banco-de-imagens-corporativas",
+  "/fotografia-para-farmaceuticas-e-saude",
+  "/fotografia-para-franquias",
+  "/totem-fotografico-para-eventos",
+  "/fotografia-para-agencias-de-comunicacao",
 ]);
 
 // Mapeamentos exatos.

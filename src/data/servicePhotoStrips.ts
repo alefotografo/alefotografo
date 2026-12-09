@@ -227,4 +227,191 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Retrato executivo padronizado para equipe em São Paulo — foto 2",
     },
   ],
+
+  "/fotografia-de-premiacoes-e-galas/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-701.jpg",
+      alt: "Premiações e galas em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
+      alt: "Premiações e galas em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-de-palestras-e-congressos/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
+      alt: "Palestras e congressos em São Paulo — foto 1",
+    },
+  ],
+  "/fotografia-para-consultorias/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+      alt: "Consultorias e auditorias em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
+      alt: "Consultorias e auditorias em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-faculdades-e-escolas/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Faculdades e escolas em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
+      alt: "Faculdades e escolas em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-hospitais/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_dr-manoel-carioca-3.JPG",
+      alt: "Hospitais e saúde em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos-e-ambientes_draeugenia-5.jpg",
+      alt: "Hospitais e saúde em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-de-times-e-equipes/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+      alt: "Times e equipes em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
+      alt: "Times e equipes em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-gastronomica-para-empresas/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_pizza3.jpg",
+      alt: "Gastronomia para empresas em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130275/foto-de-hamburguer_smash-home-burguer-2-252.jpg",
+      alt: "Gastronomia para empresas em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-de-inauguracoes-e-lancamentos/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
+      alt: "Inaugurações e lançamentos em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-e-encontro-febrafar-2024-532.JPG",
+      alt: "Inaugurações e lançamentos em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-rh-e-endomarketing/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "RH e endomarketing em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
+      alt: "RH e endomarketing em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-de-bastidores-e-making-of/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
+      alt: "Bastidores e making of em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
+      alt: "Bastidores e making of em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-startups/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Startups em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
+      alt: "Startups em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-imobiliarias/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66835/interiores_fotografo-de-interiores-fotos-de-residencias-casas-apartamentos-decorados-30.jpg",
+      alt: "Imobiliárias e incorporadoras em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130742/empreendimentos-imobiliarios_ach-142.jpg",
+      alt: "Imobiliárias e incorporadoras em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-dentistas/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_dr-manoel-carioca-3.JPG",
+      alt: "Dentistas e odontologia em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos-e-ambientes_draeugenia-5.jpg",
+      alt: "Dentistas e odontologia em São Paulo — foto 2",
+    },
+  ],
+  "/ensaio-fotografico-feminino-sp/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_mila-rodrigues-da-silva-4.jpg",
+      alt: "Ensaio fotográfico feminino em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_ana-lucia-oliveira-di-bartolomeo-2.jpg",
+      alt: "Ensaio fotográfico feminino em São Paulo — foto 2",
+    },
+  ],
+  "/banco-de-imagens-corporativas/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Banco de imagens corporativas em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
+      alt: "Banco de imagens corporativas em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-farmaceuticas-e-saude/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Farmacêuticas e indústria da saúde em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_dsc7266.jpg",
+      alt: "Farmacêuticas e indústria da saúde em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-franquias/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
+      alt: "Franquias e redes em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_dsc7266.jpg",
+      alt: "Franquias e redes em São Paulo — foto 2",
+    },
+  ],
+  "/totem-fotografico-para-eventos/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-701.jpg",
+      alt: "Totem fotográfico para eventos em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
+      alt: "Totem fotográfico para eventos em São Paulo — foto 2",
+    },
+  ],
+  "/fotografia-para-agencias-de-comunicacao/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
+      alt: "Agências de comunicação em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-e-encontro-febrafar-2024-532.JPG",
+      alt: "Agências de comunicação em São Paulo — foto 2",
+    },
+  ],
 };

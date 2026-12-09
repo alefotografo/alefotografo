@@ -137,6 +137,9 @@ export const PAGINAS = `## Páginas principais
 - [Ensaio editorial e moda](${BASE}/ensaio-editorial-e-moda): retratos autorais, coleções, catálogos e campanhas com direção completa.
 - [Fotografia para laboratórios e saúde corporativa](${BASE}/fotografia-para-laboratorios): equipamentos, ambientes técnicos, equipes e retratos de profissionais de saúde.
 - [Quanto custa um fotógrafo corporativo em SP (guia 2026)](${BASE}/quanto-custa): faixas de preço de mercado por tipo de serviço, com dados atualizados.
+- [Calculadora de orçamento de fotografia corporativa](${BASE}/calculadora-de-orcamento): simulador interativo com faixas de mercado 2026 por tipo, tamanho e adicionais da produção.
+- [Fotografia de estandes e stands em feiras](${BASE}/fotografia-de-estandes-e-stands): cobertura do estande em operação, visitantes, palestras e montagem para expositores e montadoras.
+- [Headshots corporativos em volume](${BASE}/headshots-corporativos-em-volume): retratos padronizados para equipes inteiras (10 a 300+ pessoas) com estúdio móvel e agendamento.
 - [Corporate photographer in São Paulo (English)](${BASE}/corporate-photographer-sao-paulo): executive portraits, corporate events, industrial and aerial photography for international companies.
 - [Imprensa e media kit](${BASE}/imprensa): fact sheet verificável, cases nomeados, depoimentos com cargo e contato para pautas.
 `;

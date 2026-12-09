@@ -115,6 +115,10 @@ const OWN_ROUTES = new Set([
   "/fotografia-para-laboratorios",
   "/corporate-photographer-sao-paulo",
   "/imprensa",
+  // Plano 2x (08/12): calculadora + verticais estandes e headshots em volume.
+  "/calculadora-de-orcamento",
+  "/fotografia-de-estandes-e-stands",
+  "/headshots-corporativos-em-volume",
 ]);
 
 // Mapeamentos exatos.

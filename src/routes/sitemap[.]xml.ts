@@ -165,6 +165,24 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.8",
           },
           {
+            path: "/calculadora-de-orcamento/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "monthly",
+            priority: "0.8",
+          },
+          {
+            path: "/fotografia-de-estandes-e-stands/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
+            path: "/headshots-corporativos-em-volume/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
             path: "/fotografia-para-advogados/",
             lastmod: CORE_LASTMOD,
             changefreq: "weekly",

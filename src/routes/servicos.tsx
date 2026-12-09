@@ -81,7 +81,9 @@ type CardLink =
         | "/fotografo-de-feira-de-negocios/"
         | "/fotografia-de-arquitetura/"
         | "/fotografia-de-construcao/"
-        | "/fotografia-de-produto/";
+        | "/fotografia-de-produto/"
+        | "/fotografia-de-estandes-e-stands/"
+        | "/headshots-corporativos-em-volume/";
     }
   | { kind: "gallery"; slug: string };
 
@@ -373,7 +375,10 @@ function ServicosPage() {
             { to: "/fotos-aereas-e-drone/", label: "Fotos aéreas e drone" },
             { to: "/ensaio-editorial-e-moda/", label: "Editorial e moda" },
             { to: "/fotografia-para-laboratorios/", label: "Laboratórios e saúde" },
+            { to: "/fotografia-de-estandes-e-stands/", label: "Estandes e stands em feiras" },
+            { to: "/headshots-corporativos-em-volume/", label: "Headshots em volume" },
             { to: "/quanto-custa/", label: "Quanto custa (guia 2026)" },
+            { to: "/calculadora-de-orcamento/", label: "Calculadora de orçamento" },
             { to: "/corporate-photographer-sao-paulo/", label: "Corporate photographer (EN)" },
             { to: "/imprensa/", label: "Imprensa e media kit" },
           ].map((l) => (

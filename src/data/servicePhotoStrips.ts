@@ -207,4 +207,24 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Corporate photography in São Paulo — business environments",
     },
   ],
+  "/fotografia-de-estandes-e-stands/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
+      alt: "Fotografia de estandes e stands em feiras de negócios em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
+      alt: "Cobertura de estande com visitantes em feira em São Paulo — foto 2",
+    },
+  ],
+  "/headshots-corporativos-em-volume/": [
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+      alt: "Headshot corporativo em volume para equipes em São Paulo — foto 1",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
+      alt: "Retrato executivo padronizado para equipe em São Paulo — foto 2",
+    },
+  ],
 };

@@ -6,6 +6,11 @@ import { buildBreadcrumbList, buildMeta } from "@/lib/seo";
 import { SmartImage } from "@/components/site/SmartImage";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { FaqList } from "@/components/site/Faq";
+import { lazyAfterInteractive } from "@/lib/deferredLazy";
+
+const ClientsWall = lazyAfterInteractive(() =>
+  import("@/components/site/ClientsWall").then((module) => ({ default: module.ClientsWall })),
+);
 
 const FAQ_ITEMS = [
   {

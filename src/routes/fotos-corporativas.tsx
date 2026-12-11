@@ -230,7 +230,7 @@ function FotosCorporativasPage() {
             Fotografia corporativa
           </p>
           <h1 className="max-w-4xl font-display text-4xl font-semibold leading-tight text-balance md:text-6xl">
-            Fotos corporativas em São Paulo que passam confiança
+            Fotos corporativas e retratos de equipe em São Paulo que passam confiança
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
             Retratos profissionais, equipes, escritório, eventos e produtos — produzidos por{" "}

@@ -1091,4 +1091,9 @@ export const postSeo: Record<string, PostSeo> = {
     description:
       "Em novembro de 2026, a Rede Fazfarma reuniu seus licenciados na 10ª edição da Convenção Faz Negócios, no Mavsa Resort, em Cesário Lange (SP). Veja como foi a cobertura completa em fotografia.",
   },
+  "ensaio-executivo-willian-jones-retrato-na-imprensa": {
+    title: "Ensaio Executivo de CEO na Imprensa: Case Eagle Mindstratt | Alê",
+    description:
+      "O retrato do CEO Willian Jones (Eagle Mindstratt) fotografado por Alexandre Machado foi a imagem de um release publicado em 16 veículos — Valor e Terra com crédito. Veja o case.",
+  },
 };

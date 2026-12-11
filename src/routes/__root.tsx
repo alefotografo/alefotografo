@@ -44,9 +44,10 @@ const Concierge = lazyAfterInteractive(() =>
 );
 
 function NotFoundComponent() {
+  // O shell (skip link, Header, Footer) já é renderizado pela raiz ao redor do
+  // Outlet — incluir Header/Footer aqui duplicava cabeçalho e rodapé na 404.
   return (
     <>
-      <Header />
       <main className="mx-auto flex min-h-[60vh] max-w-3xl flex-col items-center justify-center px-5 py-20 text-center md:px-8">
         <p className="font-display text-sm uppercase tracking-[0.3em] text-ember">404</p>
         <h1 className="mt-4 font-display text-4xl font-semibold md:text-5xl">
@@ -101,9 +102,6 @@ function NotFoundComponent() {
           Voltar para o início
         </Link>
       </main>
-      <Suspense fallback={null}>
-        <Footer />
-      </Suspense>
     </>
   );
 }

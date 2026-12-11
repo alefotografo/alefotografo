@@ -8,7 +8,7 @@ import { aggregateRatingSchema, reviewSchema } from "@/data/reviews";
 import type { Faq } from "@/lib/faqs";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
-import { serviceStats } from "@/data/stats";
+import { serviceStatsEn } from "@/data/stats";
 import { BlockText } from "@/components/site/BlockText";
 import { SectionCta } from "@/components/site/SectionCta";
 import { PhotoStrip } from "@/components/site/PhotoStrip";
@@ -214,7 +214,7 @@ function CorporatePhotographerPage() {
         </div>
       </section>
 
-      <StatsBand items={serviceStats()} />
+      <StatsBand items={serviceStatsEn()} />
 
       <div className="pt-10">
         <PhotoStrip photos={SERVICE_PHOTO_STRIPS[URL_PATH] ?? []} />
@@ -247,6 +247,7 @@ function CorporatePhotographerPage() {
       <SectionCta
         message="Hi Alexandre, I need a corporate photographer in São Paulo. Can you send me a quote?"
         title="Quote for corporate photography"
+        locale="en"
       />
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">

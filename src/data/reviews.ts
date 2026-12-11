@@ -3,7 +3,7 @@
 
 export const googleReviewsSummary = {
   ratingValue: 4.9,
-  reviewCount: 144,
+  reviewCount: 145,
   bestRating: 5,
   profileUrl: "https://maps.google.com/?cid=624227612892811793",
 };

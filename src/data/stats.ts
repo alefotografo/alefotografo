@@ -35,7 +35,7 @@ export const deliveryStat: Record<DeliveryKind, BusinessStat> = {
 export const experienceStat: BusinessStat = {
   value: "35 anos",
   label: "De carreira",
-  detail: "Trinta anos fotografando em São Paulo, sempre com câmera na mão.",
+  detail: "Há 35 anos fotografando em São Paulo, sempre com câmera na mão.",
 };
 
 export const executivesStat: BusinessStat = {

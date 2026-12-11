@@ -569,6 +569,20 @@ export const postBridges: Record<string, PostBridge> = {
       ],
     ],
   },
+  "ensaio-executivo-willian-jones-retrato-na-imprensa": {
+    paragraphs: [
+      [
+        "Retrato de liderança é decisão de comunicação, não de estética: a mesma foto precisa funcionar no site, no LinkedIn e na assessoria de imprensa. É exatamente esse o desenho do ",
+        { to: "/fotografia-executiva", label: "ensaio de fotografia executiva" },
+        " que produzo em São Paulo — direção de pose, luz e tratamento pensados para todas essas frentes.",
+      ],
+      [
+        "Para ver a repercussão na prática, a lista completa de veículos que publicaram o retrato está na ",
+        { to: "/imprensa", label: "seção Na mídia da página de imprensa" },
+        ".",
+      ],
+    ],
+  },
 };
 
 export function bridgeFor(slug: string): PostBridge | undefined {

@@ -86,3 +86,41 @@ export function statsLead(kind: DeliveryKind = "retrato"): string {
       : "as fotos tratadas são entregues em até 1 dia útil, conforme o escopo";
   return `Na carreira desde 1991 — 35 anos — já fotografei mais de 300 executivos e atendi mais de 200 empresas em São Paulo. A produção é dirigida por mim e realizada por mim e/ou pela minha equipe, conforme o escopo do projeto — e ${entrega}.`;
 }
+
+/**
+ * Variantes em inglês dos indicadores, usadas nas páginas EN.
+ * Números idênticos ao mestre PT (fonte única: googleReviewsSummary etc.).
+ */
+export function serviceStatsEn(kind: DeliveryKind = "retrato"): BusinessStat[] {
+  const deliveryEn: Record<DeliveryKind, BusinessStat> = {
+    retrato: {
+      value: "1 business day",
+      label: "Photo delivery",
+      detail:
+        "Edited images with natural color and retouching, delivered within 1 business day, depending on scope.",
+    },
+    evento: {
+      value: "Same day",
+      label: "Preview selection",
+      detail: "Selection of the best images on the same day, when included in the coverage scope.",
+    },
+  };
+  return [
+    {
+      value: executivesStat.value,
+      label: "Executives photographed",
+      detail: "More than 300 executives photographed in São Paulo.",
+    },
+    {
+      value: companiesStat.value,
+      label: "Companies served",
+      detail: "More than 200 companies served, from offices to clinics and industries.",
+    },
+    deliveryEn[kind],
+    {
+      value: googleReviewsSummary.ratingValue.toString(),
+      label: `Rating across ${googleReviewsSummary.reviewCount} reviews`,
+      detail: `Rated ${googleReviewsSummary.ratingValue} across ${googleReviewsSummary.reviewCount} client reviews.`,
+    },
+  ];
+}

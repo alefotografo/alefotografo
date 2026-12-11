@@ -19,16 +19,16 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotos-corporativas/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-21.jpg",
-      alt: "Fotografia corporativa em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-24.jpg",
+      alt: "Foto de equipe corporativa reunida na escadaria do escritório da Unilever",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-3.jpg",
-      alt: "Fotografia corporativa em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-222.jpg",
+      alt: "Colaboradores trabalhando no escritório comercial durante produção de fotos corporativas",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-224.jpg",
-      alt: "Fotografia corporativa em São Paulo — foto 3",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
+      alt: "Retrato executivo com a skyline de São Paulo ao fundo",
     },
   ],
   "/fotografia-para-clinicas/": [

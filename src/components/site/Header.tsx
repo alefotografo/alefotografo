@@ -1,6 +1,6 @@
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
-import { ChevronDown, Menu, Search, X } from "lucide-react";
+import { ChevronDown, Languages, Menu, Search, X } from "lucide-react";
 import type { SearchResults as SearchResultsModel } from "@/lib/search";
 import { Button } from "@/components/ui/button";
 
@@ -79,8 +79,30 @@ function isEntryActive(entry: Entry, pathname: string) {
   return (entry.items ?? []).some((i) => match(i.to));
 }
 
+/**
+ * Alternância de idioma. O site é em português, com uma versão em inglês da
+ * página corporativa: em qualquer página PT mostramos o atalho "EN"; na página
+ * em inglês mostramos "PT" de volta para a versão brasileira.
+ */
+function languageToggle(pathname: string) {
+  const p = pathname.replace(/\/+$/, "") || "/";
+  if (p === "/corporate-photographer-sao-paulo") {
+    return {
+      label: "PT",
+      to: "/fotografo-corporativo/",
+      ariaLabel: "Mudar para a versão em português",
+    };
+  }
+  return {
+    label: "EN",
+    to: "/corporate-photographer-sao-paulo/",
+    ariaLabel: "Switch to English version",
+  };
+}
+
 export function Header() {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const lang = languageToggle(pathname);
   const navigate = useNavigate();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
@@ -361,6 +383,14 @@ export function Header() {
               );
             })}
 
+            <Link
+              to={lang.to}
+              aria-label={lang.ariaLabel}
+              className="inline-flex h-9 items-center rounded-sm border border-border px-2.5 text-xs font-semibold tracking-wider text-muted-foreground transition-colors hover:border-ember hover:text-ember"
+            >
+              {lang.label}
+            </Link>
+
             <div className="relative" ref={searchRef}>
               {searchOpen ? (
                 <form
@@ -435,8 +465,15 @@ export function Header() {
             </Link>
           </nav>
 
-          {/* Ações mobile/tablet (< 1280px): só Orçamento + Menu */}
+          {/* Ações mobile/tablet (< 1280px): idioma + busca + Orçamento + Menu */}
           <div className="flex items-center gap-2 xl:hidden">
+            <Link
+              to={lang.to}
+              aria-label={lang.ariaLabel}
+              className="inline-flex h-12 items-center rounded-sm border border-border px-2.5 text-xs font-semibold tracking-wider text-foreground transition-colors hover:text-ember"
+            >
+              {lang.label}
+            </Link>
             <button
               type="button"
               aria-label="Abrir busca"
@@ -662,6 +699,36 @@ export function Header() {
                   );
                 })}
               </nav>
+
+              <div className="mt-4 flex items-center gap-2 rounded-sm border border-border/60 px-3 py-2.5 text-sm">
+                <Languages size={16} className="shrink-0 text-muted-foreground" aria-hidden="true" />
+                <span className="text-muted-foreground">Idioma:</span>
+                {lang.label === "PT" ? (
+                  <span className="font-medium text-foreground">Português</span>
+                ) : (
+                  <Link
+                    to="/fotografo-corporativo/"
+                    onClick={() => setMobileOpen(false)}
+                    className="text-muted-foreground hover:text-foreground"
+                  >
+                    Português
+                  </Link>
+                )}
+                <span aria-hidden="true" className="text-border">
+                  |
+                </span>
+                {lang.label === "EN" ? (
+                  <span className="font-medium text-foreground">English</span>
+                ) : (
+                  <Link
+                    to="/corporate-photographer-sao-paulo/"
+                    onClick={() => setMobileOpen(false)}
+                    className="text-muted-foreground hover:text-foreground"
+                  >
+                    English
+                  </Link>
+                )}
+              </div>
 
               <Link
                 to="/contato/"

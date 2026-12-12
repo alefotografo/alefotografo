@@ -12,6 +12,8 @@ export interface PostBody {
   images?: PostImage[];
   /** ID do YouTube para embed do vídeo do evento ao final do post. */
   youtube?: string;
+  /** Caminho de vídeo hospedado no site (ex.: aftermovie) exibido ao final do post. */
+  video?: string;
 }
 
 const bodies = raw as Record<string, PostBody>;

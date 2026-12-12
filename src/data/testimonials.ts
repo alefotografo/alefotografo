@@ -89,6 +89,22 @@ export const allTestimonials: Testimonial[] = (() => {
   return out;
 })();
 
+/**
+ * Seleção para o carrossel global (rodapé de páginas): as 5 avaliações do
+ * Google mais recentes intercaladas com as do LinkedIn. As 100+ avaliações
+ * completas vivem em /depoimentos/ — não inflar o DOM de todas as páginas.
+ */
+export const homeTestimonials: Testimonial[] = (() => {
+  const out: Testimonial[] = [];
+  const g = googleTestimonials.slice(0, 5);
+  const max = Math.max(g.length, linkedinTestimonials.length);
+  for (let i = 0; i < max; i++) {
+    if (g[i]) out.push(g[i]!);
+    if (linkedinTestimonials[i]) out.push(linkedinTestimonials[i]!);
+  }
+  return out;
+})();
+
 export const sourceLabel: Record<TestimonialSource, string> = {
   google: "Avaliação no Google",
   linkedin: "Recomendação no LinkedIn",

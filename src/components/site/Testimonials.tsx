@@ -24,7 +24,7 @@ export function Testimonials({
           </a>
         </p>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {googleReviews.map((r) => (
+          {googleReviews.slice(0, 5).map((r) => (
             <figure key={r.author} className="rounded-sm border border-border bg-background p-6">
               <div
                 role="img"

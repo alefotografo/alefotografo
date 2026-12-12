@@ -252,6 +252,23 @@ function PostPage() {
               </figcaption>
             </figure>
           )}
+          {p.video && (
+            <figure className="my-10 overflow-hidden rounded-sm ring-1 ring-border">
+              <div className="aspect-video bg-black">
+                <video
+                  src={p.video}
+                  title="Vídeo do evento"
+                  controls
+                  preload="metadata"
+                  playsInline
+                  className="h-full w-full"
+                />
+              </div>
+              <figcaption className="bg-surface px-4 py-2 text-xs text-muted-foreground">
+                Vídeo do evento
+              </figcaption>
+            </figure>
+          )}
           {bridge && (
             <div className="mt-8 space-y-4 border-l-2 border-ember/50 pl-5">
               {bridge.paragraphs.map((parts, i) => (

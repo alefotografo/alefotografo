@@ -1,8 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useEffect, useRef } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+import type { Database } from "@/integrations/supabase/types";
 import { AdminNav } from "@/components/site/AdminNav";
+
+type ProspexStatus = Database["public"]["Enums"]["prospex_status"];
 
 export const Route = createFileRoute("/_authenticated/admin/prospex")({
   head: () => ({
@@ -16,17 +19,6 @@ export const Route = createFileRoute("/_authenticated/admin/prospex")({
 });
 
 // ── Tipos ──────────────────────────────────────────────────────────
-type ProspexStatus =
-  | "pendente"
-  | "email_enviado"
-  | "whatsapp_enviado"
-  | "ambos_enviados"
-  | "email_aberto"
-  | "respondido"
-  | "agendado"
-  | "convertido"
-  | "sem_interesse";
-
 interface Contato {
   id: string;
   nome: string;
@@ -76,19 +68,25 @@ function fmt(iso: string | null) {
   });
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-const db = supabase.from("prospex_blackweek" as any);
+const db = () => supabase.from("prospex_blackweek");
+
+// PostgREST usa `,` para separar condições do or() e `%`/`*` como wildcards
+// do ilike — qualquer um desses caracteres na busca livre quebrava o filtro
+// ou mudava seu significado. Removemos os que não fazem sentido em nome/
+// e-mail/telefone de contato.
+function sanitizeBusca(busca: string) {
+  return busca.replace(/[,%*()]/g, "").trim();
+}
 
 // ── Hooks ──────────────────────────────────────────────────────────
 function useContatos(filtro: string, busca: string) {
   return useQuery({
     queryKey: ["prospex", filtro, busca],
     queryFn: async () => {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      let q = (db as any).select("*").order("created_at", { ascending: true });
-      if (filtro && filtro !== "todos") q = q.eq("status", filtro);
-      if (busca.trim())
-        q = q.or(`nome.ilike.%${busca}%,email.ilike.%${busca}%,telefone.ilike.%${busca}%`);
+      let q = db().select("*").order("created_at", { ascending: true });
+      if (filtro && filtro !== "todos") q = q.eq("status", filtro as ProspexStatus);
+      const termo = sanitizeBusca(busca);
+      if (termo) q = q.or(`nome.ilike.%${termo}%,email.ilike.%${termo}%,telefone.ilike.%${termo}%`);
       const { data, error } = await q;
       if (error) throw error;
       return (data ?? []) as Contato[];
@@ -101,15 +99,14 @@ function useStats() {
   return useQuery({
     queryKey: ["prospex-stats"],
     queryFn: async () => {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const { data, error } = await (db as any).select("status");
+      const { data, error } = await db().select("status");
       if (error) throw error;
-      const rows = (data ?? []) as { status: string }[];
       const counts = {} as Record<string, number>;
-      rows.forEach((r) => {
-        counts[r.status] = (counts[r.status] || 0) + 1;
+      data.forEach((r) => {
+        const status = r.status ?? "pendente";
+        counts[status] = (counts[status] || 0) + 1;
       });
-      return { total: rows.length, counts };
+      return { total: data.length, counts };
     },
     refetchInterval: 30_000,
   });
@@ -118,15 +115,21 @@ function useStats() {
 function useAtualizarStatus() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: async ({ id, status, notas }: { id: string; status: string; notas?: string }) => {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const payload: Record<string, unknown> = { status };
+    mutationFn: async ({
+      id,
+      status,
+      notas,
+    }: {
+      id: string;
+      status: ProspexStatus;
+      notas?: string;
+    }) => {
+      const payload: Database["public"]["Tables"]["prospex_blackweek"]["Update"] = { status };
       if (notas !== undefined) payload.notas = notas;
       if (status === "agendado" || status === "convertido") {
         payload.whatsapp_respondido_at = new Date().toISOString();
       }
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const { error } = await (db as any).update(payload).eq("id", id);
+      const { error } = await db().update(payload).eq("id", id);
       if (error) throw error;
     },
     onSuccess: () => {
@@ -147,12 +150,32 @@ function Stat({ label, n, pct }: { label: string; n: number; pct?: number }) {
   );
 }
 
-function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: string) => void }) {
+function LinhaContato({
+  c,
+  onStatus,
+}: {
+  c: Contato;
+  onStatus: (id: string, s: ProspexStatus) => void;
+}) {
   const [nota, setNota] = useState(c.notas ?? "");
+  const [erro, setErro] = useState<string | null>(null);
   const { mutate } = useAtualizarStatus();
 
+  // Sincroniza a nota exibida quando chega um valor novo do servidor
+  // (ex.: outra pessoa editou, ou o refetch de 30s trouxe outro valor),
+  // mas só enquanto o campo não está sendo editado agora.
+  const editando = useRef(false);
+  useEffect(() => {
+    if (!editando.current) setNota(c.notas ?? "");
+  }, [c.notas]);
+
   const salvar = useCallback(() => {
-    mutate({ id: c.id, status: c.status, notas: nota });
+    editando.current = false;
+    setErro(null);
+    mutate(
+      { id: c.id, status: c.status, notas: nota },
+      { onError: () => setErro("Não salvou — tente de novo") },
+    );
   }, [c.id, c.status, nota, mutate]);
 
   return (
@@ -170,7 +193,7 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
       <td className="py-2.5 px-3">
         <select
           value={c.status}
-          onChange={(e) => onStatus(c.id, e.target.value)}
+          onChange={(e) => onStatus(c.id, e.target.value as ProspexStatus)}
           className="text-xs rounded-full border-0 bg-transparent py-0.5 cursor-pointer focus:outline-none focus:ring-1 focus:ring-zinc-300"
         >
           {(Object.keys(STATUS_LABEL) as ProspexStatus[]).map((s) => (
@@ -224,13 +247,20 @@ function LinhaContato({ c, onStatus }: { c: Contato; onStatus: (id: string, s: s
       {/* Nota */}
       <td className="py-2.5 px-3">
         <input
-          className="text-xs border border-zinc-200 rounded px-2 py-1 w-36 focus:outline-none focus:ring-1 focus:ring-zinc-300"
+          className={`text-xs border rounded px-2 py-1 w-36 focus:outline-none focus:ring-1 focus:ring-zinc-300 ${
+            erro ? "border-red-300" : "border-zinc-200"
+          }`}
           value={nota}
           placeholder="Anotação…"
+          title={erro ?? undefined}
+          onFocus={() => {
+            editando.current = true;
+          }}
           onChange={(e) => setNota(e.target.value)}
           onBlur={salvar}
           onKeyDown={(e) => e.key === "Enter" && salvar()}
         />
+        {erro && <p className="mt-0.5 text-[10px] text-red-500">{erro}</p>}
       </td>
     </tr>
   );
@@ -244,6 +274,7 @@ function ProspexPage() {
   const { data: contatos = [], isLoading } = useContatos(filtro, busca);
   const { data: stats } = useStats();
   const { mutate: atualizar } = useAtualizarStatus();
+  const [erroStatus, setErroStatus] = useState<string | null>(null);
 
   const c = stats?.counts ?? {};
   const tot = stats?.total ?? 0;
@@ -262,6 +293,11 @@ function ProspexPage() {
           <p className="text-sm text-zinc-500 mt-0.5">
             Rastreamento em tempo real dos envios, aberturas e follow-up. Atualiza a cada 30 s.
           </p>
+          {erroStatus && (
+            <p className="mt-2 text-sm text-red-600" role="alert">
+              {erroStatus}
+            </p>
+          )}
         </div>
 
         {/* Stats */}
@@ -335,7 +371,15 @@ function ProspexPage() {
                     <LinhaContato
                       key={row.id}
                       c={row}
-                      onStatus={(id, s) => atualizar({ id, status: s })}
+                      onStatus={(id, s) =>
+                        atualizar(
+                          { id, status: s },
+                          {
+                            onError: () =>
+                              setErroStatus("Não salvou a mudança de status — tente de novo."),
+                          },
+                        )
+                      }
                     />
                   ))
                 )}

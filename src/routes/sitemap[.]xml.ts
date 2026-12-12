@@ -330,6 +330,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/portfolio/", lastmod: CORE_LASTMOD, changefreq: "weekly", priority: "0.8" },
           { path: "/cases/", lastmod: CASES_LASTMOD, changefreq: "monthly", priority: "0.8" },
           {
+            path: "/cases/elac2028/",
+            lastmod: "2026-12-12",
+            changefreq: "monthly",
+            priority: "0.7",
+          },
+          {
             path: "/cases/ativa-logistica/",
             lastmod: CASES_LASTMOD,
             changefreq: "monthly",

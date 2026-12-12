@@ -11,18 +11,30 @@ export type CasePath =
   | "/cases/fiorde"
   | "/cases/germed"
   | "/cases/galena"
-  | "/cases/bmx-logistica";
+  | "/cases/bmx-logistica"
+  | "/cases/elac2028";
 
 export type CaseSummary = {
   to: CasePath;
   client: string;
   segment: string;
   services: string;
-  proof: "video";
-  videoSlug: string;
+  proof: "video" | "photo";
+  /** Slug do vídeo no catálogo (proof "video"). */
+  videoSlug?: string;
+  /** Imagem de capa própria do case (proof "photo"). */
+  image?: string;
 };
 
 export const CASES: CaseSummary[] = [
+  {
+    to: "/cases/elac2028",
+    client: "eLAC2028 — Conferência Ministerial (CEPAL/ONU)",
+    segment: "Evento internacional",
+    services: "Cobertura completa em foto e vídeo, com aftermovie",
+    proof: "photo",
+    image: "/img/eu-lac-digital-2026-1050.webp",
+  },
   {
     to: "/cases/ativa-logistica",
     client: "ATIVA Logística",

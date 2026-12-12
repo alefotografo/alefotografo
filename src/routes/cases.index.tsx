@@ -40,8 +40,8 @@ function CasesHub() {
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
         <div className="grid gap-6 md:grid-cols-2">
           {CASES.map((c) => {
-            const video = videoBySlug(c.videoSlug);
-            const thumb = video ? videoThumb(video, "lg") : undefined;
+            const video = c.videoSlug ? videoBySlug(c.videoSlug) : undefined;
+            const thumb = video ? videoThumb(video, "lg") : c.image;
             return (
               <Link
                 key={c.to}
@@ -52,7 +52,7 @@ function CasesHub() {
                   {thumb && (
                     <img
                       src={thumb}
-                      alt={`Produção em vídeo do case ${c.client}`}
+                      alt={`Case ${c.client} — ${c.services}`}
                       width={1280}
                       height={720}
                       loading="lazy"

@@ -44,3 +44,11 @@ NPM_VERSION = "11"
     # hstspreload.org. Verificar www.alefotografo.com.br e qualquer subdomínio
     # ativo antes da submissão; remover `preload` se houver exceção.
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+# HSTS preload: a plataforma Netlify sobrepõe o STS do _headers/netlify.toml
+# em domínio customizado; a edge function é o único ponto em que o header
+# pode ser reescrito na borda. Alvo: padrão hstspreload.org
+# (max-age >= 31536000 + includeSubDomains + preload nos responses 200/301).
+[[edge_functions]]
+  function = "hsts"
+  path = "/*"

@@ -8,7 +8,12 @@ import {
   testimonialInitials,
   type Testimonial,
 } from "@/data/testimonials";
-import { googleBusinessProfileUrl, googleReviewUrl, googleReviewsSummary } from "@/data/reviews";
+import {
+  googleBusinessProfileUrl,
+  googleRatingsOnly,
+  googleReviewUrl,
+  googleReviewsSummary,
+} from "@/data/reviews";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 
 // A entidade do negócio (com nome, endereço, sameAs e aggregateRating) vive uma
@@ -177,6 +182,38 @@ function Depoimentos() {
           </Link>
           , junto das produções em vídeo publicadas.
         </p>
+      </section>
+
+      <section className="border-t border-border">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
+          <h2 className="font-display text-2xl font-semibold md:text-3xl">
+            E mais {googleRatingsOnly.length} avaliações só com nota
+          </h2>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Clientes que avaliaram no Google sem deixar comentário — todas contam nas{" "}
+            {googleReviewsSummary.reviewCount} avaliações da nota{" "}
+            {googleReviewsSummary.ratingValue.toLocaleString("pt-BR")}.
+          </p>
+          <ul className="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {googleRatingsOnly.map((r) => (
+              <li key={`${r.author}-${r.date}`} className="flex items-center gap-2 text-sm">
+                <span
+                  role="img"
+                  className="flex shrink-0 items-center gap-0.5 text-ember"
+                  aria-label={`${r.rating} de 5 estrelas`}
+                >
+                  {Array.from({ length: r.rating }).map((_, i) => (
+                    <span key={i} aria-hidden="true">
+                      ★
+                    </span>
+                  ))}
+                </span>
+                <span className="truncate font-medium">{r.author}</span>
+                <span className="shrink-0 text-muted-foreground">· {r.when}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section className="border-t border-border bg-surface">

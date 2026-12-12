@@ -26,6 +26,7 @@ import { Tracking } from "../components/site/Tracking";
 import { site } from "../data/site";
 import { aggregateRatingSchema, googleBusinessProfileUrl, reviewSchema } from "../data/reviews";
 import { personSchema } from "../data/person";
+import { homeTestimonials } from "../data/testimonials";
 import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_HEIGHT, DEFAULT_OG_IMAGE_WIDTH } from "../lib/seo";
 import { lazyAfterInteractive } from "../lib/deferredLazy";
 
@@ -449,7 +450,7 @@ function RootComponent() {
       {!hideTestimonials && (
         <LazySection minHeight={320} rootMargin="300px">
           <Suspense fallback={null}>
-            <TestimonialsCarousel />
+            <TestimonialsCarousel testimonials={homeTestimonials} />
           </Suspense>
         </LazySection>
       )}

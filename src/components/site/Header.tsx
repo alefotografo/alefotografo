@@ -701,7 +701,11 @@ export function Header() {
               </nav>
 
               <div className="mt-4 flex items-center gap-2 rounded-sm border border-border/60 px-3 py-2.5 text-sm">
-                <Languages size={16} className="shrink-0 text-muted-foreground" aria-hidden="true" />
+                <Languages
+                  size={16}
+                  className="shrink-0 text-muted-foreground"
+                  aria-hidden="true"
+                />
                 <span className="text-muted-foreground">Idioma:</span>
                 {lang.label === "PT" ? (
                   <span className="font-medium text-foreground">Português</span>

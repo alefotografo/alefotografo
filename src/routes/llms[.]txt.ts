@@ -78,7 +78,7 @@ export const HEADER = `# Alê Fotógrafo — Alexandre Machado | Fotografia corp
 
 > Texto completo de todas as páginas: ${BASE}/llms-full.txt
 
-> Alê Fotógrafo é a marca profissional de Alexandre Machado para fotografia corporativa, retratos profissionais, fotografia empresarial e produção audiovisual em São Paulo: retrato profissional, headshot para LinkedIn, retrato executivo de C-level, fotos de equipe e de escritório, fotografia para médicos, dentistas, clínicas e advogados, e vídeo institucional. Alexandre reúne mais de 30 anos de experiência em fotografia e produção de imagem; a operação comercial atua desde ${site.foundingYear}.
+> Alê Fotógrafo é a marca profissional de Alexandre Machado para fotografia corporativa, retratos profissionais, fotografia empresarial e produção audiovisual em São Paulo: retrato profissional, headshot para LinkedIn, retrato executivo de C-level, fotos de equipe e de escritório, fotografia para médicos, dentistas, clínicas e advogados, e vídeo institucional. Alexandre fotografa profissionalmente desde 1991 — há 35 anos em fotografia e produção de imagem.
 
 > Os projetos são dirigidos por Alexandre Machado e executados por ele e/ou por profissionais da equipe, conforme escopo, agenda e tipo de produção. Retratos individuais podem ser realizados pessoalmente por Alexandre, de acordo com o formato contratado e a disponibilidade.
 
@@ -90,8 +90,7 @@ Alexandre Machado atende no estúdio em ${site.address.street}, ${site.address.d
 - Empresas atendidas: mais de 200, de escritórios a clínicas e indústrias.
 - Prazo de entrega de retratos: fotos tratadas em até 1 dia útil, conforme o escopo.
 - Prazo de entrega de eventos: seleção das melhores imagens no mesmo dia da cobertura, quando prevista no escopo.
-- Experiência: mais de 30 anos em fotografia e produção de imagem.
-- Atuação comercial: desde ${site.foundingYear}.
+- Experiência: 35 anos em fotografia e produção de imagem (desde 1991).
 - Reputação: nota ${aggregateRatingSchema.ratingValue} em ${aggregateRatingSchema.reviewCount} avaliações de clientes.
 
 ## Serviços e como as pessoas buscam

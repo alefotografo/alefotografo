@@ -5,9 +5,6 @@
 // _headers chegam ao navegador, apenas o STS é substituído).
 export default async (_request: Request, context: { next: () => Promise<Response> }) => {
   const response = await context.next();
-  response.headers.set(
-    "Strict-Transport-Security",
-    "max-age=63072000; includeSubDomains; preload",
-  );
+  response.headers.set("Strict-Transport-Security", "max-age=63072000; includeSubDomains; preload");
   return response;
 };

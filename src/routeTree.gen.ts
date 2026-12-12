@@ -79,6 +79,7 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as CasesAbradilanRouteImport } from './routes/cases.abradilan'
 import { Route as CasesAtivaLogisticaRouteImport } from './routes/cases.ativa-logistica'
 import { Route as CasesBmxLogisticaRouteImport } from './routes/cases.bmx-logistica'
+import { Route as CasesElac2028RouteImport } from './routes/cases.elac2028'
 import { Route as CasesFiordeRouteImport } from './routes/cases.fiorde'
 import { Route as CasesGalenaRouteImport } from './routes/cases.galena'
 import { Route as CasesGermedRouteImport } from './routes/cases.germed'
@@ -477,6 +478,11 @@ const CasesBmxLogisticaRoute = CasesBmxLogisticaRouteImport.update({
   path: '/cases/bmx-logistica',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesElac2028Route = CasesElac2028RouteImport.update({
+  id: '/cases/elac2028',
+  path: '/cases/elac2028',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesFiordeRoute = CasesFiordeRouteImport.update({
   id: '/cases/fiorde',
   path: '/cases/fiorde',
@@ -677,6 +683,7 @@ export interface FileRoutesByFullPath {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
@@ -772,6 +779,7 @@ export interface FileRoutesByTo {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
@@ -869,6 +877,7 @@ export interface FileRoutesById {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
@@ -966,6 +975,7 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
@@ -1061,6 +1071,7 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
@@ -1157,6 +1168,7 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
@@ -1254,6 +1266,7 @@ export interface RootRouteChildren {
   CasesAbradilanRoute: typeof CasesAbradilanRoute
   CasesAtivaLogisticaRoute: typeof CasesAtivaLogisticaRoute
   CasesBmxLogisticaRoute: typeof CasesBmxLogisticaRoute
+  CasesElac2028Route: typeof CasesElac2028Route
   CasesFiordeRoute: typeof CasesFiordeRoute
   CasesGalenaRoute: typeof CasesGalenaRoute
   CasesGermedRoute: typeof CasesGermedRoute
@@ -1769,6 +1782,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesBmxLogisticaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/elac2028': {
+      id: '/cases/elac2028'
+      path: '/cases/elac2028'
+      fullPath: '/cases/elac2028'
+      preLoaderRoute: typeof CasesElac2028RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/fiorde': {
       id: '/cases/fiorde'
       path: '/cases/fiorde'
@@ -2032,6 +2052,7 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAbradilanRoute: CasesAbradilanRoute,
   CasesAtivaLogisticaRoute: CasesAtivaLogisticaRoute,
   CasesBmxLogisticaRoute: CasesBmxLogisticaRoute,
+  CasesElac2028Route: CasesElac2028Route,
   CasesFiordeRoute: CasesFiordeRoute,
   CasesGalenaRoute: CasesGalenaRoute,
   CasesGermedRoute: CasesGermedRoute,

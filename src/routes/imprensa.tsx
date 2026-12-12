@@ -258,9 +258,7 @@ function ImprensaPage() {
 
       <section className="border-t border-border" aria-labelledby="na-midia">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
-          <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-ember">
-            Na mídia
-          </p>
+          <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-ember">Na mídia</p>
           <h2
             id="na-midia"
             className="max-w-3xl font-display text-3xl font-semibold md:text-4xl text-balance"
@@ -270,10 +268,9 @@ function ImprensaPage() {
           <p className="mt-4 max-w-3xl text-muted-foreground text-pretty md:text-lg">
             Em dezembro de 2026, o retrato executivo do CEO Willian Jones, da Eagle Mindstratt,
             fotografado por Alexandre Machado, foi a foto principal do release distribuído pela
-            Knewin/Dino &ldquo;Margem em queda: mais marketing pode não ser a solução&rdquo; — com
-            a foto republicada em 16 canais de imprensa, entre eles Valor e Terra, que publicaram a
-            imagem com o crédito{" "}
-            <em>Foto: Eagle Mindstratt/Alexandre Machado (Alê Fotógrafo)</em>.
+            Knewin/Dino &ldquo;Margem em queda: mais marketing pode não ser a solução&rdquo; — com a
+            foto republicada em 16 canais de imprensa, entre eles Valor e Terra, que publicaram a
+            imagem com o crédito <em>Foto: Eagle Mindstratt/Alexandre Machado (Alê Fotógrafo)</em>.
           </p>
 
           <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:items-start">
@@ -290,15 +287,13 @@ function ImprensaPage() {
                 className="w-full rounded-sm ring-1 ring-border"
               />
               <figcaption className="mt-3 text-xs text-muted-foreground">
-                Retrato executivo — Willian Jones (Eagle Mindstratt). Foto: Alexandre Machado —
-                Alê Fotógrafo. Imagem publicada em Valor e Terra, dezembro de 2026.
+                Retrato executivo — Willian Jones (Eagle Mindstratt). Foto: Alexandre Machado — Alê
+                Fotógrafo. Imagem publicada em Valor e Terra, dezembro de 2026.
               </figcaption>
             </figure>
 
             <div>
-              <h3 className="font-display text-lg font-semibold">
-                Publicado com crédito da foto
-              </h3>
+              <h3 className="font-display text-lg font-semibold">Publicado com crédito da foto</h3>
               <ul className="mt-4 space-y-2">
                 {MIDIA_COM_CREDITO.map((m) => (
                   <li key={m.veiculo}>

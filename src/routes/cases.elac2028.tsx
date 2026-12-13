@@ -82,7 +82,9 @@ export const Route = createFileRoute("/cases/elac2028")({
           inLanguage: "pt-BR",
           author: { "@type": "Organization", name: site.name, url: SITE_ORIGIN },
           publisher: { "@type": "Organization", name: site.name, url: SITE_ORIGIN },
-          about: { "@type": "Event", name: "eLAC2028 — X Conferencia Ministerial" },
+          // "Thing", não "Event": o Google valida qualquer Event como evento público
+          // (exige location e startDate) e apontava erro no Search Console.
+          about: { "@type": "Thing", name: "eLAC2028 — X Conferencia Ministerial" },
         }),
       },
       {

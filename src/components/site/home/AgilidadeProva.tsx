@@ -1,5 +1,5 @@
 import { googleBusinessProfileUrl, googleReviewsSummary } from "@/data/reviews";
-import { googleTestimonials } from "@/data/testimonials";
+import { homeTestimonials } from "@/data/testimonials";
 import { TestimonialsCarousel } from "@/components/site/TestimonialsCarousel";
 
 interface NumeroItem {
@@ -73,7 +73,7 @@ export default function AgilidadeProva() {
         </div>
       </section>
 
-      <TestimonialsCarousel title="Depoimentos de clientes" testimonials={googleTestimonials} />
+      <TestimonialsCarousel title="Depoimentos de clientes" testimonials={homeTestimonials} />
     </>
   );
 }

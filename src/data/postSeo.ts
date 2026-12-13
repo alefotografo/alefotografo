@@ -15,6 +15,16 @@ export interface PostSeo {
 }
 
 export const postSeo: Record<string, PostSeo> = {
+  // MISSÃO-CTR-002 item 4 (baseline 14 meses: pos 7,51; 856.433 impressões;
+  // CTR 0,21%). Post sem override até agora — título original (92
+  // caracteres) aparecia cortado com "…" no Google. Title curto com a dor na
+  // frente + description com gatilho específico. Medir em 28 dias; rollback
+  // = remover esta entrada.
+  "seu-icloud-esta-cheio-5-dicas-para-voce-ganhar-mais-armazenamento-para-suas-fotos-e-videos": {
+    title: "iCloud Cheio? 5 Dicas para Liberar Espaço",
+    description:
+      "5 formas de liberar espaço no iCloud sem apagar fotos e vídeos importantes — para quando o aviso de armazenamento cheio não para de aparecer.",
+  },
   "totem-fotografico-para-evento-corporativo": {
     title: "Totem Fotográfico para Evento Corporativo: Guia Completo",
     description:
@@ -102,8 +112,13 @@ export const postSeo: Record<string, PostSeo> = {
   },
   "os-6-melhores-aplicativos-para-editar-videos-pelo-celular": {
     title: "6 Melhores Aplicativos para Editar Vídeo no Celular",
+    // MISSÃO-CTR-002 item 2 (baseline 14 meses: pos 8,05; 1.478.439 impressões;
+    // CTR 0,30%). Title bom, CTR baixo por intenção de navegação (usuário quer
+    // ir direto ao app); description troca "lista genérica" por comparação
+    // concreta (grátis × pago, marca d'água). Medir em 28 dias; rollback =
+    // reverter esta linha.
     description:
-      "Cortes, legendas, filtros e trilha direto do celular: seis aplicativos de edição de vídeo que dão acabamento profissional ao conteúdo das suas redes.",
+      "Comparamos 6 apps de edição de vídeo pelo celular: qual é grátis, qual deixa marca d'água e qual exporta em 4K sem precisar abrir o computador.",
   },
   "personal-branding-como-estabelecer-sua-marca-pessoal": {
     title: "Personal Branding: Como Construir Sua Marca Pessoal",
@@ -842,8 +857,12 @@ export const postSeo: Record<string, PostSeo> = {
   },
   "psicologia-das-cores-e-fotografia-saiba-como-elas-interagem": {
     title: "Psicologia das Cores na Fotografia Corporativa",
+    // MISSÃO-CTR-002 item 3 (baseline 14 meses: pos 4,43; 364.022 impressões;
+    // CTR 0,43%). Description troca generalização por pergunta direta +
+    // promessa de exemplo por tom. Medir em 28 dias; rollback = reverter
+    // esta linha.
     description:
-      "Como as cores da roupa, do fundo e da luz influenciam a percepção da foto — e quais combinações transmitem autoridade, confiança e proximidade.",
+      "Azul passa confiança, vermelho chama atenção — mas qual cor de roupa trava a autoridade na foto? Guia de psicologia das cores com exemplo por tom.",
   },
   "contratar-fotografos-pode-deixar-seu-evento-mais-divertido": {
     title: "Por Que Contratar Fotógrafo para o Seu Evento",

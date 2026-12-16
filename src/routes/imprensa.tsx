@@ -264,8 +264,8 @@ function ImprensaPage() {
           <p className="mt-4 max-w-3xl text-muted-foreground text-pretty md:text-lg">
             Em dezembro de 2026, o retrato executivo do CEO Willian Jones, da Eagle Mindstratt,
             fotografado por Alexandre Machado, foi a foto principal do artigo &ldquo;Margem em
-            queda: mais marketing pode não ser a solução&rdquo; — publicado em 16 canais de imprensa,
-            entre eles Valor e Terra, que republicaram a imagem com o crédito{" "}
+            queda: mais marketing pode não ser a solução&rdquo; — publicado em 16 canais de
+            imprensa, entre eles Valor e Terra, que republicaram a imagem com o crédito{" "}
             <em>Foto: Eagle Mindstratt/Alexandre Machado (Alê Fotógrafo)</em>.
           </p>
 

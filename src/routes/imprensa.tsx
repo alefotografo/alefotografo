@@ -23,10 +23,11 @@ const fatos = [
   { k: "Atendimento", v: "São Paulo, Grande SP e outras regiões, com contrato e nota fiscal" },
 ];
 
-const MIDIA_COM_CREDITO = [
+type Midia = { veiculo: string; url?: string };
+
+const MIDIA_COM_CREDITO: Midia[] = [
   {
     veiculo: "Valor",
-    url: "https://valor.globo.com/patrocinado/dino/noticia/2026/12/10/margem-em-queda-mais-marketing-pode-nao-ser-a-solucao-1.ghtml",
   },
   {
     veiculo: "Terra",
@@ -34,14 +35,13 @@ const MIDIA_COM_CREDITO = [
   },
 ];
 
-const MIDIA_COBERTURA = [
+const MIDIA_COBERTURA: Midia[] = [
   {
     veiculo: "Estado de Minas",
     url: "https://www.em.com.br/mundo-corporativo/2026/12/7552315-margem-em-queda-mais-marketing-pode-nao-ser-a-solucao.html",
   },
   {
     veiculo: "Folha de S.Paulo (patrocinado)",
-    url: "https://patrocinado.folha.uol.com.br/dino/2026/12/margem-em-queda-mais-marketing-pode-nao-ser-a-solucao.shtml",
   },
   {
     veiculo: "Folhapress",
@@ -49,15 +49,13 @@ const MIDIA_COBERTURA = [
   },
   {
     veiculo: "Estadão — Bluestudio",
-    url: "https://bluestudio.estadao.com.br/agencia-de-comunicacao/knewin-dino/margem-em-queda-mais-marketing-pode-nao-ser-a-solucao/",
   },
   {
     veiculo: "Estadão Conteúdo",
     url: "https://es.estadaoconteudo.com.br/midia-ec/noticiasAgencias.php?guid=577_20261210",
   },
   {
-    veiculo: "iG/Dino",
-    url: "https://dino.ig.com.br/2026-12-10/margem-em-queda--mais-marketing-pode-nao-ser-a-solucao.html",
+    veiculo: "iG",
   },
   {
     veiculo: "Rádio Tupi FM",
@@ -69,7 +67,6 @@ const MIDIA_COBERTURA = [
   },
   {
     veiculo: "Broadcast",
-    url: "https://www.broadcast.com.br/knewin-dino/margem-em-queda-mais-marketing-pode-nao-ser-a-solucao/",
   },
   {
     veiculo: "Giro ES",
@@ -85,7 +82,6 @@ const MIDIA_COBERTURA = [
   },
   {
     veiculo: "Lorena IG",
-    url: "https://lorena.ig.com.br/categoria/noticias-corporativas-dino/340748-margem-em-queda-mais-marketing-pode-nao-ser-a-solucao",
   },
   {
     veiculo: "Portal Comunique-se",
@@ -175,13 +171,13 @@ export const Route = createFileRoute("/imprensa")({
                   "@type": "ListItem",
                   position: i + 1,
                   name: `Matéria publicada em ${m.veiculo} com crédito da foto Alê Fotógrafo`,
-                  url: m.url,
+                  ...(m.url ? { url: m.url } : {}),
                 })),
                 ...MIDIA_COBERTURA.map((m, i) => ({
                   "@type": "ListItem",
                   position: MIDIA_COM_CREDITO.length + i + 1,
                   name: `Matéria publicada em ${m.veiculo}`,
-                  url: m.url,
+                  ...(m.url ? { url: m.url } : {}),
                 })),
               ],
             },
@@ -267,10 +263,10 @@ function ImprensaPage() {
           </h2>
           <p className="mt-4 max-w-3xl text-muted-foreground text-pretty md:text-lg">
             Em dezembro de 2026, o retrato executivo do CEO Willian Jones, da Eagle Mindstratt,
-            fotografado por Alexandre Machado, foi a foto principal do release distribuído pela
-            Knewin/Dino &ldquo;Margem em queda: mais marketing pode não ser a solução&rdquo; — com a
-            foto republicada em 16 canais de imprensa, entre eles Valor e Terra, que publicaram a
-            imagem com o crédito <em>Foto: Eagle Mindstratt/Alexandre Machado (Alê Fotógrafo)</em>.
+            fotografado por Alexandre Machado, foi a foto principal do artigo &ldquo;Margem em
+            queda: mais marketing pode não ser a solução&rdquo; — publicado em 16 canais de imprensa,
+            entre eles Valor e Terra, que republicaram a imagem com o crédito{" "}
+            <em>Foto: Eagle Mindstratt/Alexandre Machado (Alê Fotógrafo)</em>.
           </p>
 
           <div className="mt-10 grid gap-10 lg:grid-cols-2 lg:items-start">
@@ -297,17 +293,23 @@ function ImprensaPage() {
               <ul className="mt-4 space-y-2">
                 {MIDIA_COM_CREDITO.map((m) => (
                   <li key={m.veiculo}>
-                    <a
-                      href={m.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group flex items-center justify-between rounded-sm border border-ember/40 bg-surface px-4 py-3 text-sm font-medium transition-colors hover:border-ember"
-                    >
-                      {m.veiculo}
-                      <span className="text-xs text-muted-foreground group-hover:text-ember">
-                        ver matéria →
-                      </span>
-                    </a>
+                    {m.url ? (
+                      <a
+                        href={m.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center justify-between rounded-sm border border-ember/40 bg-surface px-4 py-3 text-sm font-medium transition-colors hover:border-ember"
+                      >
+                        {m.veiculo}
+                        <span className="text-xs text-muted-foreground group-hover:text-ember">
+                          ver matéria →
+                        </span>
+                      </a>
+                    ) : (
+                      <div className="flex items-center justify-between rounded-sm border border-ember/40 bg-surface px-4 py-3 text-sm font-medium">
+                        {m.veiculo}
+                      </div>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -319,14 +321,18 @@ function ImprensaPage() {
               <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2">
                 {MIDIA_COBERTURA.map((m) => (
                   <li key={m.veiculo} className="text-sm">
-                    <a
-                      href={m.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-ember underline decoration-ember/40 underline-offset-2 hover:decoration-ember"
-                    >
-                      {m.veiculo}
-                    </a>
+                    {m.url ? (
+                      <a
+                        href={m.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-ember underline decoration-ember/40 underline-offset-2 hover:decoration-ember"
+                      >
+                        {m.veiculo}
+                      </a>
+                    ) : (
+                      <span>{m.veiculo}</span>
+                    )}
                   </li>
                 ))}
               </ul>

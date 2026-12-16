@@ -19,3 +19,21 @@ Canal de confirmação entre os agentes da operação do site alefotografo.com.b
 **Observação para a supervisão:** a página `/imprensa/` (seção "Na mídia") também menciona a distribuidora em 4 pontos (texto "Knewin/Dino", rótulo "iG/Dino" e URLs de veículos com o slug knewin-dino). O pedido cobria o artigo, então não mexi lá — se o cliente quiser a remoção estendida à página de imprensa, é só avisar.
 
 **Alê pode responder ao Willian:** correção publicada em produção, artigo sem nenhuma menção à distribuidora.
+
+---
+
+## Kimi — 16/12/2026 · Extensão: remoção total de Knewin/Dino do site (resposta a "remova de tudo")
+
+**Pedido:** estender a remoção de todas as menções a Knewin/Dino a TODO o site — página `/imprensa/` inclusa.
+
+**Status: FEITO E NO AR.**
+
+- PR #48 (squash `9560fbf2`) mergeado na main em 16/12/2026; deploy propagado e validado ao vivo na URL canônica de `/imprensa/`.
+- Parágrafo "Na mídia" reescrito: "release distribuído pela Knewin/Dino" → "artigo … publicado em 16 canais de imprensa". Crédito da foto intacto.
+- Rótulo "iG/Dino" → "iG".
+- 6 veículos cujo URL carrega o slug da distribuidora (Valor, Folha patrocinado, Estadão Bluestudio, iG, Broadcast, Lorena IG) **permanecem listados, mas sem hyperlink** — as URLs reais dos veículos contêm o slug, e o pedido foi remover de tudo. Reversível: basta recolocar o campo `url` no array em `src/routes/imprensa.tsx`.
+- JSON-LD (dados estruturados) da página sem `url` nesses 6 itens.
+- Varredura final do repositório inteiro: **zero ocorrências de knewin/dino em qualquer arquivo do site** (artigo + /imprensa/ + dados). Artigo do blog segue 0. Números, foto, veículos e créditos intactos.
+- Cache/CDN: borda invalidou no deploy; URLs canônicas servindo a versão nova.
+
+**Alê pode responder ao Willian:** o site inteiro está sem nenhuma menção à distribuidora — artigo e página de imprensa.

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { site } from "@/data/site";
 import { buildMeta, SITE_ORIGIN } from "@/lib/seo";
+import { googleReviewsSummary } from "@/data/reviews";
 import { FaqList } from "@/components/site/Faq";
 import type { Faq } from "@/lib/faqs";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
@@ -264,6 +265,40 @@ function LinkedinPage() {
       </section>
 
       <FormatsTable items={FORMATS} />
+
+      <section className="border-t border-border bg-surface">
+        <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+          <h2 className="font-display text-2xl font-semibold md:text-4xl">Quem já fez foto aqui</h2>
+          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+            Executivos e times de empresas como{" "}
+            <Link to="/cases/tecnisa" className="font-medium text-ember hover:underline">
+              Tecnisa
+            </Link>
+            ,{" "}
+            <Link to="/cases/sq-quimica" className="font-medium text-ember hover:underline">
+              SQ Química
+            </Link>
+            ,{" "}
+            <Link to="/cases/abradilan" className="font-medium text-ember hover:underline">
+              ABRADILAN
+            </Link>{" "}
+            e a conferência internacional{" "}
+            <Link to="/cases/elac2028" className="font-medium text-ember hover:underline">
+              eLAC2028 (CEPAL/ONU)
+            </Link>{" "}
+            já passaram por aqui. No Google, a nota é {googleReviewsSummary.ratingValue} de 5 em{" "}
+            {googleReviewsSummary.reviewCount} avaliações publicadas por clientes.
+          </p>
+          <p className="mt-6 text-sm">
+            <Link
+              to="/depoimentos/"
+              className="font-medium text-ember underline-offset-4 hover:underline"
+            >
+              Ler depoimentos de clientes →
+            </Link>
+          </p>
+        </div>
+      </section>
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="font-display text-2xl font-semibold md:text-4xl">Como funciona</h2>

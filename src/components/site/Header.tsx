@@ -90,13 +90,13 @@ function languageToggle(pathname: string) {
     return {
       label: "PT",
       to: "/fotografo-corporativo/",
-      ariaLabel: "Mudar para a versão em português",
+      ariaLabel: "PT — Mudar para a versão em português",
     };
   }
   return {
     label: "EN",
     to: "/corporate-photographer-sao-paulo/",
-    ariaLabel: "Switch to English version",
+    ariaLabel: "EN — Switch to English version",
   };
 }
 
@@ -125,11 +125,15 @@ export function Header() {
 
   const closeSearch = () => {
     setSearchOpen(false);
-    if (window.matchMedia("(min-width: 1280px)").matches) {
-      desktopSearchTriggerRef.current?.focus();
-    } else if (mobileOpen) {
-      mobileInputRef.current?.focus();
-    }
+    // No desktop o gatilho é desmontado enquanto a busca está aberta. Aguarda o
+    // próximo frame para focá-lo depois que o React o recolocar no DOM.
+    window.requestAnimationFrame(() => {
+      if (window.matchMedia("(min-width: 1280px)").matches) {
+        desktopSearchTriggerRef.current?.focus();
+      } else if (mobileOpen) {
+        mobileInputRef.current?.focus();
+      }
+    });
   };
 
   const submitSearch = () => {

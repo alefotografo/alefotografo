@@ -39,7 +39,7 @@ export default function GoogleMapCard() {
           href={PLACE_URL}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Abrir ${FULL_ADDRESS} no Google Maps`}
+          aria-label={`Abrir no Google Maps: ${FULL_ADDRESS}`}
           className="inline-flex w-full items-center justify-center gap-2 rounded-sm bg-ember px-4 py-3 text-sm font-medium text-accent-foreground transition-colors hover:bg-ember-glow"
         >
           <MapPin size={16} />

@@ -117,7 +117,7 @@ function CaseElac2028() {
           { label: "eLAC2028" },
         ]}
       />
-      <main className="mx-auto max-w-5xl px-5 py-14 md:px-8 md:py-20">
+      <article className="mx-auto max-w-5xl px-5 py-14 md:px-8 md:py-20">
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-ember">
           Evento internacional · São Paulo
         </p>
@@ -254,7 +254,7 @@ function CaseElac2028() {
           </div>
           <a
             href={waLink(WA)}
-            className="inline-flex items-center gap-2 rounded-sm bg-ember px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-ember/90"
+            className="inline-flex items-center gap-2 rounded-sm bg-ember px-5 py-3 text-sm font-semibold text-accent-foreground transition-colors hover:bg-ember/90"
             rel="noopener"
           >
             Pedir orçamento
@@ -271,7 +271,7 @@ function CaseElac2028() {
           </Link>
           .
         </p>
-      </main>
+      </article>
     </>
   );
 }

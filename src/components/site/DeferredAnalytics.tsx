@@ -1,4 +1,7 @@
 const GA_ID = "G-5TV6CEKT2G";
+// Nova propriedade GA4 solicitada pelo Alê em 17/12/2026. Um único gtag.js
+// alimenta as duas; eventos sem send_to chegam em ambas.
+const GA_ID_SECUNDARIA = "G-28JPQR857N";
 
 /**
  * Carrega o Google Analytics somente na primeira interação do visitante
@@ -26,6 +29,7 @@ export function DeferredAnalytics() {
     window.gtag = gtag;
     gtag('js', new Date());
     gtag('config', '${GA_ID}');
+    gtag('config', '${GA_ID_SECUNDARIA}');
   }
   var events = ['pointerdown', 'keydown', 'touchstart', 'wheel', 'scroll'];
   events.forEach(function(ev) {

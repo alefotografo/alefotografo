@@ -814,12 +814,12 @@ function PortfolioIndex() {
                       Sem imagem
                     </div>
                   )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/30 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
                 </div>
                 <div className="absolute inset-x-0 bottom-0 p-5">
                   <h3 className="font-display text-lg font-semibold leading-tight">{c.title}</h3>
                   {c.image_count > 0 && (
-                    <p className="mt-1 text-xs text-muted-foreground">{c.image_count} fotos</p>
+                    <p className="mt-1 text-xs text-foreground/80">{c.image_count} fotos</p>
                   )}
                 </div>
               </Link>

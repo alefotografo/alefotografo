@@ -245,11 +245,11 @@ function CardShell({
             {card.title}
           </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/25 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
       </div>
       <div className="absolute inset-x-0 bottom-0 p-5">
         <h3 className="font-display text-lg font-semibold leading-tight">{card.title}</h3>
-        <p className="mt-1 text-xs text-muted-foreground">{card.line}</p>
+        <p className="mt-1 text-xs text-foreground/80">{card.line}</p>
       </div>
     </>
   );

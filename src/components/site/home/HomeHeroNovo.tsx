@@ -44,7 +44,7 @@ export default function HomeHeroNovo() {
           </picture>
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 hidden bg-background/75 xl:block"
+            className="pointer-events-none absolute inset-0 hidden bg-background/90 xl:block"
           />
         </figure>
 
@@ -54,7 +54,7 @@ export default function HomeHeroNovo() {
               <h1 className="font-display text-[32px] font-semibold leading-[1.1] text-foreground md:text-[48px]">
                 Fotógrafo profissional e corporativo em São Paulo
               </h1>
-              <p className="mt-6 text-[16px] leading-[1.6] text-muted-foreground md:text-[17px]">
+              <p className="mt-6 text-[16px] leading-[1.6] text-foreground/85 md:text-[17px]">
                 Fotografia e produção audiovisual para empresas, executivos e profissionais. Nossa
                 equipe realiza fotografia corporativa, retratos profissionais, eventos, banco de
                 imagens e vídeos para empresas em São Paulo e região.
@@ -82,7 +82,7 @@ export default function HomeHeroNovo() {
                     <p className="font-display text-xl font-semibold text-foreground md:text-2xl">
                       {stat.value}
                     </p>
-                    <p className="mt-1 text-xs text-muted-foreground">{stat.label}</p>
+                    <p className="mt-1 text-xs text-foreground/70">{stat.label}</p>
                   </div>
                 ))}
               </div>

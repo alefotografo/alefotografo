@@ -170,46 +170,69 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
   },
 
   "retrato-corporativo": {
-    eyebrow: "Como eu conduzo o ensaio",
+    eyebrow: "O problema que ninguém te conta",
     sections: [
       {
-        h: "Quase ninguém sabe posar — e isso não é problema",
+        h: "Sua foto atual pode estar custando mais caro do que um ensaio",
         paragraphs: [
           [
-            "Boa parte das pessoas que eu fotografo começa dizendo a mesma frase: “eu não sei posar” ou “nunca gosto das minhas fotos”. Elas estão certas sobre o desconforto e erradas sobre a causa. Não é aparência, é direção. Ombro girado meio palmo, queixo levemente à frente do peito, peso do corpo em um pé, respirar e soltar o ar antes do clique: são ajustes pequenos que mudam completamente quem aparece na imagem.",
+            "Pensa comigo: quando alguém recebe seu currículo, abre seu perfil no LinkedIn ou cai no site da sua empresa, a primeira coisa que vê não é o seu texto — é a sua foto. E em poucos segundos ela já decidiu se você parece sênior, confiável e no seu patamar, ou se parece desatualizado.",
           ],
           [
-            "Meu trabalho no retrato é conduzir isso do início ao fim, até a foto representar como a pessoa quer ser percebida profissionalmente — firme sem ser dura, acessível sem parecer informal demais.",
+            "O retrato fraco tem cara: a foto recortada de um casamento, a selfie mal iluminada, o registro de dez anos atrás que não combina mais com a pessoa que você se tornou. Ninguém te avisa quando isso começa a custar oportunidade — uma proposta que não chega, um contato que não retorna, um cliente que escolhe o concorrente que parece mais sólido.",
+          ],
+          [
+            "Não é vaidade, é posicionamento. Dos meus clientes, 72% têm mais de cinco anos de mercado e a maioria procura exatamente isso: uma imagem que corresponda ao patamar da carreira que já construíram — para construir, posicionar ou reposicionar a própria marca.",
           ],
         ],
       },
       {
-        h: "O que eu decido junto com você antes de fotografar",
+        h: "O que muda quando a sua imagem finalmente combina com a sua carreira",
         paragraphs: [
           [
-            "Um retrato corporativo tem finalidade. Uma foto para perfil de rede pede enquadramento fechado e fundo limpo; um retrato para imprensa ou capa de relatório pede respiro e contexto; uma sequência para apresentação institucional pede a mesma luz em todo mundo. Definir o uso antes evita descobrir depois que falta o corte certo.",
+            "O retrato bem feito trabalha por você todos os dias: abre a conversa no ",
+            { to: "/foto-profissional-para-linkedin", label: "perfil do LinkedIn" },
+            ", assina a proposta comercial, dá credibilidade no WhatsApp e no Instagram, aparece na página de sócios e vai pronto para a imprensa quando pedem foto com urgência. Uma sessão só, e você sai com meses de imagem profissional resolvida — em alta e baixa resolução, com os cortes para cada formato.",
+          ],
+          [
+            "Para diretoria e conselho, esse cuidado tem um nível próprio: é o território da ",
+            { to: "/fotografia-executiva", label: "fotografia executiva" },
+            ".",
+          ],
+        ],
+      },
+      {
+        h: "Você não precisa saber posar — quem conduz sou eu",
+        paragraphs: [
+          [
+            "Quase todo mundo chega dizendo “eu não sei posar” ou “nunca gosto das minhas fotos”. Está certo sobre o desconforto e errado sobre a causa: não é aparência, é direção. Ombro girado meio palmo, queixo à frente do peito, peso em um pé, respirar e soltar o ar antes do clique — ajustes pequenos que mudam completamente quem aparece na imagem.",
+          ],
+          [
+            "Antes de fotografar, faço uma análise do seu perfil: entendo seu mercado, sua posição e onde as fotos vão circular. Durante a sessão eu dirijo cada detalhe — mãos, postura, expressão — até a foto representar como você quer ser percebido: firme sem ser duro, acessível sem parecer informal demais. Trabalhei anos em revistas e sou especialista em fotografar quem nunca foi fotografado.",
+          ],
+        ],
+      },
+      {
+        h: "Investimento transparente — os mesmos valores do fotodeperfilprofissional.com.br",
+        paragraphs: [
+          [
+            "Sem surpresa e sem orçamento que nunca chega: estes são os valores reais dos pacotes. Reservamos o horário com um PIX de R$ 300,00, a sessão acontece, e em até 2 dias úteis você recebe seus retratos tratados. E tem garantia simples: se você não gostar das fotos, eu devolvo seu dinheiro e continuamos amigos.",
           ],
         ],
         bullets: [
-          "Expressão: olhar de escuta, olhar de comando, sorriso contido",
-          "Enquadramento: fechado para perfil, meio corpo para site, corpo inteiro para imprensa",
-          "Roupa: tom sólido, camisa passada, segunda peça para variar sem refazer o ensaio",
-          "Fundo: neutro padronizado, parede do próprio escritório ou ambiente com profundidade",
-          "Formato: cortes verticais, horizontais e quadrados já prontos na entrega",
+          "Prata — R$ 749 (3x de R$ 275): 1 hora de sessão, 2 looks, 5 retratos tratados",
+          "Ouro — R$ 1.290 (3x de R$ 473): 1h30 de sessão, 4 looks, 10 retratos tratados",
+          "Diamante — R$ 1.990 (3x de R$ 729): 2 horas de sessão, 6 looks, 20 retratos tratados",
+          "Influencer — R$ 3.990 (3x de R$ 1.463): 4 a 6 horas, looks ilimitados, 50 retratos tratados",
+          "Todos os pacotes incluem análise de perfil, construção de imagem, direção de poses e retoque profissional no Photoshop",
+          "Atendimento em 3 endereços na Paulista (Alameda Santos, Frei Caneca e Vila Olímpia), sem custo adicional — ou estúdio móvel no seu escritório",
         ],
       },
       {
         h: "Onde esses retratos vão trabalhar depois",
         paragraphs: [
           [
-            "O retrato é a imagem que chega antes de você. Ela abre a conversa no ",
-            { to: "/foto-profissional-para-linkedin", label: "perfil do LinkedIn" },
-            ", assina a proposta comercial, aparece na página de sócios e vai para o release quando a imprensa pede foto com urgência. Para diretoria e conselho, esse cuidado tem nome próprio: é o território da ",
-            { to: "/fotografia-executiva", label: "fotografia executiva" },
-            ".",
-          ],
-          [
-            "Se você quer ver o raciocínio antes de marcar, escrevi um texto que resume bem o que costumo ajustar na prática: ",
+            "O retrato é a imagem que chega antes de você. Para ver o raciocínio na prática antes de marcar, escrevi um resumo do que eu ajusto em cada sessão: ",
             {
               to: "/blog/fotografo-5-poses-para-retrato-corporativo",
               label: "5 poses para retrato corporativo",
@@ -231,29 +254,33 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
     ],
     faqs: [
       {
-        q: "Quanto tempo dura um ensaio de retrato corporativo?",
-        a: "Individual: de 20 a 40 minutos, tempo suficiente para variar expressão, enquadramento e uma troca de roupa. Em ensaios de equipe, trabalho com 10 a 15 minutos por pessoa, em escala por horário.",
+        q: "Quanto custa um ensaio de retrato corporativo?",
+        a: "Os pacotes individuais vão de R$ 749 (Prata: 1 hora, 2 looks, 5 retratos) a R$ 3.990 (Influencer: 4 a 6 horas, looks ilimitados, 50 retratos), com opções de 3x no cartão. Todos incluem análise de perfil, direção de poses e retoque no Photoshop. A reserva do horário é feita com PIX de R$ 300,00.",
+      },
+      {
+        q: "Nunca fico bem em foto. Isso tem solução?",
+        a: "Tem, e quase sempre é direção, não aparência. O ensaio inteiro é conduzido por mim: eu ajusto postura, mãos, ângulo do rosto e o momento de respirar antes do clique. Ninguém precisa chegar sabendo posar — é por isso que o pacote começa com uma análise do seu perfil.",
+      },
+      {
+        q: "Quanto tempo dura o ensaio e quando recebo as fotos?",
+        a: "De 1 a 2 horas, dependendo do pacote. As fotos tratadas chegam em até 2 dias úteis, em alta resolução (para mídia impressa) e baixa resolução (para redes e sites), com os cortes prontos para LinkedIn, WhatsApp e Instagram.",
       },
       {
         q: "Que roupa devo levar?",
-        a: "Tons sólidos e bem passados funcionam melhor do que estampa fina, que vibra na imagem. Traga uma segunda peça — normalmente um blazer e uma camisa mais leve — para render duas leituras diferentes no mesmo ensaio. Sapato e barra também aparecem quando o retrato é de corpo inteiro.",
+        a: "Tons sólidos e bem passados funcionam melhor que estampa fina. Sugiro maquiagem discreta (nada de maquiagem de festa) e uma segunda peça — blazer e camisa mais leve — para render duas leituras diferentes no mesmo ensaio. No blog do site tem dicas completas de cores e looks.",
       },
       {
-        q: "Quantas fotos eu recebo?",
-        a: "Você escolhe entre as melhores selecionadas do ensaio e recebe as imagens finalizadas em alta resolução, mais os cortes prontos para perfil, site e apresentação. Prefiro entregar poucas imagens realmente boas a um volume grande de repetições.",
+        q: "Onde acontece a sessão?",
+        a: "Em um dos três espaços parceiros — Alameda Santos (Jardim Paulista), Frei Caneca (Consolação) e Vila Olímpia — sem custo adicional, ou onde você preferir: tenho estúdio móvel e atendo no seu escritório ou na sua casa.",
       },
       {
-        q: "É melhor fotografar em estúdio ou na empresa?",
-        a: "Depende do uso. Estúdio dá fundo neutro absoluto e controle total, ideal para perfil e padronização. Na empresa, o retrato ganha contexto e reduz o deslocamento de gente ocupada — eu levo iluminação e fundo portátil, então o resultado é equivalente.",
-      },
-      {
-        q: "E se eu travar na frente da câmera?",
-        a: "É o cenário mais comum, e o ensaio é construído para isso. Começo pelas variações fáceis, converso durante todo o processo, mostro a tela quando ajuda e vou ajustando postura e olhar. Ninguém precisa chegar sabendo posar — quem dirige sou eu.",
+        q: "E se eu não gostar das fotos?",
+        a: "Aí eu devolvo seu dinheiro e continuamos amigos. Peço o benefício da dúvida: se não gostar, você não paga nada.",
       },
     ],
-    ctaLabel: "Conversar sobre um ensaio de retrato",
+    ctaLabel: "Agendar minha sessão de retrato",
     waMessage:
-      "Olá Alexandre, gostaria de fazer um retrato corporativo. Pode me explicar como funciona?",
+      "Olá Alexandre, quero agendar um ensaio de retrato corporativo. Pode me passar os horários disponíveis?",
   },
 
   "fotografia-institucional-em-saopaulo": {

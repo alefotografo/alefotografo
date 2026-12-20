@@ -6,10 +6,10 @@ const GTM_ID = "GTM-WLQWBP2";
  * - Carrega o Google Tag Manager (container "Alefotografo") com a mesma
  *   filosofia do GA4: só na primeira interação do visitante (ou 10 s),
  *   para não pesar na janela inicial de renderização.
- * - Os cliques em links de WhatsApp são empurrados para o dataLayer como
- *   'whatsapp_click' (processado pelo GTM quando ele carrega — a fila do
- *   dataLayer acumula eventos antes do carregamento) e disparados como
- *   'Contact' no Pixel do Meta quando disponível.
+ * - Os eventos do funil são empurrados para o dataLayer antes do GTM carregar
+ *   (a fila acumula os eventos): 'cta_orcamento_click', 'whatsapp_click',
+ *   'telefone_click', 'email_click' e 'form_submit'. Cliques em WhatsApp
+ *   também disparam 'Contact' no Pixel do Meta quando disponível.
  *
  * Nota: o ID do Meta Pixel é carregado via GTM (tag base do Pixel), não
  * aqui — centraliza o trackeamento no container.
@@ -40,14 +40,48 @@ export function Tracking() {
   if (document.readyState === 'complete') arm();
   else window.addEventListener('load', arm, { once: true });
 
-  // Clique em WhatsApp: nosso evento de conversão de lead.
-  // Delegado no documento cobre todos os botões/links do site, SPA incluído.
+  // Cliques delegados no documento cobrem todos os botões/links do site, SPA incluído.
+  // Funil padronizado: cta_orcamento_click → whatsapp_click/form_submit.
+  function pushEvent(event, payload) {
+    window.dataLayer.push(Object.assign({ event: event, page_path: location.pathname }, payload || {}));
+  }
+
   document.addEventListener('click', function(e) {
     var t = e.target;
-    var a = t && t.closest ? t.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href*="whatsapp.com"]') : null;
+    if (!t || !t.closest) return;
+    var a = t.closest('a[href]');
     if (!a) return;
-    window.dataLayer.push({ event: 'whatsapp_click', link_url: a.href, page_path: location.pathname });
-    if (window.fbq) window.fbq('track', 'Contact', { content_name: 'whatsapp_click' });
+
+    var href = a.href || '';
+    var path = a.pathname || '';
+    var isWhatsapp =
+      href.indexOf('wa.me') !== -1 ||
+      href.indexOf('api.whatsapp.com') !== -1 ||
+      href.indexOf('whatsapp.com') !== -1;
+    var isContactForm = path === '/contato' || path.slice(-8) === '/contato/';
+
+    // Todo CTA primário de orçamento (WhatsApp ou página de contato) entra no funil.
+    if (isWhatsapp) pushEvent('cta_orcamento_click', { link_url: href, cta_location: 'whatsapp' });
+    if (isContactForm) pushEvent('cta_orcamento_click', { link_url: href, cta_location: 'contact_form' });
+
+    if (isWhatsapp) {
+      pushEvent('whatsapp_click', { link_url: href });
+      if (window.fbq) window.fbq('track', 'Contact', { content_name: 'whatsapp_click' });
+    } else if (href.indexOf('tel:') === 0) {
+      pushEvent('telefone_click', { link_url: href });
+    } else if (href.indexOf('mailto:') === 0) {
+      pushEvent('email_click', { link_url: href });
+    }
+  }, true);
+
+  // Envio do formulário de orçamento (antes do preventDefault do React).
+  document.addEventListener('submit', function(e) {
+    var form = e.target;
+    if (!form || !form.getAttribute) return;
+    var formId = form.getAttribute('toolname') || form.id || 'formulario';
+    if (formId === 'solicitar-orcamento') {
+      pushEvent('form_submit', { form_id: formId, page_path: location.pathname });
+    }
   }, true);
 })();
         `,

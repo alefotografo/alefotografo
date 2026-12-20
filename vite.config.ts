@@ -52,6 +52,16 @@ export default defineConfig({
             if (!id.includes("node_modules")) return undefined;
 
             if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return "vendor-react";
+            // react-query só é usado na área /admin (useQuery/useMutation nas
+            // páginas autenticadas). Chunk próprio para NÃO ir parar no
+            // vendor-tanstack carregado em toda página pública — oportunidade
+            // "unused-javascript" do Lighthouse (~80 KiB na home).
+            if (
+              id.includes("node_modules/@tanstack/react-query") ||
+              id.includes("node_modules/@tanstack/query-") ||
+              id.includes("node_modules/@tanstack/match-sorter-utils")
+            )
+              return "vendor-tanstack-query";
             // O módulo de entrada do cliente vive dentro de @tanstack/react-start
             // (default-entry): se ele for atribuído a um chunk nomeado, todo o
             // runtime do router acaba no chunk de entrada. Deixar de fora.

@@ -1,8 +1,7 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
-  createRootRouteWithContext,
+  createRootRoute,
   useRouter,
   HeadContent,
   Scripts,
@@ -140,7 +139,7 @@ function ErrorComponent({ error, reset }: { error: unknown; reset: () => void })
   );
 }
 
-export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+export const Route = createRootRoute()({
   head: ({ match, matches }) => {
     // 404 global: nenhuma rota casou, então só existe o match raiz (com o erro
     // NotFound marcado). Title próprio + noindex evitam que URL inexistente
@@ -436,13 +435,12 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
-  const { queryClient } = Route.useRouteContext();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
   const hideTestimonials = ["/", "/depoimentos"].includes(normalizedPathname);
 
   return (
-    <QueryClientProvider client={queryClient}>
+    <>
       <Header />
       <main id="conteudo" className="pb-24 md:pb-0">
         <Outlet />
@@ -464,6 +462,6 @@ function RootComponent() {
       </Suspense>
       <DeferredAnalytics />
       <Tracking />
-    </QueryClientProvider>
+    </>
   );
 }

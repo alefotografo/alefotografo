@@ -119,7 +119,7 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
         h: "Por que contratar quem já fez isso muitas vezes",
         paragraphs: [
           [
-            "Trinta anos não servem para operar a câmera melhor. Servem para o dia render: eu chego, leio o espaço, escolho onde a luz funciona, resolvo teto baixo e vidro atrás da mesa, e conduzo uma fila de executivos ocupados sem travar a agenda de ninguém. É esse tipo de repertório que evita a diária que termina com trinta fotos parecidas e nenhuma utilizável.",
+            "Trinta e cinco anos não servem para operar a câmera melhor. Servem para o dia render: eu chego, leio o espaço, escolho onde a luz funciona, resolvo teto baixo e vidro atrás da mesa, e conduzo uma fila de executivos ocupados sem travar a agenda de ninguém. É esse tipo de repertório que evita a diária que termina com trinta fotos parecidas e nenhuma utilizável.",
           ],
           [
             "É o mesmo motivo pelo qual costumo sugerir pensar o material como acervo, e não como avulso — o raciocínio de ",

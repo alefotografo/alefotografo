@@ -1,4 +1,5 @@
 import { googleBusinessProfileUrl, googleReviewsSummary } from "@/data/reviews";
+import { companiesStat, executivesStat, experienceStat } from "@/data/stats";
 import { homeTestimonials } from "@/data/testimonials";
 import { TestimonialsCarousel } from "@/components/site/TestimonialsCarousel";
 
@@ -9,9 +10,9 @@ interface NumeroItem {
 }
 
 const NUMEROS: readonly NumeroItem[] = [
-  { valor: "30+", legenda: "anos de experiência" },
-  { valor: "200+", legenda: "empresas atendidas" },
-  { valor: "300+", legenda: "executivos fotografados" },
+  { valor: experienceStat.value.replace(" anos", ""), legenda: "anos de experiência" },
+  { valor: companiesStat.value, legenda: "empresas atendidas" },
+  { valor: executivesStat.value, legenda: "executivos fotografados" },
   {
     valor: "4,9",
     legenda: `no Google · ${googleReviewsSummary.reviewCount} avaliações`,

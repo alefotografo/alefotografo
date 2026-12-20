@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { companiesStat, ratingStat } from "@/data/stats";
+import { companiesStat, experienceStat, ratingStat } from "@/data/stats";
 import {
   HERO_JPG_FALLBACK,
   HERO_JPG_SRCSET,
@@ -16,7 +16,7 @@ const HERO = {
 };
 
 const HERO_STATS = [
-  { value: "30+", label: "anos de experiência" },
+  { value: experienceStat.value.replace(" anos", ""), label: "anos de experiência" },
   { value: companiesStat.value, label: "empresas atendidas" },
   { value: ratingStat.value, label: "no Google" },
 ];

@@ -79,7 +79,7 @@ export function Tracking() {
     var form = e.target;
     if (!form || !form.getAttribute) return;
     var formId = form.getAttribute('toolname') || form.id || 'formulario';
-    if (formId === 'solicitar-orcamento') {
+    if (formId === 'solicitar-orcamento' && form.checkValidity()) {
       pushEvent('form_submit', { form_id: formId, page_path: location.pathname });
     }
   }, true);

@@ -34,8 +34,7 @@ function allowed(type: ConversionType) {
 }
 
 /**
- * Registra a conversão no banco do site e também no Google Analytics
- * (quando o gtag já estiver carregado).
+ * Registra a conversão no banco do site e também no dataLayer do GTM.
  */
 export function useTrackConversion() {
   const track = useServerFn(trackConversion);
@@ -46,8 +45,15 @@ export function useTrackConversion() {
       if (!allowed(type)) return;
 
       const path = window.location.pathname + window.location.search;
-      const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
-      gtag?.("event", "contato", { method: type, page_path: path });
+      const dataLayerWindow = window as unknown as {
+        dataLayer?: Record<string, unknown>[];
+      };
+      dataLayerWindow.dataLayer = dataLayerWindow.dataLayer || [];
+      dataLayerWindow.dataLayer.push({
+        event: "contato",
+        method: type,
+        page_path: path,
+      });
 
       void track({
         data: {

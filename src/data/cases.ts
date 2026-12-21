@@ -33,7 +33,7 @@ export const CASES: CaseSummary[] = [
     segment: "Evento internacional",
     services: "Cobertura completa em foto e vídeo, com aftermovie",
     proof: "photo",
-    image: "/img/eu-lac-digital-2026-1050.webp",
+    image: "/img/eu-lac-digital-2026-852.webp",
   },
   {
     to: "/cases/ativa-logistica",

@@ -17,12 +17,12 @@ const WA =
 
 const FOTOS = [
   {
-    src: "/img/eu-lac-digital-2026-1050.jpg",
-    alt: "Delegado fala ao microfone durante plenária da eLAC2028, no Serpro, em São Paulo, com o logo oficial do evento ao fundo",
+    src: "/img/eu-lac-digital-2026-852.jpg",
+    alt: "Vista ampla da plenária da eLAC2028 no Serpro, em São Paulo, mostrando delegações, palco e identidade visual do evento",
   },
   {
-    src: "/img/eu-lac-digital-1334.jpg",
-    alt: "Participante com fones de tradução simultânea acompanha sessão da conferência ministerial eLAC2028",
+    src: "/img/eu-lac-digital-2026-920.webp",
+    alt: "Ministra do MCTI fala ao microfone durante painel da X Conferência Ministerial eLAC2028",
   },
   {
     src: "/img/eu-lac-digital-2026-1243.jpg",
@@ -97,7 +97,7 @@ export const Route = createFileRoute("/cases/elac2028")({
             "Resumo em vídeo da X Conferência Ministerial eLAC2028 e do Dia da Aliança Digital UE-ALC, produzido pela Ale Fotógrafo.",
           uploadDate: "2026-12-12",
           contentUrl: `${SITE_ORIGIN}/videos/elac2028-aftermovie.mp4`,
-          thumbnailUrl: `${SITE_ORIGIN}/img/eu-lac-digital-2026-1050.jpg`,
+          thumbnailUrl: `${SITE_ORIGIN}/img/eu-lac-digital-2026-852.jpg`,
           inLanguage: "pt-BR",
         }),
       },
@@ -134,9 +134,11 @@ function CaseElac2028() {
 
         <figure className="my-10 overflow-hidden rounded-sm ring-1 ring-border">
           <SmartImage
-            src="/img/eu-lac-digital-2026-1050.webp"
-            alt="Plenária da eLAC2028 no Serpro, São Paulo, com o logo oficial do evento ao fundo"
+            src="/img/eu-lac-digital-2026-852.webp"
+            alt="Vista ampla da plenária da eLAC2028 no Serpro, São Paulo, com delegações, palco e identidade visual do evento"
             className="w-full"
+            width={1600}
+            height={1067}
             baseWidth={1024}
             widths={[640, 1024, 1600]}
             priority

@@ -63,6 +63,12 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.9",
           },
           {
+            path: "/fotografo-profissional/",
+            lastmod: "2026-12-22",
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
             path: "/foto-profissional/",
             lastmod: CORE_LASTMOD,
             changefreq: "weekly",

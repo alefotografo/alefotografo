@@ -140,7 +140,7 @@ const PRINCIPAIS: ServiceCard[] = [
   {
     title: "Foto para LinkedIn",
     line: "Perfil que transmite autoridade.",
-    cover: cover("fotografo-profissional-em-sao-paulo"),
+    cover: cover("retrato-corporativo"),
     link: { kind: "route", to: "/foto-profissional-para-linkedin/" },
   },
   {

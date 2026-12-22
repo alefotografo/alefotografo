@@ -84,7 +84,6 @@ function phrasesFor(c: Category): string[] {
       "festa de confraternização",
       "confraternização da empresa",
     ],
-    "fotografo-profissional-em-sao-paulo": ["fotógrafo profissional"],
     "banco-de-imagens-para-escolas": ["escolas", "escola", "instituição de ensino"],
     "fotografo-de-grupos-times-e-equipes": ["grupos", "times", "equipes", "time da empresa"],
     "fotografia-industrial-em-sp": ["fotografia industrial", "indústria"],
@@ -104,6 +103,10 @@ function phrasesFor(c: Category): string[] {
 // Páginas-pilar: recebem crosslinks dos posts do blog para concentrar autoridade
 // nos termos de maior volume de busca.
 const PILLAR_PAGES: Array<{ path: string; phrases: string[] }> = [
+  {
+    path: "/fotografo-profissional",
+    phrases: ["fotógrafo profissional"],
+  },
   {
     path: "/fotos-corporativas",
     phrases: ["fotos corporativas", "foto corporativa", "fotografia corporativa em são paulo"],

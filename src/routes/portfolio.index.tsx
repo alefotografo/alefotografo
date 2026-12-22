@@ -31,7 +31,7 @@ const BLOCKS = [
     blurb:
       "Retratos de C-level, sócios e conselhos para relatórios, releases, sites institucionais e imprensa.",
     services: [{ to: "/fotografia-executiva/", label: "Ver fotografia executiva" }],
-    gals: ["fotografo-profissional-em-sao-paulo", "ensaio-fotografico-para-redes-sociais"],
+    gals: ["retrato-corporativo", "ensaio-fotografico-para-redes-sociais"],
   },
   {
     id: "medicos",

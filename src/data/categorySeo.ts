@@ -54,11 +54,6 @@ export const categorySeo: Record<string, CategorySeo> = {
     description:
       "Retratos profissionais para médicas em São Paulo com direção de pose e luz. Fotos elegantes para consultório, redes sociais, LinkedIn e imprensa.",
   },
-  "fotografo-profissional-em-sao-paulo": {
-    title: "Fotógrafo Profissional em São Paulo | Alexandre Machado",
-    description:
-      "Fotógrafo profissional em São Paulo com 35 anos de experiência em produções para empresas, executivos, profissionais, eventos e diferentes segmentos.",
-  },
   "fotografia-corporativa-em-sao-paulo": {
     title: "Fotografia Corporativa em SP | Orçamento em 1 Dia Útil",
     description:

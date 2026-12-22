@@ -20,7 +20,6 @@ export const photoTaxonomy: SearchTaxonomyEntry[] = [
     slugs: [
       "retrato-corporativo",
       "fotografo-de-retratos-corporativos",
-      "fotografo-profissional-em-sao-paulo",
       "ensaio-fotografico-para-redes-sociais",
       "ensaio-feminino",
     ],

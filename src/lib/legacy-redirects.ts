@@ -169,6 +169,10 @@ const EXACT: Record<string, string> = {
   "/fotografia-para-medicos": "/fotos-profissionais-medicos",
   "/fotos-para-advogados": "/fotografia-para-advogados",
   "/retrato-executivo": "/fotografia-executiva",
+  // "Fotógrafo profissional" virou página própria (sprint 23–29/12, CANAL.md
+  // 22/12): a categoria legada consolidou para cá com 301.
+  "/fotografo-profissional-em-sao-paulo": "/fotografo-profissional",
+  "/fotografo-corporativo/fotografo-profissional-em-sao-paulo": "/fotografo-profissional",
   // Estrutura do WordPress antigo (auditoria 27/08/2026: respondiam 404)
   "/index.php": "/",
   "/feed": "/blog/rss.xml",

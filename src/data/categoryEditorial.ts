@@ -220,7 +220,7 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
           ],
         ],
         bullets: [
-          "Prata — R$ 749 (3x de R$ 275): 1 hora de sessão, 2 looks, 5 retratos tratados",
+          "Prata — R$ 850: 1 hora de sessão, 2 looks, 5 retratos tratados",
           "Ouro — R$ 1.290 (3x de R$ 473): 1h30 de sessão, 4 looks, 10 retratos tratados",
           "Diamante — R$ 1.990 (3x de R$ 729): 2 horas de sessão, 6 looks, 20 retratos tratados",
           "Influencer — R$ 3.990 (3x de R$ 1.463): 4 a 6 horas, looks ilimitados, 50 retratos tratados",
@@ -255,7 +255,7 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
     faqs: [
       {
         q: "Quanto custa um ensaio de retrato corporativo?",
-        a: "Os pacotes individuais vão de R$ 749 (Prata: 1 hora, 2 looks, 5 retratos) a R$ 3.990 (Influencer: 4 a 6 horas, looks ilimitados, 50 retratos), com opções de 3x no cartão. Todos incluem análise de perfil, direção de poses e retoque no Photoshop. A reserva do horário é feita com PIX de R$ 300,00.",
+        a: "Os pacotes individuais vão de R$ 850 (Prata: 1 hora, 2 looks, 5 retratos) a R$ 3.990 (Influencer: 4 a 6 horas, looks ilimitados, 50 retratos), com opções de 3x no cartão. Todos incluem análise de perfil, direção de poses e retoque no Photoshop. A reserva do horário é feita com PIX de R$ 300,00.",
       },
       {
         q: "Nunca fico bem em foto. Isso tem solução?",

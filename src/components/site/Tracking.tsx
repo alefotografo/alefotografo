@@ -27,6 +27,10 @@ export function Tracking() {
     if (started) return;
     started = true;
     events.forEach(function(ev) { window.removeEventListener(ev, startTracking); });
+    // Evento gtm.js: dispara o processamento de início do container (regra "Todas as páginas").
+    // Sem esse push, o gtm.js carregado de forma adiada processa gtm.dom/gtm.load,
+    // mas nenhuma tag é avaliada/disparada (comportamento confirmado em 21/12/2026).
+    window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
     var s = document.createElement('script');
     s.src = 'https://www.googletagmanager.com/gtm.js?id=${GTM_ID}';
     s.async = true;

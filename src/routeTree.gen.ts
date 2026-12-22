@@ -53,6 +53,7 @@ import { Route as FotografiaParaStartupsRouteImport } from './routes/fotografia-
 import { Route as FotografoDeConfraternizacaoRouteImport } from './routes/fotografo-de-confraternizacao'
 import { Route as FotografoDeFeiraDeNegociosRouteImport } from './routes/fotografo-de-feira-de-negocios'
 import { Route as FotografoEmpresarialRouteImport } from './routes/fotografo-empresarial'
+import { Route as FotografoProfissionalRouteImport } from './routes/fotografo-profissional'
 import { Route as FotolembrancaRouteImport } from './routes/fotolembranca'
 import { Route as FotosAereasEDroneRouteImport } from './routes/fotos-aereas-e-drone'
 import { Route as FotosCorporativasRouteImport } from './routes/fotos-corporativas'
@@ -342,6 +343,11 @@ const FotografoDeFeiraDeNegociosRoute =
 const FotografoEmpresarialRoute = FotografoEmpresarialRouteImport.update({
   id: '/fotografo-empresarial',
   path: '/fotografo-empresarial',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FotografoProfissionalRoute = FotografoProfissionalRouteImport.update({
+  id: '/fotografo-profissional',
+  path: '/fotografo-profissional',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FotolembrancaRoute = FotolembrancaRouteImport.update({
@@ -659,6 +665,7 @@ export interface FileRoutesByFullPath {
   '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotografo-profissional': typeof FotografoProfissionalRoute
   '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
@@ -755,6 +762,7 @@ export interface FileRoutesByTo {
   '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotografo-profissional': typeof FotografoProfissionalRoute
   '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
@@ -853,6 +861,7 @@ export interface FileRoutesById {
   '/fotografo-de-confraternizacao': typeof FotografoDeConfraternizacaoRoute
   '/fotografo-de-feira-de-negocios': typeof FotografoDeFeiraDeNegociosRoute
   '/fotografo-empresarial': typeof FotografoEmpresarialRoute
+  '/fotografo-profissional': typeof FotografoProfissionalRoute
   '/fotolembranca': typeof FotolembrancaRoute
   '/fotos-aereas-e-drone': typeof FotosAereasEDroneRoute
   '/fotos-corporativas': typeof FotosCorporativasRoute
@@ -951,6 +960,7 @@ export interface FileRouteTypes {
     | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotografo-profissional'
     | '/fotolembranca'
     | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
@@ -1047,6 +1057,7 @@ export interface FileRouteTypes {
     | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotografo-profissional'
     | '/fotolembranca'
     | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
@@ -1144,6 +1155,7 @@ export interface FileRouteTypes {
     | '/fotografo-de-confraternizacao'
     | '/fotografo-de-feira-de-negocios'
     | '/fotografo-empresarial'
+    | '/fotografo-profissional'
     | '/fotolembranca'
     | '/fotos-aereas-e-drone'
     | '/fotos-corporativas'
@@ -1242,6 +1254,7 @@ export interface RootRouteChildren {
   FotografoDeConfraternizacaoRoute: typeof FotografoDeConfraternizacaoRoute
   FotografoDeFeiraDeNegociosRoute: typeof FotografoDeFeiraDeNegociosRoute
   FotografoEmpresarialRoute: typeof FotografoEmpresarialRoute
+  FotografoProfissionalRoute: typeof FotografoProfissionalRoute
   FotolembrancaRoute: typeof FotolembrancaRoute
   FotosAereasEDroneRoute: typeof FotosAereasEDroneRoute
   FotosCorporativasRoute: typeof FotosCorporativasRoute
@@ -1598,6 +1611,13 @@ declare module '@tanstack/react-router' {
       path: '/fotografo-empresarial'
       fullPath: '/fotografo-empresarial'
       preLoaderRoute: typeof FotografoEmpresarialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fotografo-profissional': {
+      id: '/fotografo-profissional'
+      path: '/fotografo-profissional'
+      fullPath: '/fotografo-profissional'
+      preLoaderRoute: typeof FotografoProfissionalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fotolembranca': {
@@ -2028,6 +2048,7 @@ const rootRouteChildren: RootRouteChildren = {
   FotografoDeConfraternizacaoRoute: FotografoDeConfraternizacaoRoute,
   FotografoDeFeiraDeNegociosRoute: FotografoDeFeiraDeNegociosRoute,
   FotografoEmpresarialRoute: FotografoEmpresarialRoute,
+  FotografoProfissionalRoute: FotografoProfissionalRoute,
   FotolembrancaRoute: FotolembrancaRoute,
   FotosAereasEDroneRoute: FotosAereasEDroneRoute,
   FotosCorporativasRoute: FotosCorporativasRoute,

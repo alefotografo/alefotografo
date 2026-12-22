@@ -14,9 +14,9 @@ export const categorySeo: Record<string, CategorySeo> = {
       "Retrato corporativo em São Paulo e Grande SP: direção de pose, luz e edição para LinkedIn e site. 35 anos de experiência, nota 4,9 (144 avaliações) e orçamento em até 1 dia útil.",
   },
   "fotografo-de-retratos-corporativos": {
-    title: "Retratos Profissionais em São Paulo | Ensaio Executivo",
+    title: "Ensaio de Retratos para Equipes em SP | Fotos de Times",
     description:
-      "Ensaio de retratos profissionais em São Paulo, em estúdio ou na sua empresa. Fotos com naturalidade e padrão executivo para currículo, LinkedIn e mídia.",
+      "Ensaio de retratos para equipes e departamentos em São Paulo, em estúdio ou na sua empresa. Fotos com naturalidade e padrão executivo para intranet, site e mídia interna.",
   },
   "fotos-para-clinicas-medicas": {
     title: "Fotos para Clínicas Médicas em SP | Orçamento em 1 Dia Útil",
@@ -34,9 +34,9 @@ export const categorySeo: Record<string, CategorySeo> = {
       "Fotografia industrial em São Paulo: linha de produção, maquinário, equipes e ambientes de fábrica com segurança e padrão técnico. Orçamento em até 1 dia útil pelo WhatsApp.",
   },
   "fotografo-feiras-stands": {
-    title: "Fotógrafo de Feiras e Stands em São Paulo",
+    title: "Fotógrafo de Stands e Estandes em Feiras | São Paulo",
     description:
-      "Fotógrafo de feiras e stands em São Paulo: cobertura de expositores, produtos, palestras e visitantes no São Paulo Expo, Expo Center Norte e Anhembi. Prévia no mesmo dia quando prevista no escopo.",
+      "Fotógrafo especializado em stands e estandes de exposição em São Paulo: registro de expositores, produtos, demonstrações e visitantes no seu estande. Prévia no mesmo dia quando prevista no escopo.",
   },
 
   "fotos-profissionais-para-medicos": {
@@ -91,7 +91,7 @@ export const categorySeo: Record<string, CategorySeo> = {
       "Cobertura fotográfica de eventos empresariais em São Paulo: convenções, palestras, kick-offs e premiações. Seleção das melhores imagens no mesmo dia, quando prevista no escopo.",
   },
   "fotografo-de-eventos-corporativos": {
-    title: "Fotógrafo de Eventos Corporativos em São Paulo",
+    title: "Fotógrafo de Eventos Corporativos em SP | Orçamento em 1 Dia",
     description:
       "Fotógrafo de eventos corporativos em São Paulo com registro estratégico de palco, plateia, networking e patrocinadores. Prévia rápida para redes sociais.",
   },
@@ -153,7 +153,7 @@ export const categorySeo: Record<string, CategorySeo> = {
       "Cobertura fotográfica de festa de confraternização em São Paulo: retratos espontâneos, grupos e decoração. Material pronto para endomarketing e redes.",
   },
   "totem-fotografico-totem-mania": {
-    title: "Totem Fotográfico para Eventos e Feiras em São Paulo",
+    title: "Totem Fotográfico Totem Mania | Eventos em São Paulo",
     description:
       "Totem fotográfico para eventos corporativos e feiras em São Paulo: impressão na hora, moldura com sua marca e captura de contatos no estande.",
   },

@@ -6,4 +6,4 @@ imagens para empresas e vídeo institucional.
 
 Dados estruturados do site (catalog): https://alefotografo.com.br/.well-known/ai-catalog.json
 Documentação completa para agentes de IA: https://alefotografo.com.br/llms.txt
-Contato: comercial@alefotografo.com.br — Alameda Santos, 1165, Jardim Paulista, São Paulo/SP
+Contato: comercial@alefotografo.com.br — Alameda Santos, 1165, Bela Vista, São Paulo/SP

@@ -25,12 +25,14 @@ export function SectionCta({ message, title, lead, locale = "pt" }: Props) {
       lead: "Resposta em até 1 dia útil, com valor fechado e prazo de entrega. Atendimento com nota fiscal.",
       whatsapp: "Chamar no WhatsApp",
       form: "Preencher formulário",
+      call: "Prefere ligar?",
     },
     en: {
       title: "Request a quote",
       lead: "Response within 1 business day, with a closed quote and delivery deadline. Invoicing available.",
       whatsapp: "Chat on WhatsApp",
       form: "Fill out the form",
+      call: "Prefer to call?",
     },
   }[locale];
 
@@ -56,6 +58,16 @@ export function SectionCta({ message, title, lead, locale = "pt" }: Props) {
             {copy.form}
           </Link>
         </div>
+        <p className="mt-5 text-xs text-muted-foreground">
+          {copy.call}{" "}
+          <a
+            href={`tel:+${site.whatsapp}`}
+            onClick={() => track("telefone")}
+            className="font-medium text-ember hover:underline"
+          >
+            {site.phoneDisplay}
+          </a>
+        </p>
       </div>
     </section>
   );

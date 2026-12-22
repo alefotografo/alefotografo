@@ -19,7 +19,7 @@ import { site } from "@/data/site";
 import { useTrackConversion } from "@/hooks/useTrackConversion";
 import { LazySection } from "@/components/site/LazySection";
 import GoogleMapCard from "@/components/site/GoogleMapCard";
-import { Mail, MapPin, MessageCircle, Linkedin, Instagram } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Phone, Linkedin, Instagram } from "lucide-react";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 
 const localBusinessSchema = {
@@ -235,6 +235,16 @@ function Contato() {
                   className="hover:text-ember"
                 >
                   WhatsApp direto
+                </a>
+              </li>
+              <li className="flex items-start gap-3">
+                <Phone className="mt-0.5 text-ember" size={18} />
+                <a
+                  href={`tel:+${site.whatsapp}`}
+                  onClick={() => track("telefone")}
+                  className="hover:text-ember"
+                >
+                  Ligar: {site.phoneDisplay}
                 </a>
               </li>
               <li className="flex items-start gap-3">

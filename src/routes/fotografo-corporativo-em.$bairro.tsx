@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { bairroBySlug, bairros } from "@/data/bairros";
 import { bairroContexto, bairroContextoLinks, bairroLinks } from "@/data/bairroContexto";
+import { bairroImagens } from "@/data/bairroImagens";
 import { buildBreadcrumbList, buildMeta } from "@/lib/seo";
 import { categories } from "@/data/catalog";
 import { bairroServiceGraph } from "@/data/bairroSchema";
@@ -10,6 +11,7 @@ import { FaqList } from "@/components/site/Faq";
 import { faqs } from "@/lib/faqs";
 import { LinkHub } from "@/components/site/LinkHub";
 import { LinkFixo } from "@/components/site/LinkFixo";
+import { Masonry } from "@/components/site/Masonry";
 
 import { ArrowUpRight, MapPin, Check } from "lucide-react";
 
@@ -66,6 +68,18 @@ export const Route = createFileRoute("/fotografo-corporativo-em/$bairro")({
 const nomeParaSlug = new Map(bairros.map((x) => [x.nome, x.slug]));
 
 /**
+ * Seleciona 5 FAQs por bairro com rotação determinística do índice inicial:
+ * cada bairro exibe uma janela diferente da lista central, mantendo cobertura
+ * total das perguntas no conjunto das 33 páginas.
+ */
+function faqsDoBairro(slug: string) {
+  let h = 0;
+  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
+  const start = faqs.length > 5 ? h % (faqs.length - 5) : 0;
+  return faqs.slice(start, start + 5);
+}
+
+/**
  * Renderiza um parágrafo de contexto trocando as menções curadas a outros
  * bairros (bairroContextoLinks) por links internos. Só a primeira
  * ocorrência de cada `match` vira âncora; o restante do texto fica intacto.
@@ -101,6 +115,11 @@ function BairroPage() {
   const contextoLinks = bairroContextoLinks[b.slug];
   const logisticaLink = bairroLinks[b.slug];
   const vizinhos = bairros.filter((x) => x.regiao === b.regiao && x.slug !== b.slug);
+  // 48 fotos exclusivas deste bairro, divididas em 3 galerias ao longo do scroll.
+  const fotos = bairroImagens[b.slug] ?? [];
+  const galeriaHero = fotos.slice(0, 12);
+  const galeriaMeio = fotos.slice(12, 30);
+  const galeriaFim = fotos.slice(30, 48);
 
   return (
     <>
@@ -174,6 +193,25 @@ function BairroPage() {
         </section>
       )}
 
+      {galeriaHero.length > 0 && (
+        <section className="border-b border-border">
+          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
+            <h2 className="font-display text-2xl font-semibold md:text-3xl">
+              Fotos reais {b.prep ?? "na"} {b.nome}
+            </h2>
+            <p className="mt-3 text-muted-foreground">
+              Produções do acervo do estúdio registradas na região — sem banco de imagem.
+            </p>
+            <div className="mt-8">
+              <Masonry
+                images={galeriaHero}
+                alt={`Fotografia corporativa ${b.prep ?? "na"} ${b.nome}`}
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="font-display text-2xl font-semibold md:text-3xl">
           O que produzimos na {b.nome}
@@ -187,6 +225,22 @@ function BairroPage() {
           ))}
         </ul>
       </section>
+
+      {galeriaMeio.length > 0 && (
+        <section className="border-t border-border bg-surface">
+          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
+            <h2 className="font-display text-2xl font-semibold md:text-3xl">
+              Retratos, eventos e bastidores {b.prep ?? "na"} {b.nome}
+            </h2>
+            <div className="mt-8">
+              <Masonry
+                images={galeriaMeio}
+                alt={`Retratos e eventos corporativos ${b.prep ?? "na"} ${b.nome}`}
+              />
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="border-t border-border bg-surface">
         <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
@@ -285,13 +339,29 @@ function BairroPage() {
         </div>
       </section>
 
+      {galeriaFim.length > 0 && (
+        <section className="border-t border-border">
+          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
+            <h2 className="font-display text-2xl font-semibold md:text-3xl">
+              Mais produções na região
+            </h2>
+            <div className="mt-8">
+              <Masonry
+                images={galeriaFim}
+                alt={`Fotos corporativas próximas ${b.prep ?? "na"} ${b.nome}`}
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="border-t border-border bg-surface">
         <div className="mx-auto max-w-4xl px-5 py-16 md:px-8">
           <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-ember">FAQ</p>
           <h2 className="mb-8 font-display text-2xl font-semibold md:text-3xl">
             Perguntas frequentes — {b.nome}
           </h2>
-          <FaqList items={faqs.slice(0, 5)} />
+          <FaqList items={faqsDoBairro(b.slug)} />
         </div>
       </section>
 

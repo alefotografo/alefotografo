@@ -21,7 +21,6 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "../components/site/Header";
 import { WhatsappCta } from "../components/site/WhatsappCta";
 import { LazySection } from "../components/site/LazySection";
-import { DeferredAnalytics } from "../components/site/DeferredAnalytics";
 import { Tracking } from "../components/site/Tracking";
 import { site } from "../data/site";
 import { aggregateRatingSchema, googleBusinessProfileUrl, reviewSchema } from "../data/reviews";
@@ -462,7 +461,6 @@ function RootComponent() {
       <Suspense fallback={null}>
         <Concierge />
       </Suspense>
-      <DeferredAnalytics />
       <Tracking />
     </QueryClientProvider>
   );

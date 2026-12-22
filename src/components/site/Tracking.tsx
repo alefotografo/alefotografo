@@ -58,7 +58,7 @@ export function Tracking() {
       href.indexOf('wa.me') !== -1 ||
       href.indexOf('api.whatsapp.com') !== -1 ||
       href.indexOf('whatsapp.com') !== -1;
-    var isContactForm = path === '/contato' || path.slice(-8) === '/contato/';
+    var isContactForm = path === '/contato' || path === '/contato/';
 
     // Todo CTA primário de orçamento (WhatsApp ou página de contato) entra no funil.
     if (isWhatsapp) pushEvent('cta_orcamento_click', { link_url: href, cta_location: 'whatsapp' });
@@ -79,7 +79,7 @@ export function Tracking() {
     var form = e.target;
     if (!form || !form.getAttribute) return;
     var formId = form.getAttribute('toolname') || form.id || 'formulario';
-    if (formId === 'solicitar-orcamento') {
+    if (formId === 'solicitar-orcamento' && form.checkValidity()) {
       pushEvent('form_submit', { form_id: formId, page_path: location.pathname });
     }
   }, true);
@@ -89,3 +89,5 @@ export function Tracking() {
     />
   );
 }
+
+// QA 2026-12-21: deteccao de /contato/ validada no deploy preview.

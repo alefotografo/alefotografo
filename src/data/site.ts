@@ -18,7 +18,7 @@ export const site = {
   foundingYear: 1991,
   address: {
     street: "Alameda Santos, 1165",
-    district: "Jardim Paulista",
+    district: "Bela Vista",
     locality: "São Paulo",
     region: "SP",
     postalCode: "01419-002",

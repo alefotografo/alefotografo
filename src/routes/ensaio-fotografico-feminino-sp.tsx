@@ -47,7 +47,7 @@ const pageFaqs: Faq[] = [
   },
   {
     q: "Qual o investimento em um ensaio feminino?",
-    a: "Sessões individuais de retrato corporativo a partir de R$ 800, com pacotes completos de ensaio (produção, figurino consultivo, mais tempo de sessão e maior acervo) fechados por briefing. Envie sua ideia pelo WhatsApp para uma proposta em até 1 dia útil.",
+    a: "Sessões individuais de retrato corporativo a partir de R$ 850, com pacotes completos de ensaio (produção, figurino consultivo, mais tempo de sessão e maior acervo) fechados por briefing. Envie sua ideia pelo WhatsApp para uma proposta em até 1 dia útil.",
   },
 ];
 

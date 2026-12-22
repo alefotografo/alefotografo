@@ -19,7 +19,7 @@ export default function GoogleMapCard() {
     <div className="overflow-hidden rounded-sm border border-border bg-surface">
       <div className="relative h-[240px] w-full sm:h-[300px]">
         <iframe
-          title="Mapa da localização do estúdio no Jardim Paulista, São Paulo"
+          title="Mapa da localização do estúdio na Bela Vista, São Paulo"
           src={OSM_EMBED}
           className="h-full w-full border-0"
           loading="lazy"

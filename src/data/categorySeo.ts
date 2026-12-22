@@ -11,7 +11,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "retrato-corporativo": {
     title: "Retrato Corporativo em SP | Orçamento em 1 Dia Útil",
     description:
-      "Retrato corporativo em São Paulo e Grande SP: direção de pose, luz e edição para LinkedIn e site. 35 anos de experiência, nota 4,9 (144 avaliações) e orçamento em até 1 dia útil.",
+      "Retrato corporativo em São Paulo e Grande SP: direção de pose, luz e edição para LinkedIn e site. 35 anos de experiência, nota 4,9 (146 avaliações) e orçamento em até 1 dia útil.",
   },
   "fotografo-de-retratos-corporativos": {
     title: "Ensaio de Retratos para Equipes em SP | Fotos de Times",
@@ -21,7 +21,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "fotos-para-clinicas-medicas": {
     title: "Fotos para Clínicas Médicas em SP | Orçamento em 1 Dia Útil",
     description:
-      "Fotógrafo de clínicas em São Paulo: fotos de ambientes, recepção, equipe e procedimentos com padrão de credibilidade. Nota 4,9 (144 avaliações) e orçamento em até 1 dia útil.",
+      "Fotógrafo de clínicas em São Paulo: fotos de ambientes, recepção, equipe e procedimentos com padrão de credibilidade. Nota 4,9 (146 avaliações) e orçamento em até 1 dia útil.",
   },
   "fotografia-de-logistica": {
     title: "Fotografia de Logística em SP | Armazém e Frota",
@@ -62,7 +62,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "fotografia-corporativa-em-sao-paulo": {
     title: "Fotografia Corporativa em SP | Orçamento em 1 Dia Útil",
     description:
-      "Fotografia corporativa em São Paulo: retratos de equipe, ambientes e operação na sua empresa. 35 anos de experiência, nota 4,9 (144 avaliações) e prévia das fotos no mesmo dia quando prevista no escopo.",
+      "Fotografia corporativa em São Paulo: retratos de equipe, ambientes e operação na sua empresa. 35 anos de experiência, nota 4,9 (146 avaliações) e prévia das fotos no mesmo dia quando prevista no escopo.",
   },
   "ensaio-fotografico-para-dentistas": {
     title: "Ensaio Fotográfico para Dentistas em SP | Consultório",

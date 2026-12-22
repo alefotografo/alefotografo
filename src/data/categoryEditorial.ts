@@ -271,7 +271,7 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
       },
       {
         q: "Onde acontece a sessão?",
-        a: "Em um dos três espaços parceiros — Alameda Santos (Jardim Paulista), Frei Caneca (Consolação) e Vila Olímpia — sem custo adicional, ou onde você preferir: tenho estúdio móvel e atendo no seu escritório ou na sua casa.",
+        a: "Em um dos três espaços parceiros — Alameda Santos (Bela Vista), Frei Caneca (Consolação) e Vila Olímpia — sem custo adicional, ou onde você preferir: tenho estúdio móvel e atendo no seu escritório ou na sua casa.",
       },
       {
         q: "E se eu não gostar das fotos?",

@@ -66,7 +66,7 @@ export const Route = createFileRoute("/contato")({
     meta: buildMeta({
       title: "Contato e Orçamento de Fotos Corporativas em SP",
       description:
-        "Peça orçamento de fotos corporativas, retratos profissionais e vídeo institucional em São Paulo. Estúdio no Jardim Paulista e atendimento na sua empresa.",
+        "Peça orçamento de fotos corporativas, retratos profissionais e vídeo institucional em São Paulo. Estúdio na Bela Vista e atendimento na sua empresa.",
       path: "/contato/",
     }),
     links: [{ rel: "canonical", href: "https://alefotografo.com.br/contato/" }],

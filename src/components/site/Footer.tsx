@@ -144,6 +144,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/fotografo-profissional/" className="hover:text-foreground">
+                Fotógrafo profissional
+              </Link>
+            </li>
+            <li>
               <Link to="/foto-profissional-para-linkedin/" className="hover:text-foreground">
                 Foto para LinkedIn
               </Link>

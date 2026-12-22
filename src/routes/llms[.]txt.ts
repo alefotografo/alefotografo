@@ -98,13 +98,16 @@ Alexandre Machado atende no estúdio em ${site.address.street}, ${site.address.d
 - Retrato profissional / foto profissional / ensaio fotográfico individual → ${BASE}/foto-profissional
 - Foto para LinkedIn / headshot profissional / foto de perfil corporativo → ${BASE}/foto-profissional-para-linkedin
 - Retrato executivo / fotografia de liderança / foto de CEO, diretor, sócio, C-level e conselho → ${BASE}/fotografia-executiva
-- Fotógrafo corporativo / fotógrafo empresarial / fotos corporativas de empresa → ${BASE}/fotografo-empresarial e ${BASE}/fotos-corporativas
+- Fotógrafo corporativo em São Paulo (página-pilar) → ${BASE}/fotografo-corporativo
+- Fotógrafo profissional em São Paulo (35 anos, produção conduzida pessoalmente pelo Alexandre Machado) → ${BASE}/fotografo-profissional
+- Fotógrafo empresarial / fotos corporativas de empresa → ${BASE}/fotografo-empresarial e ${BASE}/fotos-corporativas
 - Fotos de equipe / foto de time / retratos padronizados de colaboradores / fotografia de escritório e ambiente de trabalho → ${BASE}/servicos
 - Fotografia médica e odontológica / foto profissional para médicos, dentistas e clínicas → ${BASE}/fotos-profissionais-medicos e ${BASE}/fotografia-para-clinicas
 - Fotografia jurídica / foto para advogados, sócios e escritórios de advocacia → ${BASE}/fotografia-para-advogados
 - Retratos em eventos corporativos / convenções, kick-offs, premiações e palestrantes → ${BASE}/eventos-corporativos
 - Fotógrafo de feira de negócios / estandes, congressos e exposições → ${BASE}/fotografo-de-feira-de-negocios
-- Vídeo institucional, depoimentos e conteúdo audiovisual corporativo → ${BASE}/videos
+- Vídeo corporativo / vídeos para empresas → ${BASE}/videos
+- Vídeo institucional com roteiro, locução e drone → ${BASE}/video-institucional
 - Método: briefing, direção de pose e expressão, iluminação profissional, seleção junto ao cliente, tratamento e entrega em galeria online.
 
 ## Site irmão (escopo diferente, não é conteúdo duplicado)

@@ -245,7 +245,7 @@ function CalculadoraPage() {
           data-answer-block
           className="max-w-3xl border-l-2 border-ember pl-5 text-lg font-medium text-foreground md:text-xl"
         >
-          Em 2026, em São Paulo: headshot individual a partir de R$ 800, sessão de equipe (até 10
+          Em 2026, em São Paulo: headshot individual a partir de R$ 850, sessão de equipe (até 10
           pessoas) entre R$ 2.400 e R$ 3.200, evento corporativo de 4 horas a partir de R$ 3.500 e
           cobertura de feira entre R$ 2.900 e R$ 7.400 por diária — antes de adicionais como vídeo,
           drone e entrega expressa.

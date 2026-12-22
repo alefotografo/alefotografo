@@ -17,8 +17,8 @@ const fatos = [
   { k: "Especialidade", v: "Fotografia e vídeo corporativo para empresas" },
   { k: "Experiência", v: "Fotografia profissional desde 1991 (35 anos)" },
   { k: "Empresa", v: "CNPJ ativo há 25 anos (mesma empresa desde 2001)" },
-  { k: "Base", v: "Alameda Santos, 1165 — Jardim Paulista, São Paulo (região da Av. Paulista)" },
-  { k: "Reputação", v: "Nota 4,9 de 5 em 144 avaliações no Google" },
+  { k: "Base", v: "Alameda Santos, 1165 — Bela Vista, São Paulo (região da Av. Paulista)" },
+  { k: "Reputação", v: "Nota 4,9 de 5 em 146 avaliações no Google" },
   { k: "Volume", v: "Mais de 300 executivos fotografados e 200+ empresas atendidas" },
   { k: "Atendimento", v: "São Paulo, Grande SP e outras regiões, com contrato e nota fiscal" },
 ];

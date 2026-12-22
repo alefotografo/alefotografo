@@ -15,7 +15,7 @@ const ClientsWall = lazyAfterInteractive(() =>
 const FAQ_ITEMS = [
   {
     q: "Quanto custa uma sessão de fotografia corporativa em São Paulo?",
-    a: "Fotografia corporativa em São Paulo começa a partir de R$ 800 para retratos individuais (headshot / foto para LinkedIn), R$ 2.400 para sessões de equipe de até 10 pessoas e R$ 3.500 para cobertura de evento corporativo de 4 horas. O orçamento exato é enviado em até 1 dia útil após o briefing.",
+    a: "Fotografia corporativa em São Paulo começa a partir de R$ 850 para retratos individuais (headshot / foto para LinkedIn), R$ 2.400 para sessões de equipe de até 10 pessoas e R$ 3.500 para cobertura de evento corporativo de 4 horas. O orçamento exato é enviado em até 1 dia útil após o briefing.",
   },
   {
     q: "Quanto tempo dura uma sessão de fotos corporativas?",
@@ -365,7 +365,7 @@ function PortfolioIndex() {
           imagens selecionadas e a entrega organizada com licença de uso. Projetos com muitas
           pessoas diluem o custo fixo de produção — por isso o valor por pessoa cai em contratos de
           equipe grandes e sobe em retratos individuais com locação externa. A referência prática
-          deste estúdio: retratos individuais a partir de R$ 800, equipes de até 10 pessoas a partir
+          deste estúdio: retratos individuais a partir de R$ 850, equipes de até 10 pessoas a partir
           de R$ 2.400 e cobertura de evento corporativo de 4 horas a partir de R$ 3.500 — sempre com
           proposta detalhada antes do fechamento.
         </p>

@@ -21,9 +21,9 @@ export const bairros: Bairro[] = [
     nome: "Vila Olímpia",
     regiao: "Zona Sul de São Paulo",
     answerBlock:
-      "Fotógrafo corporativo na Vila Olímpia para escritórios, agências e clínicas da região: retratos executivos, headshots para LinkedIn, cobertura de eventos e vídeo institucional produzidos no próprio escritório do cliente, com iluminação profissional. Estúdio a 5 minutos do bairro, 35 anos de experiência e fotos tratadas entregues em até 1 dia útil.",
+      "Fotógrafo corporativo na Vila Olímpia para escritórios, agências e clínicas da região: retratos executivos, headshots para LinkedIn, cobertura de eventos e vídeo institucional produzidos no próprio escritório do cliente, com iluminação profissional. Estúdio próprio na região da Av. Paulista, 35 anos de experiência e fotos tratadas entregues em até 1 dia útil.",
     intro:
-      "Atendemos escritórios, agências e clínicas na Vila Olímpia com fotografia corporativa on-location: retratos executivos, ensaios para LinkedIn, cobertura de eventos e vídeo institucional. Estúdio próprio a 5 minutos da região.",
+      "Atendemos escritórios, agências e clínicas na Vila Olímpia com fotografia corporativa on-location: retratos executivos, ensaios para LinkedIn, cobertura de eventos e vídeo institucional. Estúdio próprio na região da Av. Paulista, com deslocamento sem custo para o bairro.",
     destaques: [
       "Retratos corporativos no escritório do cliente com iluminação profissional",
       "Cobertura de convenções, kick-offs e confraternizações em hotéis e centros de eventos",

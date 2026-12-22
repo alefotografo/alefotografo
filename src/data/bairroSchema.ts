@@ -89,7 +89,7 @@ export function bairroServiceGraph(args: {
             name: `Fotógrafo corporativo ${prep} ${b.nome}: quanto custa e como contratar?`,
             acceptedAnswer: {
               "@type": "Answer",
-              text: `Alexandre Machado atende ${prep} ${b.nome} para retratos executivos, headshots para LinkedIn, fotos de equipe e cobertura de eventos corporativos. Orçamento pelo WhatsApp (11) 91355-0533 ou pelo formulário em alefotografo.com.br/contato. Sessão de retrato individual a partir de R$800; equipe a partir de R$2.400; evento a partir de R$3.500.`,
+              text: `Alexandre Machado atende ${prep} ${b.nome} para retratos executivos, headshots para LinkedIn, fotos de equipe e cobertura de eventos corporativos. Orçamento pelo WhatsApp (11) 91355-0533 ou pelo formulário em alefotografo.com.br/contato. Sessão de retrato individual a partir de R$850; equipe a partir de R$2.400; evento a partir de R$3.500.`,
             },
           },
           {

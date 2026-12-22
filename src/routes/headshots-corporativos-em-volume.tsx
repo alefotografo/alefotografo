@@ -47,7 +47,7 @@ const pageFaqs: Faq[] = [
   },
   {
     q: "Quanto custa headshot corporativo em volume?",
-    a: "Headshot individual a partir de R$ 800; sessão de equipe de até 10 pessoas entre R$ 2.400 e R$ 3.200; operações de 10 a 30 pessoas entre R$ 3.900 e R$ 5.200; acima de 30 pessoas, o valor depende do volume, da logística e do prazo — simule na calculadora do site ou envie o número de pessoas pelo WhatsApp para orçamento fechado em até 1 dia útil.",
+    a: "Headshot individual a partir de R$ 850; sessão de equipe de até 10 pessoas entre R$ 2.400 e R$ 3.200; operações de 10 a 30 pessoas entre R$ 3.900 e R$ 5.200; acima de 30 pessoas, o valor depende do volume, da logística e do prazo — simule na calculadora do site ou envie o número de pessoas pelo WhatsApp para orçamento fechado em até 1 dia útil.",
   },
 ];
 

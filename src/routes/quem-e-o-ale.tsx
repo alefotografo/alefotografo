@@ -63,7 +63,7 @@ export const Route = createFileRoute("/quem-e-o-ale")({
               name: "Onde fica o estúdio do Alê Fotógrafo em São Paulo?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "O estúdio do Alê Fotógrafo fica na Alameda Santos, 1165, Jardim Paulista, São Paulo. Também atende no escritório do cliente em toda a Grande São Paulo.",
+                text: "O estúdio do Alê Fotógrafo fica na Alameda Santos, 1165, Bela Vista, São Paulo. Também atende no escritório do cliente em toda a Grande São Paulo.",
               },
             },
             {

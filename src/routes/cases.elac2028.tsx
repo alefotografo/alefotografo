@@ -168,6 +168,18 @@ function CaseElac2028() {
         </section>
 
         <section className="mt-14">
+          <h2 className="font-display text-2xl font-semibold md:text-3xl">O desafio</h2>
+          <p className="mt-4 leading-relaxed text-muted-foreground">
+            Uma conferência ministerial com mais de 300 participantes presenciais, autoridades em
+            circulação, tradução simultânea e janelas curtas de coletiva exige um registro que não
+            atrapalhe o andamento do evento — e que ainda entregue imagem pronta para uso no mesmo
+            dia. A organização precisava de um único parceiro responsável por todo o registro
+            audiovisual, com padrão institucional compatível com a comunicação oficial de uma
+            conferência da ONU.
+          </p>
+        </section>
+
+        <section className="mt-10">
           <h2 className="font-display text-2xl font-semibold md:text-3xl">O que foi produzido</h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
             Nos três dias de evento, a equipe conduziu captação contínua de fotos e vídeos com
@@ -221,6 +233,17 @@ function CaseElac2028() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mt-10 rounded-sm border border-border bg-surface p-6 md:p-8">
+          <h2 className="font-display text-2xl font-semibold md:text-3xl">Resultado</h2>
+          <p className="mt-4 leading-relaxed text-muted-foreground">
+            O registro oficial — 190 fotos publicadas e creditadas no Flickr da CEPAL — alimentou a
+            comunicação da conferência em tempo real e o acervo institucional da organização. O
+            pacote final, com fotos, vídeos e aftermovie, cobriu imprensa, redes sociais e
+            documentos oficiais de um evento que aprovou a Agenda Digital e de IA eLAC2028, com 36
+            objetivos, e a Declaração de São Paulo.
+          </p>
         </section>
 
         <section className="mt-14 rounded-sm border border-border bg-surface p-6 md:p-8">

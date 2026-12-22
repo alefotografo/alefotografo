@@ -89,3 +89,5 @@ export function Tracking() {
     />
   );
 }
+
+// QA 2026-12-21: deteccao de /contato/ validada no deploy preview.

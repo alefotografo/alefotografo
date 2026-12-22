@@ -10,7 +10,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { FaqList } from "@/components/site/Faq";
 import { faqs } from "@/lib/faqs";
 import { LinkHub } from "@/components/site/LinkHub";
-import { LinkFixo } from "@/components/site/LinkFixo";
+
 import { Masonry } from "@/components/site/Masonry";
 
 import { ArrowUpRight, MapPin, Check } from "lucide-react";
@@ -115,7 +115,10 @@ function BairroPage() {
   const contextoLinks = bairroContextoLinks[b.slug];
   const logisticaLink = bairroLinks[b.slug];
   const vizinhos = bairros.filter((x) => x.regiao === b.regiao && x.slug !== b.slug);
-  // 48 fotos exclusivas deste bairro, divididas em 3 galerias ao longo do scroll.
+  // 48 fotos do portfólio geral do estúdio (fatia única por página, sem repetição),
+  // divididas em 3 galerias ao longo do scroll. Não há metadado de local de
+  // captação: as galerias são rotuladas como portfólio geral, nunca como
+  // produções feitas no bairro. Ver comunicado no CANAL.md de 22/12.
   const fotos = bairroImagens[b.slug] ?? [];
   const galeriaHero = fotos.slice(0, 12);
   const galeriaMeio = fotos.slice(12, 30);
@@ -197,16 +200,14 @@ function BairroPage() {
         <section className="border-b border-border">
           <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
             <h2 className="font-display text-2xl font-semibold md:text-3xl">
-              Fotos reais {b.prep ?? "na"} {b.nome}
+              Portfólio real do estúdio
             </h2>
             <p className="mt-3 text-muted-foreground">
-              Produções do acervo do estúdio registradas na região — sem banco de imagem.
+              Produções reais do acervo em eventos e retratos corporativos — sem banco de imagem.
+              Atendemos {b.prep ?? "na"} {b.nome} e toda a Grande São Paulo.
             </p>
             <div className="mt-8">
-              <Masonry
-                images={galeriaHero}
-                alt={`Fotografia corporativa ${b.prep ?? "na"} ${b.nome}`}
-              />
+              <Masonry images={galeriaHero} alt="Fotografia corporativa — portfólio do estúdio" />
             </div>
           </div>
         </section>
@@ -230,12 +231,12 @@ function BairroPage() {
         <section className="border-t border-border bg-surface">
           <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
             <h2 className="font-display text-2xl font-semibold md:text-3xl">
-              Retratos, eventos e bastidores {b.prep ?? "na"} {b.nome}
+              Retratos, eventos e bastidores do acervo
             </h2>
             <div className="mt-8">
               <Masonry
                 images={galeriaMeio}
-                alt={`Retratos e eventos corporativos ${b.prep ?? "na"} ${b.nome}`}
+                alt="Retratos e eventos corporativos — portfólio do estúdio"
               />
             </div>
           </div>
@@ -332,10 +333,6 @@ function BairroPage() {
               Ver todas as páginas por bairro <ArrowUpRight size={14} />
             </Link>
           </div>
-
-          <div className="mt-10">
-            <LinkFixo url={`https://alefotografo.com.br/fotografo-corporativo-em/${b.slug}`} />
-          </div>
         </div>
       </section>
 
@@ -343,13 +340,10 @@ function BairroPage() {
         <section className="border-t border-border">
           <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
             <h2 className="font-display text-2xl font-semibold md:text-3xl">
-              Mais produções na região
+              Mais produções do acervo
             </h2>
             <div className="mt-8">
-              <Masonry
-                images={galeriaFim}
-                alt={`Fotos corporativas próximas ${b.prep ?? "na"} ${b.nome}`}
-              />
+              <Masonry images={galeriaFim} alt="Fotos corporativas — portfólio do estúdio" />
             </div>
           </div>
         </section>

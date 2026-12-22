@@ -58,7 +58,7 @@ export function Tracking() {
       href.indexOf('wa.me') !== -1 ||
       href.indexOf('api.whatsapp.com') !== -1 ||
       href.indexOf('whatsapp.com') !== -1;
-    var isContactForm = path === '/contato' || path.slice(-8) === '/contato/';
+    var isContactForm = path === '/contato' || path === '/contato/';
 
     // Todo CTA primário de orçamento (WhatsApp ou página de contato) entra no funil.
     if (isWhatsapp) pushEvent('cta_orcamento_click', { link_url: href, cta_location: 'whatsapp' });

@@ -45,16 +45,52 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-clinicas/": [
     {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos_driuri-tomaz-de-vasconcelos-7.JPG",
+      alt: "Médico em consulta com paciente em clínica de São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/153050/retratos-de-medicas_mila-rodrigues-da-silva-1.JPG",
+      alt: "Médica no consultório com prontuário e laptop",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/153050/retratos-de-medicas_dradaisy-8.JPG",
+      alt: "Dentista na recepção da clínica em retrato profissional",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-24.JPG",
+      alt: "Médica na sala de atendimento da clínica Gran Life",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-114.JPG",
+      alt: "Consultório médico equipado fotografado para clínica em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-142.JPG",
+      alt: "Sala de procedimentos da clínica com equipamentos fotografados",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-189.JPG",
+      alt: "Sala de atendimento da clínica médica em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-santana-2.JPG",
+      alt: "Equipe de clínica trabalhando na sala de atendimento MedSênior",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-santana-15.JPG",
+      alt: "Recepção de clínica médica com funcionário no balcão",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-sumarezinho-9.JPG",
+      alt: "Recepção ampla de clínica com equipe no atendimento",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-tatuape-11.JPG",
+      alt: "Balcão de atendimento de clínica com colaboradores em São Paulo",
+    },
+    {
       src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-16.JPG",
-      alt: "Fotografia para clínicas em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_dr-manoel-carioca-3.JPG",
-      alt: "Fotografia para clínicas em São Paulo — foto 2",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/153050/retratos-de-medicas_mila-rodrigues-da-silva-4.JPG",
-      alt: "Fotografia para clínicas em São Paulo — foto 3",
+      alt: "Recepção de clínica médica fotografada em São Paulo",
     },
   ],
   "/fotografia-de-arquitetura/": [

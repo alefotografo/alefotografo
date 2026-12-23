@@ -254,6 +254,38 @@ export const Route = createFileRoute("/fotografo-profissional")({
 const WA_MAIN =
   "Olá Alexandre, vi sua página de fotógrafo profissional e quero um orçamento. Meu projeto é:";
 
+// Faixas extras de prova visual (foto inteira, regra do dono 22/12/2026).
+// Mesmas fotos já inspecionadas nas rodadas de curadoria — galerias 90047 e 129397.
+const stripMeioFotografoProfissional: { src: string; alt: string }[] = [
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-27.jpg",
+    alt: "Retrato corporativo em estúdio — fotógrafo profissional em São Paulo",
+  },
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_dr-marcelo-braga-3.jpg",
+    alt: "Retrato profissional masculino em fundo escuro — estúdio em São Paulo",
+  },
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_vanessa-45.jpg",
+    alt: "Retrato profissional feminino — foto de perfil corporativa",
+  },
+];
+
+const stripFimFotografoProfissional: { src: string; alt: string }[] = [
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-30.jpg",
+    alt: "Retrato corporativo em ambiente de trabalho — São Paulo",
+  },
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_dra-andrea-friaca-25.jpg",
+    alt: "Retrato profissional feminino em estúdio — médica",
+  },
+  {
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-14.jpg",
+    alt: "Retrato corporativo externo — fotógrafo profissional",
+  },
+];
+
 function FotografoProfissionalPage() {
   const gallery = GALLERY_SLUGS.map((slug) => categories.find((c) => c.slug === slug)).filter(
     (c): c is NonNullable<typeof c> => Boolean(c?.cover),
@@ -320,6 +352,10 @@ function FotografoProfissionalPage() {
 
       <div className="pt-10">
         <PhotoStrip photos={SERVICE_PHOTO_STRIPS["/foto-profissional/"] ?? []} />
+      </div>
+
+      <div className="pt-10">
+        <PhotoStrip photos={stripMeioFotografoProfissional} />
       </div>
 
       <SectionCta message={WA_MAIN} title="Falar com o fotógrafo diretamente" />
@@ -429,10 +465,13 @@ function FotografoProfissionalPage() {
         </div>
       </section>
 
+      <div className="pt-14 md:pt-20">
+        <PhotoStrip photos={stripFimFotografoProfissional} />
+      </div>
+
       <section className="border-t border-border">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
-          <h2 className="font-display text-2xl font-semibold md:text-4xl">Portfólio de retratos</h2>
-          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+          <h2 className="font-display text-2xl font-semibold md:text-4xl">Portfólio de retratos</h2>          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
             Exemplos reais de produções em estúdio, em empresas e em locações em São Paulo.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -443,7 +482,9 @@ function FotografoProfissionalPage() {
                 params={{ slug: c.slug }}
                 className="group block overflow-hidden rounded-sm border border-border bg-background transition-colors hover:border-ember"
               >
-                <div className="aspect-[3/2] w-full overflow-hidden">
+                {/* REGRA DO SITE (dono, 22/12/2026): foto sempre inteira —
+                    moldura acompanha a proporção real, sem object-cover. */}
+                <div className="w-full overflow-hidden">
                   <img
                     src={imgUrl(c.cover as string, 768)}
                     srcSet={imgSrcSet(c.cover as string, [480, 768, 1024])}
@@ -453,7 +494,7 @@ function FotografoProfissionalPage() {
                     loading="lazy"
                     decoding="async"
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-5">

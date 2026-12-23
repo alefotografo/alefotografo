@@ -279,7 +279,7 @@ function PortfolioHub() {
                         params={{ slug: c.slug }}
                         className="group relative block overflow-hidden rounded-sm bg-background ring-1 ring-border transition-all hover:ring-ember"
                       >
-                        <div className="relative aspect-[4/3] overflow-hidden">
+                        <div className="relative overflow-hidden">
                           {c.cover ? (
                             <SmartImage
                               src={c.cover}
@@ -289,7 +289,7 @@ function PortfolioHub() {
                               width={1200}
                               height={900}
                               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
-                              className="h-full w-full object-cover group-hover:scale-105"
+                              className="h-auto w-full object-contain group-hover:scale-105"
                             />
                           ) : (
                             <div className="flex h-full items-center justify-center bg-gradient-to-br from-surface to-background text-sm text-muted-foreground">

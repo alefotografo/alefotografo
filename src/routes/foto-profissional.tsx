@@ -378,7 +378,7 @@ function FotoProfissionalPage() {
                 params={{ slug: c.slug }}
                 className="group block overflow-hidden rounded-sm border border-border bg-background transition-colors hover:border-ember"
               >
-                <div className="aspect-[3/2] w-full overflow-hidden">
+                <div className="w-full overflow-hidden">
                   <img
                     src={imgUrl(c.cover as string, 768)}
                     srcSet={imgSrcSet(c.cover as string, [480, 768, 1024])}
@@ -388,7 +388,7 @@ function FotoProfissionalPage() {
                     loading="lazy"
                     decoding="async"
                     sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-5">

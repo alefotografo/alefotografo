@@ -1,34 +1,38 @@
 {
   "fotografia-eventos-corporativos-briefing": {
     "body": [
-      "Você passou meses organizando o evento. Chegou o dia, correu tudo bem. Mas quando as fotos chegaram, eram genéricas, mal enquadradas, e não capturavam nada da atmosfera que você viveu. Isso tem solução — e começa antes do evento, no briefing.",
-      "O briefing que transforma um fotógrafo em contador de histórias. Antes de qualquer evento, o fotógrafo precisa saber: qual é o propósito do evento (aniversário de empresa, lançamento, convenção?); quem são os VIPs (CEO, diretor, palestrante principal — eles precisam de atenção especial); quais momentos são obrigatórios (assinatura de contrato, entrega de prêmio, discurso de abertura); onde as fotos vão ser usadas (redes sociais, press release, relatório anual?); e qual o prazo de entrega.",
-      "O que diferencia uma cobertura comum de uma cobertura memorável. Fotografia de evento não é documentação — é narrativa. O fotógrafo que entende isso busca o momento antes do momento (o nervosismo dos bastidores), a reação da plateia (o riso, o aplauso, a surpresa), os detalhes que contam a escala (o salão visto de cima, a mesa de coffee fartamente servida) e os encontros nos corredores, onde os negócios reais acontecem.",
-      "Por que contratar fotografia e vídeo do mesmo profissional. Quando foto e vídeo vêm do mesmo produtor, a narrativa é coerente, a logística de produção no dia é mais limpa e o custo total é menor. Em eventos corporativos em São Paulo, esse combo entrega um pacote único de conteúdo para imprensa, redes sociais e materiais institucionais.",
-      "Próximo evento? Alinhe o briefing com antecedência e garanta imagens que justifiquem o investimento na produção."
+      "Todo evento corporativo bem coberto começa duas semanas antes, no briefing. É ali que se define o que vai existir depois que o evento acaba — porque evento corporativo não é festa: é investimento com meta. Este é o briefing que uso com meus clientes, item a item.",
+      "## 1. O que o evento precisa gerar depois",
+      "Antes de falar de foto, a pergunta é de marketing: o que essas imagens vão fazer? Atrair inscritos para a próxima edição? Mostrar resultado para a diretoria? Alimentar o LinkedIn da empresa por seis meses? Material de patrocinadores? Cada objetivo muda a lista de fotos — e prioridades diferentes no dia.",
+      "## 2. Os momentos que não podem se perder",
+      "Liste por horário: abertura com casa cheia (sempre fotografar os 10 primeiros minutos), autoridades e diretoria presentes, entrega de prêmios, atrações principais, plateia reagindo. Evento tem agenda — a cobertura segue a agenda, não o improviso.",
+      "## 3. Os retratos que saem do evento",
+      "Convenção e fechamento de ano são a oportunidade de retratar a diretoria e os destaques do ano com cenário montado. Reserve um canto com fundo neutro e luz própria: 5 minutos por pessoa, e o evento ainda entrega o acervo de retratos do ano.",
+      "## 4. Entregas e prazos",
+      "Prévia no mesmo dia para as redes (10 a 20 fotos selecionadas), galeria completa em 1 a 3 dias úteis, tratamento de pele para fotos de diretoria. Mídia e imprensa pedem formato e tratamento específicos — avise no briefing se houver assessoria trabalhando.",
+      "## 5. Os detalhes que salvam o dia",
+      "Contato do organizador no dia (alguém que saiba quem é quem), credencial com acesso livre para o fotógrafo, mapa do espaço com palco e salas, horário de montagem de luz se houver estrutura própria, e combinado sobre drone (nem todo espaço permite).",
+      "## O resumo de uma página",
+      "Um briefing bom coube numa página: objetivo, agenda dos momentos-chave, lista de retratos, entregas e prazos, contatos. Leva uma hora para escrever e economiza o evento inteiro. Se quiser, uso este modelo com você no WhatsApp — me conta a data, o local e o objetivo do evento."
     ],
     "images": [
       {
-        "src": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Fotógrafo profissional com câmera em auditório de evento corporativo",
-        "after": 0
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Palco de evento corporativo com palestrante e plateia",
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-169.jpg",
+        "alt": "Convenção corporativa com casa cheia no momento da abertura",
         "after": 1
       },
       {
-        "src": "https://images.unsplash.com/photo-1559223607-a43c990c692c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Plateia de evento corporativo em momento de aplauso genuíno",
-        "after": 2
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_8-forum-abradilan-2023-707.jpg",
+        "alt": "Palco de congresso corporativo durante palestra principal",
+        "after": 3
       },
       {
-        "src": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Fotógrafo e videomaker lado a lado em evento corporativo",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/eventos-corporativos_fotografo-de-eventos-corporativos-eventos-pessoas-em-evento-fotos-de-eventos-corporaticos-alefotografo0174.JPG",
+        "alt": "Entrega de prêmio em cerimônia corporativa — momento que não pode se perder",
+        "after": 5
       }
-    ]
+    ],
+    "youtube": null
   },
   "fotografia-escritorios-contabilidade": {
     "body": [
@@ -156,34 +160,37 @@
   },
   "quanto-custa-sessao-fotos-corporativas-sao-paulo": {
     "body": [
-      "Fotografia corporativa em São Paulo custa entre R$ 850 e R$ 8.000, dependendo do tipo de serviço: retratos individuais a partir de R$ 850, sessões de equipe a partir de R$ 2.400 e cobertura de eventos corporativos a partir de R$ 3.500. Abaixo explico com transparência cada faixa de preço e o que está incluído em cada modalidade.",
-      "Tabela orientativa de preços (São Paulo, 2025). Retrato corporativo individual: R$ 850 a R$ 1.800. Retratos de equipe (5 a 10 pessoas): R$ 2.500 a R$ 5.000. Cobertura de evento de 4 horas: R$ 2.500 a R$ 5.500. Cobertura de evento de dia completo: R$ 4.500 a R$ 9.000. Fotografia imobiliária corporativa: R$ 1.500 a R$ 4.000. Fotografia de hotelaria (2 dias): R$ 5.000 a R$ 14.000. Fotografia industrial: R$ 3.500 a R$ 9.000. Cada projeto é orçado individualmente após briefing.",
-      "O que está incluído no preço. Um orçamento profissional contempla planejamento e briefing pré-sessão, deslocamento dentro do raio contratado, equipamentos profissionais (câmera, lentes, flash, tripé), seleção e edição das imagens, entrega em alta resolução e versão web, além de licença de uso comercial das fotos pela empresa.",
-      "Por que o mais barato sempre sai caro. Uma empresa que contrata um freelancer sem experiência corporativa por R$ 300 vai receber fotos que não servem para impressão em grande formato, têm iluminação inadequada para ambientes escuros de evento, não têm direção de poses (todo mundo olha para a câmera com cara de medo) e chegam em JPEG comprimido sem edição. E essas imagens ficam no site por 2, 3 ou 4 anos, comunicando amadorismo todos os dias.",
-      "Solicite um orçamento personalizado e veja exatamente o que entra na sessão certa para o seu projeto."
+      "\"Quanto custa?\" é a pergunta certa — mas a resposta útil depende de outra pergunta: quantas pessoas e para quê. Uma sessão individual para o LinkedIn não tem o mesmo escopo de um retrato de diretoria com 12 pessoas. Em São Paulo, os valores abaixo refletem o mercado profissional com entrega tratada em alta resolução.",
+      "## Sessão individual (retrato profissional)",
+      "De R$ 850 a R$ 2.500, conforme a experiência do fotógrafo, a locação (estúdio, escritório do cliente, externa) e o número de fotos finais entregues. Aqui no estúdio, a sessão individual parte de R$ 850, com retratos tratados em alta resolução e direito de uso em todos os canais profissionais.",
+      "## Equipes e times",
+      "Times de 5 a 30 pessoas são orçados por pessoa, com valor decrescente conforme o volume — tipicamente de R$ 200 a R$ 450 por pessoa em produção no escritório do cliente, com estrutura montada uma única vez. O custo de deslocamento e montagem divide-se entre todos.",
+      "## Diretoria e grupos",
+      "Foto de diretoria e conselho pede mais tempo de direção e, geralmente, tratamento mais detalhado: de R$ 3.500 a R$ 8.000 dependendo do tamanho do grupo e da complexidade do cenário. É o retrato que sai em mídia, relatório anual e parede da empresa — não é lugar para economia.",
+      "## O que está incluído (e o que não está)",
+      "Incluído: condução da sessão, seleção das melhores fotos, tratamento profissional de pele e cor, entrega em alta resolução com licença de uso corporativo. Não incluído normalmente: maquiador dedicado (cerca de R$ 600–900), locação de estúdio externo e deslocamentos fora da região.",
+      "## Como comparar orçamentos sem cair em armadilha",
+      "Peça sempre: quantas fotos finais entregues, prazo de entrega, se há tratamento de pele discreto (não filtro de celular), licença de uso por escrito e backup do material por quanto tempo. O orçamento mais barato que não entrega tratamento nem licença sai caro — a foto passa a vida inteira trabalhando contra você.",
+      "A melhor forma de fechar valor: mande no WhatsApp quantas pessoas, onde e para que as fotos serão usadas. A proposta chega em até 1 dia útil, com escopo e prazo fechados."
     ],
     "images": [
       {
-        "src": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Câmera profissional com lentes e equipamentos em estúdio",
-        "after": 0
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1554048612-b6a482bc67e5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Fotógrafo entregando portfolio impresso ao cliente",
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/98854/fotografo-empresarial-em-sao-paulo_faaro-2.jpg",
+        "alt": "Sessão individual de retrato profissional em estúdio em São Paulo",
         "after": 1
       },
       {
-        "src": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Fotógrafo ajustando iluminação em set corporativo",
-        "after": 2
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/98854/fotografo-profissional-em-sao-paulo_leandro-26.jpg",
+        "alt": "Produção de retratos de equipe no escritório do cliente",
+        "after": 4
       },
       {
-        "src": "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600",
-        "alt": "Portfolio de fotografias corporativas profissionais impressas",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-24.jpg",
+        "alt": "Retrato de grupo de diretoria — produção com cenário estruturado",
+        "after": 6
       }
-    ]
+    ],
+    "youtube": null
   },
   "30-poses-para-fotos-profissionais": {
     "body": [
@@ -4459,28 +4466,38 @@
   },
   "retratos-executivos-linkedin-guia-definitivo": {
     "body": [
-      "No LinkedIn, sua foto de perfil é a primeira reunião. Antes de qualquer e-mail, antes do primeiro ‘bom dia’, um decisor abre seu perfil e, em frações de segundo, decide se você parece competente, acessível e no comando. Para um C-level, uma diretora jurídica ou um sócio de consultoria, um retrato executivo bem feito não é vaidade — é leitura de mercado.",
-      "Um retrato profissional resolve três percepções simultâneas: solidez (a empresa é séria), proximidade (dá para confiar nessa pessoa) e liderança (esse é alguém que entende do assunto). Isso encurta o ciclo de vendas, melhora a qualidade do lead e ainda atrai talentos que avaliam o perfil dos líderes antes de aceitar uma proposta.",
-      "Tecnicamente, o que separa o retrato amador do executivo são quatro variáveis: iluminação direcional e suave (que esculpe o rosto sem endurecer), direção de pose (postura, ângulo do ombro, queixo levemente projetado), enquadramento padronizado para a moldura circular do LinkedIn e tratamento de pele realista — nunca o filtro plástico que envelhece a imagem em seis meses.",
-      "O ensaio funciona melhor quando combinado a um vídeo curto de posicionamento — e é exatamente nesse ponto que faz sentido olhar também para o lado do vídeo corporativo, no projeto irmão videoscorporativos.com.br. Foto e vídeo, gravados no mesmo dia, abastecem meses de presença coerente em todos os canais."
+      "Retrato de executivo não é foto bonita — é ferramenta de posicionamento. Em 35 anos fotografando diretoria de banco, indústria e tecnologia, aprendi que a imagem do líder trabalha em três lugares ao mesmo tempo: no perfil, na mídia e na memória do mercado. Este guia junta o que realmente importa.",
+      "## Antes da sessão: as 4 decisões",
+      "**Roupa:** dois looks no máximo — terno completo para solenidade e camisa social com ou sem paletó para o dia a dia. Passados na véspera, pendurados em cabide. Amassado de mala aparece na foto.",
+      "**Barba e cabelo:** aparar 48 horas antes, não no dia. Cabelo cortado uma semana antes — no dia seguinte ao corte todo mundo percebe que acabou de cortar.",
+      "**Óculos:** se você usa o dia todo, fotografe de óculos — mas com lentes antirreflexo. Se usa às vezes, faça as duas versões.",
+      "**Conteúdo da sessão:** combine com o fotógrafo o pacote — perfil, palestra, mídia, assinatura de e-mail. Uma sessão bem planejada entrega todos os formatos de uma vez.",
+      "## Durante a sessão: o que o fotógrafo precisa conduzir",
+      "Postura de executivo se constrói no detalhe: ombros abertos, queixo projetado meio centímetro, peso numa perna só, mãos visíveis. Expressão: não é sorriso de passaporte nem cara de poucos amigos — é a expressão de quem recebe alguém na própria sala. Um bom fotógrafo chega nela por conversa, não por \"sorria\".",
+      "O retrato ambientado vale ouro para executivo: a cadeira da sala, a vista da janela, a estante. O cenário real comunica território — mas precisa estar arrumado e com luz vinda da janela, nunca de luz de teto.",
+      "## Depois da sessão: onde usar cada foto",
+      "Formato vertical com espaço vazio ao lado para o banner do LinkedIn; enquadramento fechado para mídia e releases; versão séria para relatórios e versão com leve sorriso para redes. Peça ao fotógrafo os cortes prontos — tratar e formatar faz parte do serviço.",
+      "## Frequência de atualização",
+      "A cada 2–3 anos, ou quando mudar peso marcante, óculos ou cargo. Diretoria que muda de empresa atualiza na primeira semana — a foto é parte da assunção do cargo, assim como o crachá novo."
     ],
     "images": [
       {
-        "src": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80&auto=format&fit=crop",
-        "alt": "Retrato executivo feminino em ambiente corporativo",
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_felipe-montuori-4.JPG",
+        "alt": "Retrato de executivo com paletó estruturado e expressão de recepção",
         "after": 1
       },
       {
-        "src": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80&auto=format&fit=crop",
-        "alt": "Executivo apresentando em sala de reunião",
-        "after": 2
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_roberto-menezes-serra-1.jpg",
+        "alt": "Retrato executivo ambientado no escritório — cenário real de trabalho",
+        "after": 5
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_dra-paula-coli-5.jpg",
-        "alt": "retrato corporativo — trabalho dra paula coli, São Paulo",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_george-do-lago-pinheiro-3.jpg",
+        "alt": "Sessão de retrato executivo com variação de looks e expressões",
+        "after": 8
       }
-    ]
+    ],
+    "youtube": null
   },
   "retrato-corporativo-percepacao-negocio": {
     "body": [
@@ -4584,28 +4601,38 @@
   },
   "como-escolher-fotografo-corporativo": {
     "body": [
-      "Contratar fotografia corporativa parece simples até o briefing começar a falhar. Cada projeto — retratos de liderança, evento, banco de imagens institucional, fotos industriais — pede competências diferentes. Um fotógrafo de casamento, por mais talentoso, dificilmente domina iluminação industrial. O primeiro critério é especialização real, comprovada em portfólio do mesmo segmento.",
-      "Outros critérios objetivos: experiência com empresas do seu porte (logística de agenda muda), entrega no formato que o time de marketing usa (LinkedIn, site, RI, mídia paga), prazo de entrega contratualizado, cessão de direitos clara para uso institucional, e capacidade de dirigir executivos que não estão acostumados à câmera.",
-      "Peça referências do mesmo setor, cliente recente, e veja o material bruto entregue — não só o portfólio editado. Um bom fotógrafo corporativo entrega uma seleção curada, com critério, e não centenas de arquivos para o cliente escolher. Isso é parte do serviço.",
-      "Se o seu projeto envolve foto e vídeo (cada vez mais comum em comunicação executiva), considere fornecedores que dominem os dois ou que trabalhem em parceria estreita. O videoscorporativos.com.br atua justamente nesse complemento, mantendo direção visual coerente entre os formatos."
+      "Escolher fotógrafo corporativo não é como escolher fotógrafo de casamento. Não basta a foto ser bonita — ela precisa vender, posicionar e entregar no prazo que a empresa precisa. Depois de décadas fazendo exatamente isso (e de ver muita empresa errar na escolha), estas são as perguntas que separam o profissional certo do encrenqueiro certo.",
+      "## Pergunta 1: qual é o portfólio real de corporativo?",
+      "Peça para ver trabalhos de empresa — times, executivos, eventos, indústria. Fotógrafo bom de família pode ser ruim de retrato corporativo: são linguagens diferentes. No corporativo, cada foto tem função comercial; no social, a função é emocionar. Ambas exigem técnica, mas não a mesma.",
+      "## Pergunta 2: ele conduz pessoas que não são modelos?",
+      "A pergunta mais importante. Seu time não é modelo, sua diretoria não tem o dia todo, e o diretor financeiro odeia foto. O fotógrafo corporativo profissional tira bom retrato de quem não quer estar na foto — isso é metade do ofício. Peça referências de clientes com perfil parecido com o seu.",
+      "## Pergunta 3: como funciona a entrega?",
+      "Quantas fotos finais? Tratamento de pele profissional ou filtro automático? Prazo? Licença de uso por escrito? Backup por quanto tempo? Profissional sério responde essas cinco perguntas sem hesitar — está no dia a dia dele. Hesitação aqui é sinal vermelho.",
+      "## Pergunta 4: ele entende de prazo corporativo?",
+      "Relatório anual fecha dia 15. Convenção acontece na data marcada — não tem reagendamento. Evento corporativo exige entrega de prévias no mesmo dia ou no dia seguinte. Pergunte como funciona a entrega de urgência; a resposta mostra se ele vive o mundo corporativo ou só visita.",
+      "## Pergunta 5: o preço fecha com o escopo?",
+      "Orçamento corporativo sério tem escopo: o que será fotografado, quantas fotos, o que está incluído, prazo de entrega e condições de pagamento. Preço fechado por escopo protege os dois lados. Valor aberto por \"dia de trabalho\" sem definir entrega costuma terminar em foto insuficiente ou cobrança extra.",
+      "## O teste final",
+      "Antes do contrato grande, faça uma sessão piloto com duas ou três pessoas-chave. É o teste real de condução, prazo e acabamento. Custou pouco, e decide com evidência a contratação do projeto inteiro — equipe, evento ou banco de imagens do ano."
     ],
     "images": [
       {
-        "src": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80&auto=format&fit=crop",
-        "alt": "Direção de pose em ensaio corporativo",
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_roberto-santos-de-araujo-4.JPG",
+        "alt": "Retrato corporativo profissional — condução de quem não é modelo",
         "after": 1
       },
       {
-        "src": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&q=80&auto=format&fit=crop",
-        "alt": "Executivos em reunião corporativa",
-        "after": 2
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
+        "alt": "Retrato executivo com cidade ao fundo — portfólio corporativo real",
+        "after": 5
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_cocacola-380.jpg",
-        "alt": "fotografia corporativa em sao paulo — trabalho cocacola, São Paulo",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/77681/grupos-fotos-de-grupos-ou-equipes_grupos-1.jpg",
+        "alt": "Foto de equipe corporativa — linguagem comercial, não social",
+        "after": 9
       }
-    ]
+    ],
+    "youtube": null
   },
   "banco-de-imagens-corporativo": {
     "body": [
@@ -7525,77 +7552,37 @@
   },
   "foto-para-linkedin-o-que-realmente-funciona": {
     "body": [
-      "Você já parou para olhar o perfil de alguém no LinkedIn antes de aceitar uma reunião? A maioria das pessoas faz isso — e inconscientemente já formou uma impressão antes de ler uma linha do currículo.",
-      "A foto de perfil é a primeira coisa que aparece. É o único elemento visual que acompanha seu nome em toda interação na plataforma: comentários, recomendações, mensagens, solicitações de conexão. Uma foto ruim não vai te impedir de crescer na carreira — mas uma foto boa cria uma vantagem silenciosa que se acumula ao longo do tempo.",
-      "Este artigo explica o que funciona de verdade, com base em critérios técnicos e comportamentais — não em modismo.",
-      "---",
-      "## Por que a maioria das fotos de LinkedIn não funciona",
-      "O problema mais comum não é que a foto seja feia. É que ela foi tirada para outra finalidade.",
-      "Foto de viagem recortada. Print de videochamada. Selfie no banheiro do trabalho. Foto do casamento do irmão em que você estava bem. Foto de 2014 quando você ainda tinha cabelo diferente.",
-      "Cada uma dessas fotos foi boa para alguma coisa. Nenhuma delas foi feita pensando em LinkedIn.",
-      "A diferença prática: uma foto profissional é planejada para funcionar em thumbnail de 48x48 pixels (o tamanho que aparece nos comentários), em preview de perfil no celular, e em impressão se alguém imprimir um press kit seu. Fotos de outros contextos quase nunca sobrevivem a essa escala de uso.",
-      "---",
-      "## O que define uma boa foto de LinkedIn",
-      "### 1. Enquadramento: rosto visível e centralizado",
-      "O padrão mais eficaz é busto — da cabeça até aproximadamente o meio do peito. Seu rosto deve ocupar 60 a 70% do quadro vertical.",
-      "Fotos de corpo inteiro fazem o rosto sumir no thumbnail. Closes extremos funcionam, mas dão menos contexto de postura e presença. O busto é o ponto de equilíbrio.",
-      "### 2. Fundo: simples e sem distrações",
-      "Fundo branco, cinza, ou qualquer cor neutra sólida funciona. Fundo desfocado (bokeh) também funciona bem.",
-      "O que não funciona: paredes com quadros e objetos atrás de você, fundo de escritório movimentado, fundos coloridos muito saturados, e fundos com outras pessoas.",
-      "### 3. Luz: o elemento que separa foto amadora de profissional",
-      "Iluminação é a diferença mais visível entre uma foto de celular e uma foto de estúdio. Luz plana e uniforme no rosto elimina sombras indesejadas, mostra a pele com naturalidade e dá uma aparência de cuidado e intenção que luz de janela ou lâmpada de teto não conseguem replicar.",
-      "### 4. Expressão: nem sorriso forçado, nem seriedade excessiva",
-      "Existe uma tendência clara nos perfis que funcionam melhor: expressão neutra-positiva. Não um sorriso aberto de foto de turista — mas tampouco o rosto fechado de foto 3x4.",
-      "Pense na expressão que você tem quando está ouvindo uma apresentação interessante. Atento, presente, levemente positivo. Isso é o que funciona.",
-      "### 5. Roupa: consistente com seu setor",
-      "A roupa não precisa ser a mais formal que você tem. Precisa ser consistente com como você aparece no contexto profissional real.",
-      "A pergunta certa: \"se eu fosse me encontrar com um cliente novo hoje, como estaria vestido?\" Essa é a roupa certa.",
-      "---",
-      "## Erros comuns com consequências reais",
-      "**Foto muito antiga:** recrutas e potenciais clientes pesquisam seu LinkedIn antes de uma reunião presencial. Se a foto tem 10 anos e você está visivelmente diferente hoje, isso cria um desconforto sutil no primeiro encontro.",
-      "**Filtros de redes sociais:** filtros que alteram feições criam uma discrepância com a realidade que as pessoas percebem mesmo sem conseguir nomear. O efeito é de desconfiança implícita.",
-      "**Foto de grupo recortada:** mesmo que o recorte seja bem feito, frequentemente aparece o braço ou ombro de outra pessoa. E a foto nunca foi composta para você.",
-      "**Fundo de escritório genérico:** funciona? Sim. Diferencia? Não.",
-      "**Foto muito pequena ou pixelada:** o LinkedIn exibe em alta resolução nos perfis abertos. Foto de resolução baixa transmite descuido.",
-      "---",
-      "## LinkedIn vs. foto 3x4: qual a diferença?",
-      "**Foto 3x4** é um documento. Tem especificações técnicas rígidas. O objetivo é identificação — não impressão.",
-      "**Foto para LinkedIn** é uma ferramenta de comunicação. O objetivo é transmitir confiança, competência e personalidade dentro de um contexto profissional.",
-      "Na prática: usar uma foto 3x4 no LinkedIn é válido e produz resultado abaixo do potencial. Uma foto feita especificamente para LinkedIn vai sempre performar melhor.",
-      "---",
-      "## Quanto uma boa foto de perfil impacta na prática?",
-      "Estudos de comportamento em plataformas profissionais mostram que perfis com fotos profissionais têm taxas de resposta a mensagens significativamente maiores do que perfis com fotos amadoras.",
-      "O mecanismo é simples: confiança. Uma foto profissional sinaliza que você leva sua presença online a sério — o que, por inferência, sinaliza que você leva seu trabalho a sério.",
-      "---",
-      "## Resumo prático",
-      "Uma boa foto de LinkedIn tem:",
-      "- Enquadramento busto, rosto ocupando 60-70% do quadro\n- Fundo neutro, sólido ou levemente desfocado\n- Iluminação uniforme no rosto, sem sombras duras\n- Expressão neutra-positiva, consistente com seu setor\n- Roupa alinhada com o contexto profissional real\n- Alta resolução — sem pixelação, sem filtro que altere feições",
-      "---",
-      "*Alexandre Machado fotografa retrato corporativo e foto profissional para LinkedIn em São Paulo.*"
+      "Todo mês chega alguém no estúdio dizendo: \"preciso de uma foto para o LinkedIn\". Na conversa de cinco minutos que antecede a sessão, descobrimos que a pergunta certa é outra: o que essa foto precisa fazer por você? A resposta muda tudo — a roupa, o fundo, a expressão, até a hora do dia.",
+      "## A foto certa para quem procura emprego",
+      "Quem está em busca ativa precisa de confiança e aproximação: sorriso discreto, roupa do padrão da vaga-alvo, fundo limpo. Recrutador varre centenas de perfis; o que para o olhar é o rosto claro e a postura aberta. Evite braços cruzados — fecham a comunicação mesmo em foto parada.",
+      "## A foto certa para quem vende",
+      "Consultor, advogado, vendedor, arquiteto: sua foto aparece no e-mail, na proposta, no WhatsApp antes da reunião. Aqui vale o retrato ambientado — você no escritório, na obra, no consultório — com fundo trabalhado para não disputar atenção. A mensagem é: esta pessoa está no posto e domina o assunto.",
+      "## A foto certa para quem é executivo",
+      "Diretoria e C-level pedem mais solenidade: menos sorriso, mais presença. Paletó estruturado, postura ereta, olhar firme na lente. É a foto que abre palestra, sai em mídia e assina relatório anual.",
+      "## O que não funciona em hipótese alguma",
+      "Foto de festa cortada, selfie no espelho, foto com o cônjuge recortada, imagem escurecida de bar, retrato de óculos escuros. Cada um desses diz a mesma coisa: essa pessoa não levou a sério o próprio perfil.",
+      "## O teste de 5 segundos",
+      "Mostre a foto para alguém que não te conhece e pergunte: que cargo essa pessoa ocupa? Se a resposta vier imediata e correta, a foto funciona. Se vier hesitação, ajuste roupa ou fundo. Esse teste vale mais que qualquer lista da internet — inclusive esta.",
+      "Uma sessão profissional de uma hora entrega de 15 a 30 fotos tratadas em alta resolução, prontas para LinkedIn, mídia e materiais da empresa. É o ativo de imagem mais barato que um profissional pode comprar — e o que mais se paga ao longo da carreira."
     ],
     "images": [
       {
-        "src": "https://images.unsplash.com/photo-1590650213165-c1fef80648c4?w=1200&q=80&auto=format&fit=crop",
-        "alt": "Mulher sorrindo com blazer azul — exemplo de foto profissional para LinkedIn",
-        "credit": "LinkedIn Sales Solutions / Unsplash",
-        "after": 24
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_joice-omena-2.jpg",
+        "alt": "Retrato profissional para LinkedIn com sorriso discreto e fundo limpo",
+        "after": 1
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_dra-cecilia-rosa-lontra-ruiz-8.JPG",
-        "alt": "retrato corporativo — trabalho dra cecilia rosa lontra ruiz, São Paulo",
-        "after": 24
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_hidrotudo-16.JPG",
+        "alt": "Retrato executivo com presença para diretoria e C-level",
+        "after": 4
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_mario-braz-1.jpg",
-        "alt": "retrato corporativo — trabalho mario braz, São Paulo",
-        "after": 25
-      },
-      {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_agrega-vino-97.jpg",
-        "alt": "retrato corporativo — trabalho agrega vino, São Paulo",
-        "after": 35
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_roberto-santos-de-araujo-4.JPG",
+        "alt": "Retrato corporativo para quem vende — postura aberta e confiante",
+        "after": 8
       }
-    ]
+    ],
+    "youtube": null
   },
   "o-que-e-imagem-pessoal-e-por-que-ela-importa-para-profissionais": {
     "body": [
@@ -8674,44 +8661,37 @@
   },
   "o-que-um-fotografo-de-evento-entrega-alem-das-fotos": {
     "body": [
-      "Quando uma empresa contrata fotógrafo para evento, está comprando muito mais do que imagens. A diferença entre um profissional e um amigo com câmera boa não aparece na foto — aparece no que acontece antes, durante e depois do evento. Esta é a lista do que deveria vir no pacote.",
-      "## Antes do evento",
-      "**Briefing estruturado.** Horários, locais, momentos-chave (discurso, premiação, grupo oficial), pessoas que não podem faltar na foto, restrições do local. Quem não faz briefing está apostando, não trabalhando.",
-      "**Contrato com escopo fechado.** O que está incluso, quantas horas, o que é hora extra, prazo de entrega, formato de entrega. Contrato protege as duas partes — e nota fiscal é obrigação em trabalho B2B.",
-      "**Visita prévia ao local quando o evento exige.** Salão de festa com teto preto, estande de feira com luz mista, auditório com palco iluminado: cada ambiente pede preparo diferente de equipamento.",
-      "## Durante o evento",
-      "**Equipamento reserva.** Dois corpos de câmera, lentes duplicadas nas focais críticas, flashes extras, baterias e cartões de reserva. Equipamento quebra — e quebra sempre no momento do brinde.",
-      "**Discrição operacional.** O fotógrafo profissional circula sem interromper conversas, não usa flash na cara de palestrante e sabe ler o ritmo do evento: fotografa o coffee break sem invadir o networking.",
-      "**Antecipação dos momentos.** O brinde, a premiação, o abraço do aniversariante: o profissional já está posicionado antes de acontecer. Essa é a habilidade que não se compra em equipamento.",
-      "## Depois do evento",
-      "**Edição profissional de todas as entregas.** Seleção, correção de cor, tratamento de pele discreto e exportação em alta resolução — não é filtro, é acabamento.",
-      "**Galeria privada com acesso organizado.** Link por convidado ou acesso único para o RH, com as fotos separadas por momento do evento.",
-      "**Prazo combinado cumprido.** Entrega em até X dias úteis, definido no contrato — não 'quando ficar pronto'.",
-      "## A pergunta que resume tudo",
-      "Se algo der errado no evento — câmera quebra, arquivo corrompe, fotógrafo adoece — qual é o plano B? Profissional tem resposta imediata para essa pergunta. Amigo com câmera boa tem silêncio."
+      "A contratação de cobertura de evento costuma ser avaliada só pela quantidade de fotos. Mas quem trabalha com evento há décadas sabe: o valor real está no que vem junto, antes e depois. Estas são as entregas que separam a cobertura profissional da \"pessoa com câmera\".",
+      "## Antes: o briefing que organiza o investimento",
+      "A conversa prévia define objetivo, momentos-chave e entregas. É simples e muda tudo: o evento acaba com material pronto para usar, em vez de três mil arquivos brutos que ninguém abre. Um profissional chega no evento sabendo o que não pode perder — porque estava escrito.",
+      "## Durante: a seleção em tempo real",
+      "Fotógrafo profissional de evento edita na cabeça enquanto fotografa: corta, seleciona, compensa. O resultado são 400 fotos úteis, não 3.000 descartáveis. E acompanha o relógio do evento: autoridade chegou, prêmio começou, casa encheu — cada um desses momentos tem janela de minutos.",
+      "## No mesmo dia: as prévias para as redes",
+      "O evento ainda está acontecendo e as primeiras fotos já podem estar no ar — é assim que a audiência que não foi sente que perdeu algo. Prévia de 10 a 20 fotos no mesmo dia é padrão de mercado profissional, e a maior parte do retorno de mídia acontece nas 24 horas seguintes.",
+      "## Depois: a galeria que trabalha o ano inteiro",
+      "Galeria completa organizada por momentos (abertura, palco, recepção, detalhes), tratamento de pele nas fotos de diretoria, e formatos separados para mídia, redes e arquivo. O material bom alimenta o marketing da empresa até a próxima edição — é por isso que o briefing pergunta para que as fotos vão servir.",
+      "## O que ninguém pede e todo mundo precisa",
+      "Licença de uso por escrito, backup do material por anos (perdeu o arquivo da convenção de 2019? acontece o tempo todo), e um fotógrafo que já conhece a empresa na próxima edição. A continuidade vale ouro: mesmo profissional, mesmo padrão, comparabilidade ano a ano.",
+      "Na prática: quando você contrata cobertura, não está comprando fotos. Está comprando tranquilidade de que o evento vai continuar rendendo depois que as cadeiras forem recolhidas."
     ],
     "images": [
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_tourhouse-43.jpg",
-        "alt": "eventos corporativos — trabalho tourhouse, São Paulo",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
+        "alt": "Cobertura de evento corporativo — seleção em tempo real dos momentos certos",
+        "after": 1
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_angem-161.jpg",
-        "alt": "eventos corporativos — trabalho angem, São Paulo",
-        "after": 6
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-e-encontro-febrafar-2024-532.JPG",
+        "alt": "Prévias do evento publicadas no mesmo dia nas redes da empresa",
+        "after": 4
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_oeb-662.jpg",
-        "alt": "eventos corporativos — trabalho oeb, São Paulo",
-        "after": 9
-      },
-      {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/eventos-corporativos_fotografo-de-eventos-corporativos-eventos-pessoas-em-evento-fotos-de-eventos-corporaticos-alefotografo0560.jpg",
-        "alt": "eventos corporativos — trabalho fotografo de eventos corporativos eventos pessoas em evento fotos de eventos corporaticos alefotografo0560, São Paulo",
-        "after": 12
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-274.jpg",
+        "alt": "Galeria organizada por momentos — material que trabalha o ano inteiro",
+        "after": 7
       }
-    ]
+    ],
+    "youtube": null
   },
   "retrato-corporativo-para-times-que-trabalham-de-casa": {
     "body": [
@@ -8790,42 +8770,39 @@
   },
   "os-5-erros-na-foto-de-perfil-do-linkedin": {
     "body": [
-      "O recrutador decide em segundos se continua lendo o perfil, e a foto participa dessa decisão mais do que qualquer linha do currículo. Estes são os cinco erros que mais aparecem — e a correção de cada um.",
-      "## 1. A foto cortada de outro contexto",
-      "A foto do casamento cortada ao lado do acompanhante, a foto da formatura, a selfie de viagem. O recrutador percebe o corte — e percebe que a pessoa não investiu dois minutos no próprio perfil. Correção: foto feita para o LinkedIn, do peito para cima, olhando para a câmera.",
-      "## 2. Óculos escuros ou rosto parcialmente escondido",
-      "O LinkedIn é o ambiente da confiança, e rosto escondido comunica o contrário. Óculos de grau são bem-vindos; óculos escuros, não. Correção: rosto inteiro visível, iluminado por luz suave de frente.",
-      "## 3. Distância demais da câmera",
-      "Foto de corpo inteiro encolhida no círculo do perfil vira um borrão anônimo. O círculo do LinkedIn mostra pouco — a foto precisa ser pensada para ele. Correção: enquadramento do peito para cima, com o rosto ocupando cerca de 60% da imagem.",
-      "## 4. Fundo que briga com a pessoa",
-      "Praia, balada, cozinha, carro. O fundo rouba atenção do rosto e conta a história errada. Correção: fundo neutro ou desfocado — parede clara, escritório, fundo cinza ou branco de estúdio.",
-      "## 5. Foto desatualizada em mais de 5 anos",
-      "A pessoa chega na entrevista e o entrevistador não reconhece. A foto do LinkedIn é promessa de como você aparece — atualize sempre que o visual mudar significativamente. Correção: retrato com menos de dois anos.",
-      "## O padrão que funciona",
-      "Roupa do nível da vaga que quer, fundo neutro, luz de frente, enquadramento do peito para cima, expressão de sorriso contido e olhar na câmera. Com esse padrão, a foto deixa de ser risco e vira ativo — e o mesmo retrato serve para o site da empresa, propostas e palestras."
+      "Depois de fotografar executivos e profissionais há 35 anos, dá para adivinhar em dois segundos por que uma foto de perfil não funciona. São sempre os mesmos cinco erros — e nenhum deles tem a ver com a pessoa ser fotogênica ou não.",
+      "## Erro 1: a foto de celular em ambiente escuro",
+      "Câmera de celular em ambiente interno comum = ruído, pele cinzenta e olheira marcada. O LinkedIn é uma rede de negócios: a foto aparece pequena, ao lado do seu nome, em toda interação que você faz. Uma imagem escura e granulada comunica descuido antes de você abrir a boca.",
+      "## Erro 2: o enquadramento errado",
+      "A regra prática: rosto ocupando cerca de 60% da moldura, olhos na linha superior, queixo levemente projetado. Foto de corpo inteiro, cortada no peito ou com muito espaço vazio em cima perde força na miniatura. Quem olha tem que reconhecer você em fração de segundo.",
+      "## Erro 3: o fundo que disputa atenção",
+      "Fundo poluído — cozinha, estacionamento, evento lotado — rouba o foco do rosto. O ideal é fundo neutro de escritório ou ambiente desfocado. Se o fundo conta a sua profissão (obra, consultório, planta industrial), melhor ainda — desde que desfocado o bastante para não virar o protagonista.",
+      "## Erro 4: a roupa que não combina com o cargo",
+      "Paletó para quem atende cliente e ocupa posição de decisão; camisa social para ambientes de tecnologia e consultoria; camisa pólo só quando a cultura da empresa é casual de verdade. A foto tem que parecer você em um bom dia de trabalho, não em uma festa e não num passaporte.",
+      "## Erro 5: a foto com mais de 3 anos",
+      "Cabelo branco que não aparece, óculos que você não usa mais, 15 quilos de diferença. O problema não é a idade — é o choque quando a pessoa chega à reunião e você não é a foto. Atualize a cada 2–3 anos, ou quando mudar algo marcante no seu visual.",
+      "## O que fazer na prática",
+      "Reserve uma hora, vista a roupa em que atende clientes, e faça a sessão em ambiente profissional com luz controlada. Em estúdio ou no seu escritório, uma sessão de retrato profissional resolve os cinco erros de uma vez — e as fotos ainda servem para palestras, mídia e propostas comerciais.",
+      "Na dúvida, lembre da regra de ouro: a foto boa é a que ninguém comenta. Comenta-se a foto ruim."
     ],
     "images": [
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_sandra-barbosa-2.JPG",
-        "alt": "retrato corporativo — trabalho sandra barbosa, São Paulo",
-        "after": 3
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_dr-madson-almeida-13.jpg",
+        "alt": "Foto de perfil profissional para LinkedIn com fundo neutro e enquadramento correto",
+        "after": 1
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_dr-marcio-lima-goncalves-3.JPG",
-        "alt": "retrato corporativo — trabalho dr marcio lima goncalves, São Paulo",
-        "after": 5
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+        "alt": "Retrato executivo com rosto ocupando 60% da moldura, pronto para perfil",
+        "after": 4
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_drakarina-montenegro-tirado-12.jpg",
-        "alt": "retrato corporativo — trabalho drakarina montenegro tirado, São Paulo",
-        "after": 8
-      },
-      {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_ana-flavia-pimenta-braasch-9.JPG",
-        "alt": "retrato corporativo — trabalho ana flavia pimenta braasch, São Paulo",
-        "after": 10
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/98854/fotografo-empresarial-em-sao-paulo_faaro-13.jpg",
+        "alt": "Sessão de retrato profissional em ambiente corporativo com luz controlada",
+        "after": 7
       }
-    ]
+    ],
+    "youtube": null
   },
   "cabelo-barba-e-pele-no-dia-do-retrato-o-cuidado-de-72-horas": {
     "body": [
@@ -8934,7 +8911,7 @@
         "after": 1
       },
       {
-        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66933/retrato-corporativo-em-sao-paulo_roberto-santos-de-araujo-15.JPG",
+        "src": "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_roberto-santos-de-araujo-15.JPG",
         "alt": "Ensaio masculino corporativo em escritório — camisa social e expressão natural",
         "after": 4
       },

@@ -225,7 +225,7 @@ function CardShell({
 }) {
   const inner = (
     <>
-      <div className="relative overflow-hidden" style={{ aspectRatio: ratio }}>
+      <div className="relative overflow-hidden">
         {card.cover ? (
           <SmartImage
             src={card.cover}
@@ -238,7 +238,7 @@ function CardShell({
               1200 / (ratio === "4 / 5" ? 4 / 5 : ratio === "4 / 3" ? 4 / 3 : 3 / 2),
             )}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px"
-            className="h-full w-full object-cover group-hover:scale-105"
+            className="h-auto w-full object-contain group-hover:scale-105"
           />
         ) : (
           <div className="flex h-full items-center justify-center bg-surface text-muted-foreground">
@@ -358,7 +358,7 @@ function ServicosPage() {
                       width={1200}
                       height={900}
                       sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
-                      className="h-full w-full object-cover group-hover:scale-105"
+                      className="h-auto w-full object-contain group-hover:scale-105"
                     />
                   ) : (
                     <div className="flex h-full items-center justify-center text-xs text-muted-foreground">

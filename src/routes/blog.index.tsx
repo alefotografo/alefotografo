@@ -131,7 +131,7 @@ function BlogIndex() {
                 className="group flex flex-col overflow-hidden rounded-sm border border-border bg-surface transition-colors hover:border-ember"
               >
                 {postCover(p) && (
-                  <div className="aspect-[16/10] overflow-hidden bg-background">
+                  <div className="overflow-hidden bg-background">
                     <SmartImage
                       src={postCover(p)!}
                       alt={p.title}
@@ -142,7 +142,7 @@ function BlogIndex() {
                       priority={i === 0}
                       placeholderRatio="16 / 10"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                      className="h-full w-full object-cover group-hover:scale-105"
+                      className="h-auto w-full object-contain group-hover:scale-105"
                     />
                   </div>
                 )}

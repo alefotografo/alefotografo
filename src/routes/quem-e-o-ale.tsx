@@ -230,7 +230,7 @@ function QuemEOAlePage() {
               params={{ slug: c.slug }}
               className="group relative block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember"
             >
-              <div className="relative aspect-[4/3] overflow-hidden">
+              <div className="relative overflow-hidden">
                 <img
                   src={imgUrl(c.cover!, 768)}
                   srcSet={imgSrcSet(c.cover!, [480, 768, 1024])}
@@ -240,7 +240,7 @@ function QuemEOAlePage() {
                   height={900}
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="h-auto w-full object-contain transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent" />
               </div>

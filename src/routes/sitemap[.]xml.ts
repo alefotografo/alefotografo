@@ -342,6 +342,18 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.7",
           },
           {
+            path: "/cases/britcham-innovate-uk/",
+            lastmod: "2026-12-23",
+            changefreq: "monthly",
+            priority: "0.7",
+          },
+          {
+            path: "/cases/premio-confeb-2026/",
+            lastmod: "2026-12-23",
+            changefreq: "monthly",
+            priority: "0.7",
+          },
+          {
             path: "/cases/ativa-logistica/",
             lastmod: CASES_LASTMOD,
             changefreq: "monthly",

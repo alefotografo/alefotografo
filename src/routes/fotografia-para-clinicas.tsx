@@ -347,7 +347,7 @@ function FotografiaParaClinicasPage() {
                 className="flex flex-col overflow-hidden rounded-sm border border-border bg-surface"
               >
                 {cover ? (
-                  <div className="aspect-[3/2] w-full overflow-hidden bg-background">
+                  <div className="w-full overflow-hidden bg-background">
                     <img
                       src={imgUrl(cover, 768)}
                       srcSet={imgSrcSet(cover, [480, 768, 1024])}
@@ -357,7 +357,7 @@ function FotografiaParaClinicasPage() {
                       loading="lazy"
                       decoding="async"
                       sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="h-full w-full object-cover"
+                      className="h-auto w-full object-contain"
                     />
                   </div>
                 ) : null}

@@ -12,7 +12,9 @@ export type CasePath =
   | "/cases/germed"
   | "/cases/galena"
   | "/cases/bmx-logistica"
-  | "/cases/elac2028";
+  | "/cases/elac2028"
+  | "/cases/britcham-innovate-uk"
+  | "/cases/premio-confeb-2026";
 
 export type CaseSummary = {
   to: CasePath;
@@ -34,6 +36,22 @@ export const CASES: CaseSummary[] = [
     services: "Cobertura completa em foto e vídeo, com aftermovie",
     proof: "photo",
     image: "/img/eu-lac-digital-2026-852.webp",
+  },
+  {
+    to: "/cases/britcham-innovate-uk",
+    client: "Britcham × Innovate UK",
+    segment: "Evento corporativo internacional",
+    services: "Cobertura fotográfica completa do evento",
+    proof: "photo",
+    image: "/img/britcham-02.jpg",
+  },
+  {
+    to: "/cases/premio-confeb-2026",
+    client: "Prêmio CONFEB 2026 (Live University)",
+    segment: "Premiação corporativa",
+    services: "Cobertura fotográfica da cerimônia de premiação",
+    proof: "photo",
+    image: "/img/confeb-02.jpg",
   },
   {
     to: "/cases/ativa-logistica",

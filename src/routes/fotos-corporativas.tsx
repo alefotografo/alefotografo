@@ -296,7 +296,7 @@ function FotosCorporativasPage() {
               key={b.h}
               className="flex flex-col overflow-hidden rounded-sm border border-border bg-surface transition-colors hover:border-ember"
             >
-              <div className="aspect-[16/10] overflow-hidden bg-background">
+              <div className="overflow-hidden bg-background">
                 <img
                   src={imgUrl(b.img, 480)}
                   alt={b.h}
@@ -304,7 +304,7 @@ function FotosCorporativasPage() {
                   height={300}
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover"
+                  className="h-auto w-full object-contain"
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">
@@ -369,7 +369,7 @@ function FotosCorporativasPage() {
                 params={{ slug: e.slug }}
                 className="group flex flex-col overflow-hidden rounded-sm border border-border bg-background transition-colors hover:border-ember"
               >
-                <div className="aspect-[16/10] overflow-hidden bg-surface">
+                <div className="overflow-hidden bg-surface">
                   <img
                     src={imgUrl(catCover(e.slug), 480)}
                     alt={e.label}
@@ -377,7 +377,7 @@ function FotosCorporativasPage() {
                     height={300}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                    className="h-auto w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </div>
                 <div className="p-5">

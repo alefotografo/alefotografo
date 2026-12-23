@@ -8,6 +8,52 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { StatsBand } from "@/components/site/StatsBand";
 import { serviceStats, statsLead } from "@/data/stats";
 import { FormatsTable, type SessionFormat } from "@/components/site/FormatsTable";
+import { PhotoStrip } from "@/components/site/PhotoStrip";
+
+const CDN =
+  "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem";
+
+// Retratos reais (galerias 66874 e 90047), todos horizontais — inspecionados
+// visualmente antes de entrar na página. Galeria 66933 fica fora: mistura
+// fotos de equipe de limpeza/vigia entre os retratos.
+const stripAntes: { src: string; alt: string }[] = [
+  {
+    src: `${CDN}/66874/retrato-corporativo_mila-rodrigues-da-silva-4.jpg`,
+    alt: "Retrato profissional para LinkedIn — mulher sorrindo em close-up",
+  },
+  {
+    src: `${CDN}/66874/retrato-corporativo_murilo-e-francisco-adv-8.jpg`,
+    alt: "Retrato corporativo de advogados em São Paulo",
+  },
+  {
+    src: `${CDN}/90047/fotografo-de-retratos-corporativos_yuri-71.jpg`,
+    alt: "Headshot corporativo com braços cruzados",
+  },
+];
+const stripMeio: { src: string; alt: string }[] = [
+  {
+    src: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-8.jpg`,
+    alt: "Retrato de executivo de terno em escritório",
+  },
+  {
+    src: `${CDN}/90047/fotografo-de-retratos-corporativos_retratos-corporativos-30.jpg`,
+    alt: "Retrato profissional ao ar livre, mulher de camisa social",
+  },
+  {
+    src: `${CDN}/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg`,
+    alt: "Retrato profissional em consultório, homem sorrindo",
+  },
+];
+const stripFim: { src: string; alt: string }[] = [
+  {
+    src: `${CDN}/90047/fotografo-de-retratos-corporativos_retratos-corporativos-27.jpg`,
+    alt: "Retrato corporativo externo em ambiente urbano",
+  },
+  {
+    src: `${CDN}/66874/retrato-corporativo_mila-rodrigues-da-silva-1.jpg`,
+    alt: "Retrato profissional de médica em consultório",
+  },
+];
 
 const URL_PATH = "/foto-profissional-para-linkedin/";
 const CANONICAL = `${SITE_ORIGIN}${URL_PATH}`;
@@ -254,6 +300,10 @@ function LinkedinPage() {
 
       <StatsBand items={serviceStats()} />
 
+      <div className="pt-14 md:pt-16">
+        <PhotoStrip photos={stripAntes} />
+      </div>
+
       <section className="mx-auto max-w-7xl px-5 pt-14 md:px-8 md:pt-16">
         <p
           data-answer-block
@@ -300,7 +350,11 @@ function LinkedinPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
+      <div className="py-16 md:py-20">
+        <PhotoStrip photos={stripMeio} />
+      </div>
+
+      <section className="mx-auto max-w-7xl px-5 pb-16 md:px-8 md:pb-20">
         <h2 className="font-display text-2xl font-semibold md:text-4xl">Como funciona</h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {passos.map((s) => (
@@ -311,6 +365,10 @@ function LinkedinPage() {
           ))}
         </div>
       </section>
+
+      <div className="pb-16 md:pb-20">
+        <PhotoStrip photos={stripFim} />
+      </div>
 
       <section className="border-t border-border bg-surface">
         <div className="mx-auto max-w-3xl px-5 py-16 md:px-8 md:py-20">

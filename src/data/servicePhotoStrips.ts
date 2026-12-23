@@ -159,12 +159,28 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/eventos-corporativos/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
-      alt: "Cobertura de eventos corporativos em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_encontro-farmarcas-2022-2467.JPG",
+      alt: "Recepção de executivo no tapete vermelho em evento corporativo",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-e-encontro-febrafar-2024-532.JPG",
-      alt: "Cobertura de eventos corporativos em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-de-posse-e-comemoracao-de-25-anos-434.jpg",
+      alt: "Cerimônia de 25 anos de associação em evento corporativo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_encontro-farmarcas-2022-5173.JPG",
+      alt: "Apresentação no palco com mascote em convenção empresarial",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_8-forum-abradilan-2023-709.jpg",
+      alt: "Painel de fórum empresarial fotografado em evento corporativo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_hinode-481.jpg",
+      alt: "Palestrante em encontro nacional de diamantes fotografado",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_hinode-217.jpg",
+      alt: "Apresentador no palco com plateia em evento corporativo",
     },
   ],
   "/fotografia-para-advogados/": [
@@ -241,18 +257,54 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografo-empresarial/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "Fotografia empresarial e industrial em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-92.jpg",
+      alt: "Reunião de diretoria com seis executivos de terno fotografada",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
-      alt: "Fotografia empresarial e industrial em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-62.jpg",
+      alt: "Foto de grupo de cinco executivos em fotografia empresarial",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-258.jpg",
+      alt: "Equipe reunida na cafeteria do escritório em foto empresarial",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-259.jpg",
+      alt: "Três profissionais em reunião informal fotografados",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_antonio-logigo-120.jpg",
+      alt: "Retrato empresarial com skyline de São Paulo ao fundo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_assurant-brazil-135.jpg",
+      alt: "Retrato profissional de executivo em fotografia empresarial",
     },
   ],
   "/fotografo-de-feira-de-negocios/": [
     {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0048.jpg",
+      alt: "Estande da Tecfil em feira de negócios com visitantes em São Paulo",
+    },
+    {
       src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
-      alt: "Fotografia de feiras e stands em São Paulo — foto 1",
+      alt: "Cobertura fotográfica da feira Conexão Farma em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios-em-sao-paulo_schulz-48.jpg",
+      alt: "Estande da Schulz em feira de negócios fotografado",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0049.jpg",
+      alt: "Estande corporativo em feira com equipe recebendo visitantes",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0024.jpg",
+      alt: "Estande da Grundfos com público em feira de negócios",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0016.jpg",
+      alt: "Parede de estande da Grundfos fotografada em feira",
     },
   ],
   "/fotografia-industrial/": [
@@ -329,12 +381,28 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-de-estandes-e-stands/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
-      alt: "Fotografia de estandes e stands em feiras de negócios em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0048.jpg",
+      alt: "Estande da Tecfil em feira com visitantes circulando",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
-      alt: "Cobertura de estande com visitantes em feira em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios-em-sao-paulo_procooler-10.jpg",
+      alt: "Estande da Procooler fotografado em feira de negócios",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios-em-sao-paulo_schulz-48.jpg",
+      alt: "Estande da Schulz em feira de negócios em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0049.jpg",
+      alt: "Estande corporativo com equipe em pé de feira",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0024.jpg",
+      alt: "Estande da Grundfos movimentado em feira de negócios",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/feiras_feiras-stand-fotografo-oficial-de-feiras-stands-exposicoes-alefotografo0016.jpg",
+      alt: "Fachada de estande Grundfos fotografada em exposição",
     },
   ],
   "/headshots-corporativos-em-volume/": [
@@ -376,22 +444,62 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-faculdades-e-escolas/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "Faculdades e escolas em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-24.jpg",
+      alt: "Professor acompanhando aluno em sala de aula fotografado para escola em São Paulo",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
-      alt: "Faculdades e escolas em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado.jpg",
+      alt: "Alunos estudando na biblioteca da escola em fotografia institucional",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-7.jpg",
+      alt: "Crianças em atividade educativa fotografadas para escola em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-6.jpg",
+      alt: "Alunos no pátio da escola em foto institucional",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-5.jpg",
+      alt: "Estudantes reunidos ao redor do globo em sala de aula fotografada",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-4.jpg",
+      alt: "Alunos nos armários do corredor da escola em fotografia editorial",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-3.jpg",
+      alt: "Grupo de alunas sorrindo em foto institucional da escola",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66838/editorial_fotos-editoriais-escola-adolescentes-alunos-em-aprendizagem-rotinas-de-escola-estudo-aprendizado-2.jpg",
+      alt: "Aluno jogando tênis de mesa no espaço de convivência da escola",
     },
   ],
   "/fotografia-para-hospitais/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_dr-manoel-carioca-3.JPG",
-      alt: "Hospitais e saúde em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-santana-2.JPG",
+      alt: "Equipe de hospital trabalhando na sala de atendimento fotografada",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos-e-ambientes_draeugenia-5.jpg",
-      alt: "Hospitais e saúde em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_medsenior-tatuape-11.JPG",
+      alt: "Recepção hospitalar com colaboradores no atendimento",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/172233/fotos-para-clinicas-medicas_clinica-gran-life-114.JPG",
+      alt: "Consultório hospitalar equipado fotografado em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos_driuri-tomaz-de-vasconcelos-7.JPG",
+      alt: "Médico em consulta com paciente em ambiente hospitalar",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos_drgregory-nicolas-58.JPG",
+      alt: "Dupla de médicos de jaleco fotografada na escada do hospital",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/153050/retratos-de-medicas_mila-rodrigues-da-silva-1.JPG",
+      alt: "Médica no consultório com prontuário e laptop",
     },
   ],
   "/fotografia-de-times-e-equipes/": [
@@ -426,12 +534,24 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-rh-e-endomarketing/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "RH e endomarketing em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-10.jpg",
+      alt: "Colaboradores no escritório fotografados para campanha de endomarketing",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
-      alt: "RH e endomarketing em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-1.jpg",
+      alt: "Reunião de equipe com copa servindo café fotografada para RH",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-259.jpg",
+      alt: "Três profissionais em conversa informal registrada para comunicação interna",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-92.jpg",
+      alt: "Reunião de seis executivos fotografada para material de RH",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-11.jpg",
+      alt: "Escritório com equipe completa em produção de fotos institucionais",
     },
   ],
   "/fotografia-de-bastidores-e-making-of/": [
@@ -446,12 +566,24 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-startups/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "Startups em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-222.jpg",
+      alt: "Escritório moderno de startup em São Paulo durante produção de fotos",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
-      alt: "Startups em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-10.jpg",
+      alt: "Equipe de startup trabalhando no open space do escritório",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-259.jpg",
+      alt: "Reunião informal de equipe em escritório de empresa de tecnologia",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-1.jpg",
+      alt: "Time reunido em reunião no escritório corporativo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-11.jpg",
+      alt: "Escritório cheio de colaboradores em ambiente de tecnologia",
     },
   ],
   "/fotografia-para-imobiliarias/": [
@@ -466,12 +598,32 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-dentistas/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_dr-manoel-carioca-3.JPG",
-      alt: "Dentistas e odontologia em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_clinica-dra-luciana-xavier-39.jpg",
+      alt: "Dentista atendendo paciente em consultório fotografada em São Paulo",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos-e-ambientes_draeugenia-5.jpg",
-      alt: "Dentistas e odontologia em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_dra-luciana-xavier-24.JPG",
+      alt: "Dentista no consultório com imagem de sorriso no monitor",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_dra-luciana-xavier-12.JPG",
+      alt: "Retrato profissional de dentista em clínica odontológica",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_clinica-dra-luciana-xavier-41.jpg",
+      alt: "Atendimento odontológico em consultório fotografado para dentista",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_clinica-dra-luciana-xavier-81.jpg",
+      alt: "Consultório odontológico equipado fotografado em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_clinica-dra-luciana-xavier-94.jpg",
+      alt: "Sala de atendimento de clínica odontológica em fotografia profissional",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/153050/retratos-de-medicas_dradaisy-8.JPG",
+      alt: "Dentista na recepção da clínica em foto profissional corporativa",
     },
   ],
   "/ensaio-fotografico-feminino-sp/": [
@@ -486,12 +638,36 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/banco-de-imagens-corporativas/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "Banco de imagens corporativas em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-113.jpg",
+      alt: "Equipe em operação logística fotografada para banco de imagens da empresa",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/124025/fotografia-de-logistica_omega-14.JPG",
-      alt: "Banco de imagens corporativas em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-11.jpg",
+      alt: "Colaboradores no escritório durante produção de banco de imagens corporativas",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-31.jpg",
+      alt: "Equipe separando produtos no centro de distribuição fotografada",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-1.jpg",
+      alt: "Reunião corporativa com equipe de atendimento servindo café",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-178.jpg",
+      alt: "Recepção de empresa com recepcionista e segurança fotografada",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg",
+      alt: "Centro de distribuição com operação em andamento no banco de imagens",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-8.jpg",
+      alt: "Frota de caminhões da empresa fotografada para o banco de imagens",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-10.jpg",
+      alt: "Equipe trabalhando no escritório corporativo durante sessão de fotos",
     },
   ],
   "/fotografia-para-farmaceuticas-e-saude/": [
@@ -506,22 +682,46 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-franquias/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_vrantec.jpg",
-      alt: "Franquias e redes em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-31.jpg",
+      alt: "Operação de separação de produtos em unidade de franquia fotografada",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66655/industrial_dsc7266.jpg",
-      alt: "Franquias e redes em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg",
+      alt: "Centro de distribuição de rede de franquias com operação em andamento",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-8.jpg",
+      alt: "Frota de caminhões de rede logística fotografada em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-11.jpg",
+      alt: "Equipe de unidade franqueada no escritório durante sessão de fotos",
     },
   ],
   "/totem-fotografico-para-eventos/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-701.jpg",
-      alt: "Totem fotográfico para eventos em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-41.jpg",
+      alt: "Totem fotográfico em festa de confraternização com convidados",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
-      alt: "Totem fotográfico para eventos em São Paulo — foto 2",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-51.jpg",
+      alt: "Fotos de totem com moldura personalizada em evento corporativo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-73.jpg",
+      alt: "Totem fotográfico com moldura temática em festa em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-102.jpg",
+      alt: "Lembrança de totem fotográfico em convenção de empresa",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-129.jpg",
+      alt: "Totem fotográfico com adereços em festa à fantasia corporativa",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-164.jpg",
+      alt: "Foto de totem com moldura personalizada em workshop de colaboradores",
     },
   ],
   "/fotografia-para-agencias-de-comunicacao/": [

@@ -9,11 +9,11 @@ export type StripPhoto = { src: string; alt: string };
 export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   "/foto-profissional/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_mila-rodrigues-da-silva-4.jpg",
       alt: "Retrato profissional em São Paulo — foto 1",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66933/retratos-profissionais_retrato-corporativo-profissionais-fotografo-alefotografo0047.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_murilo-e-francisco-adv-8.jpg",
       alt: "Retrato profissional em São Paulo — foto 2",
     },
   ],

@@ -36,6 +36,22 @@ export const CASES: CaseSummary[] = [
     image: "/img/eu-lac-digital-2026-852.webp",
   },
   {
+    to: "/cases/britcham-innovate-uk",
+    client: "Britcham × Innovate UK",
+    segment: "Evento corporativo internacional",
+    services: "Cobertura fotográfica completa do evento",
+    proof: "photo",
+    image: "/img/britcham-02.jpg",
+  },
+  {
+    to: "/cases/premio-confeb-2026",
+    client: "Prêmio CONFEB 2026 (Live University)",
+    segment: "Premiação corporativa",
+    services: "Cobertura fotográfica da cerimônia de premiação",
+    proof: "photo",
+    image: "/img/confeb-02.jpg",
+  },
+  {
     to: "/cases/ativa-logistica",
     client: "ATIVA Logística",
     segment: "Logística",

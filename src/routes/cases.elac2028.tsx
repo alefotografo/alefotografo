@@ -28,6 +28,14 @@ const FOTOS = [
     src: "/img/eu-lac-digital-2026-1243.jpg",
     alt: "Autoridades e delegações durante a X Conferência Ministerial eLAC2028, no Serpro, São Paulo",
   },
+  {
+    src: "/img/eu-lac-digital-2026-1050.jpg",
+    alt: "Plenária da eLAC2028 no Serpro com delegações da América Latina e do Caribe",
+  },
+  {
+    src: "/img/eu-lac-digital-1334.jpg",
+    alt: "Coletiva de imprensa durante a X Conferência Ministerial eLAC2028, em São Paulo",
+  },
 ];
 
 const FATOS = [

@@ -335,17 +335,16 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
                     params={{ slug: c.slug }}
                     className="group block overflow-hidden rounded-sm border border-border bg-surface hover:border-ember"
                   >
-                    <div className="aspect-[4/3] overflow-hidden">
+                    {/* Regra do site: foto sempre inteira — moldura acompanha a proporção original. */}
+                    <div className="overflow-hidden bg-muted">
                       <img
                         src={imgUrl(c.cover as string, 768)}
                         srcSet={imgSrcSet(c.cover as string, [480, 768, 1024])}
                         alt={c.title}
-                        width={800}
-                        height={600}
                         loading="lazy"
                         decoding="async"
                         sizes="(max-width: 640px) 100vw, 33vw"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="h-auto w-full object-contain transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>
                     <div className="p-5">

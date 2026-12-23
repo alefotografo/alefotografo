@@ -16,6 +16,22 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_murilo-e-francisco-adv-8.jpg",
       alt: "Retrato profissional em São Paulo — foto 2",
     },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_gustavo-pereira-13.jpg",
+      alt: "Retrato profissional em São Paulo — foto 3",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_emilio-carazzai-3.jpg",
+      alt: "Retrato profissional em São Paulo — foto 4",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_dr-marcelo-braga-2.jpg",
+      alt: "Retrato profissional em São Paulo — foto 5",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_luciana-ribeiro-4.jpg",
+      alt: "Retrato profissional em São Paulo — foto 6",
+    },
   ],
   "/fotos-corporativas/": [
     {

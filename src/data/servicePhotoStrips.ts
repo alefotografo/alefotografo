@@ -133,8 +133,44 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-para-advogados/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-profissional-de-advogados-4.jpg",
-      alt: "Fotografia para escritórios de advocacia em São Paulo — foto 1",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-de-advogados-4.jpg",
+      alt: "Sócios de escritório de advocacia na entrada da banca em fotografia profissional",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_gg-adv-2.JPG",
+      alt: "Foto de grupo da equipe de advogados do escritório em São Paulo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_retrato-profissional-de-advogados-13.jpg",
+      alt: "Equipe de advogados trabalhando na sala compartilhada do escritório",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_retrato-profissional-de-advogados-15.jpg",
+      alt: "Reunião de sócios advogados ao redor da mesa de negociação",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-de-advogados-3.jpg",
+      alt: "Dois advogados sócios posando no escritório com parede da banca ao fundo",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_dramaria-helena-7.JPG",
+      alt: "Advogada com os braços cruzados na recepção do escritório de advocacia",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_salomao-concursos-177.JPG",
+      alt: "Equipe de advogados reunida em foto institucional no escritório",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_liberius-105.JPG",
+      alt: "Reunião de equipe jurídica com advogado apresentando gráfico na tela",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_liberius-7.JPG",
+      alt: "Advogados e estagiários trabalhando em estações na sala do escritório",
+    },
+    {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-profissional-de-advogados-15.jpg",
+      alt: "Advogado de terno na parede com o nome da banca de advocacia",
     },
   ],
   "/fotos-profissionais-medicos/": [

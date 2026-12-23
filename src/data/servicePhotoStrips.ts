@@ -118,18 +118,12 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
     },
   ],
   "/fotografia-de-produto/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_pizza3.jpg",
-      alt: "Fotografia de produto e still em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130275/foto-de-hamburguer_smash-home-burguer-2-252.jpg",
-      alt: "Fotografia de produto e still em São Paulo — foto 2",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89790/drinks_maestro-63.jpg",
-      alt: "Fotografia de produto e still em São Paulo — foto 3",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-1.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-2.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-6.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_alefotografo-42.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_yoi-35.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89790/fotografo-de-bebidas-em-sao-paulo_fotografia-de-drink-12.jpg",
   ],
   "/fotografia-executiva/": [
     {
@@ -417,30 +411,25 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
 
   "/fotografia-de-premiacoes-e-galas/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-701.jpg",
-      alt: "Premiações e galas em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
-      alt: "Premiações e galas em São Paulo — foto 2",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-699.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_mutant-565.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-667.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_swift-695.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_kc2017-1103.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89025/festa-da-firma-confraternizacoes_ibgc-167.jpg",
   ],
   "/fotografia-de-palestras-e-congressos/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66936/fotografo-de-feiras-de-negocios_conexao-farma-2024-260.JPG",
-      alt: "Palestras e congressos em São Paulo — foto 1",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-184.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_angem-130.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/eventos-corporativos_dasa-107.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/eventos-corporativos_fotografo-de-eventos-corporativos-eventos-pessoas-em-evento-fotos-de-eventos-corporaticos-alefotografo0176.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-palestras-e-congressos-em-sao-paulo_cristalia-latino-farma-convencao-2022-174.jpg",
   ],
   "/fotografia-para-consultorias/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
-      alt: "Consultorias e auditorias em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
-      alt: "Consultorias e auditorias em São Paulo — foto 2",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_contactone-259.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_adv-92.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/retrato-profissional-de-advogados-15.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-4.jpg",
   ],
   "/fotografia-para-faculdades-e-escolas/": [
     {
@@ -503,24 +492,20 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
     },
   ],
   "/fotografia-de-times-e-equipes/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo-em-sao-paulo_salomao-concursos-34.JPG",
-      alt: "Times e equipes em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66911/banco-de-imagem-de-empresa_banco-de-imagens-empresas-negocios-alefotografo-fotografo0001.jpg",
-      alt: "Times e equipes em São Paulo — foto 2",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_gg-adv-2.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_salomao-concursos-177.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotos-para-advogados-em-sao-paulo_adv-62.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_liberius-7.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-10.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-11.jpg",
   ],
   "/fotografia-gastronomica-para-empresas/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_pizza3.jpg",
-      alt: "Gastronomia para empresas em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130275/foto-de-hamburguer_smash-home-burguer-2-252.jpg",
-      alt: "Gastronomia para empresas em São Paulo — foto 2",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-1.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-2.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/fotografo-de-culinaria-em-sao-paulo_peixe-ao-cubo-6.JPG",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66663/culinaria_yoi-35.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89790/fotografo-de-bebidas-em-sao-paulo_fotografia-de-drink-12.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89790/drinks_maestro-74.jpg",
   ],
   "/fotografia-de-inauguracoes-e-lancamentos/": [
     {
@@ -725,13 +710,9 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
     },
   ],
   "/fotografia-para-agencias-de-comunicacao/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-278.jpg",
-      alt: "Agências de comunicação em São Paulo — foto 1",
-    },
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_jantar-e-encontro-febrafar-2024-532.JPG",
-      alt: "Agências de comunicação em São Paulo — foto 2",
-    },
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/169310/ensaio-fotografico-para-dentistas_clinica-dra-luciana-xavier-112.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_ana-lucia-oliveira-di-bartolomeo-2.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/129397/foto-de-perfil-profissional-feminino_mila-rodrigues-da-silva-4.jpg",
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-10.jpg",
   ],
 };

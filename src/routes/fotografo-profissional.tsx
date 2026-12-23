@@ -471,7 +471,8 @@ function FotografoProfissionalPage() {
 
       <section className="border-t border-border">
         <div className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
-          <h2 className="font-display text-2xl font-semibold md:text-4xl">Portfólio de retratos</h2>          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+          <h2 className="font-display text-2xl font-semibold md:text-4xl">Portfólio de retratos</h2>{" "}
+          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
             Exemplos reais de produções em estúdio, em empresas e em locações em São Paulo.
           </p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

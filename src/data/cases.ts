@@ -12,7 +12,9 @@ export type CasePath =
   | "/cases/germed"
   | "/cases/galena"
   | "/cases/bmx-logistica"
-  | "/cases/elac2028";
+  | "/cases/elac2028"
+  | "/cases/britcham-innovate-uk"
+  | "/cases/premio-confeb-2026";
 
 export type CaseSummary = {
   to: CasePath;

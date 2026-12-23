@@ -80,11 +80,13 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as CasesAbradilanRouteImport } from './routes/cases.abradilan'
 import { Route as CasesAtivaLogisticaRouteImport } from './routes/cases.ativa-logistica'
 import { Route as CasesBmxLogisticaRouteImport } from './routes/cases.bmx-logistica'
+import { Route as CasesBritchamInnovateUkRouteImport } from './routes/cases.britcham-innovate-uk'
 import { Route as CasesElac2028RouteImport } from './routes/cases.elac2028'
 import { Route as CasesFiordeRouteImport } from './routes/cases.fiorde'
 import { Route as CasesGalenaRouteImport } from './routes/cases.galena'
 import { Route as CasesGermedRouteImport } from './routes/cases.germed'
 import { Route as CasesNitriflexRouteImport } from './routes/cases.nitriflex'
+import { Route as CasesPremioConfeb2026RouteImport } from './routes/cases.premio-confeb-2026'
 import { Route as CasesRochaEQueirozAdvogadosRouteImport } from './routes/cases.rocha-e-queiroz-advogados'
 import { Route as CasesSqQuimicaRouteImport } from './routes/cases.sq-quimica'
 import { Route as CasesTecnisaRouteImport } from './routes/cases.tecnisa'
@@ -484,6 +486,11 @@ const CasesBmxLogisticaRoute = CasesBmxLogisticaRouteImport.update({
   path: '/cases/bmx-logistica',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesBritchamInnovateUkRoute = CasesBritchamInnovateUkRouteImport.update({
+  id: '/cases/britcham-innovate-uk',
+  path: '/cases/britcham-innovate-uk',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CasesElac2028Route = CasesElac2028RouteImport.update({
   id: '/cases/elac2028',
   path: '/cases/elac2028',
@@ -507,6 +514,11 @@ const CasesGermedRoute = CasesGermedRouteImport.update({
 const CasesNitriflexRoute = CasesNitriflexRouteImport.update({
   id: '/cases/nitriflex',
   path: '/cases/nitriflex',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesPremioConfeb2026Route = CasesPremioConfeb2026RouteImport.update({
+  id: '/cases/premio-confeb-2026',
+  path: '/cases/premio-confeb-2026',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRochaEQueirozAdvogadosRoute =
@@ -690,11 +702,13 @@ export interface FileRoutesByFullPath {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
+  '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -787,11 +801,13 @@ export interface FileRoutesByTo {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
+  '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -886,11 +902,13 @@ export interface FileRoutesById {
   '/cases/abradilan': typeof CasesAbradilanRoute
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
+  '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
+  '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -985,11 +1003,13 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/britcham-innovate-uk'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
+    | '/cases/premio-confeb-2026'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1082,11 +1102,13 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/britcham-innovate-uk'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
+    | '/cases/premio-confeb-2026'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1180,11 +1202,13 @@ export interface FileRouteTypes {
     | '/cases/abradilan'
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
+    | '/cases/britcham-innovate-uk'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
+    | '/cases/premio-confeb-2026'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1279,11 +1303,13 @@ export interface RootRouteChildren {
   CasesAbradilanRoute: typeof CasesAbradilanRoute
   CasesAtivaLogisticaRoute: typeof CasesAtivaLogisticaRoute
   CasesBmxLogisticaRoute: typeof CasesBmxLogisticaRoute
+  CasesBritchamInnovateUkRoute: typeof CasesBritchamInnovateUkRoute
   CasesElac2028Route: typeof CasesElac2028Route
   CasesFiordeRoute: typeof CasesFiordeRoute
   CasesGalenaRoute: typeof CasesGalenaRoute
   CasesGermedRoute: typeof CasesGermedRoute
   CasesNitriflexRoute: typeof CasesNitriflexRoute
+  CasesPremioConfeb2026Route: typeof CasesPremioConfeb2026Route
   CasesRochaEQueirozAdvogadosRoute: typeof CasesRochaEQueirozAdvogadosRoute
   CasesSqQuimicaRoute: typeof CasesSqQuimicaRoute
   CasesTecnisaRoute: typeof CasesTecnisaRoute
@@ -1802,6 +1828,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesBmxLogisticaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/britcham-innovate-uk': {
+      id: '/cases/britcham-innovate-uk'
+      path: '/cases/britcham-innovate-uk'
+      fullPath: '/cases/britcham-innovate-uk'
+      preLoaderRoute: typeof CasesBritchamInnovateUkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/elac2028': {
       id: '/cases/elac2028'
       path: '/cases/elac2028'
@@ -1835,6 +1868,13 @@ declare module '@tanstack/react-router' {
       path: '/cases/nitriflex'
       fullPath: '/cases/nitriflex'
       preLoaderRoute: typeof CasesNitriflexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases/premio-confeb-2026': {
+      id: '/cases/premio-confeb-2026'
+      path: '/cases/premio-confeb-2026'
+      fullPath: '/cases/premio-confeb-2026'
+      preLoaderRoute: typeof CasesPremioConfeb2026RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/rocha-e-queiroz-advogados': {
@@ -2073,11 +2113,13 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAbradilanRoute: CasesAbradilanRoute,
   CasesAtivaLogisticaRoute: CasesAtivaLogisticaRoute,
   CasesBmxLogisticaRoute: CasesBmxLogisticaRoute,
+  CasesBritchamInnovateUkRoute: CasesBritchamInnovateUkRoute,
   CasesElac2028Route: CasesElac2028Route,
   CasesFiordeRoute: CasesFiordeRoute,
   CasesGalenaRoute: CasesGalenaRoute,
   CasesGermedRoute: CasesGermedRoute,
   CasesNitriflexRoute: CasesNitriflexRoute,
+  CasesPremioConfeb2026Route: CasesPremioConfeb2026Route,
   CasesRochaEQueirozAdvogadosRoute: CasesRochaEQueirozAdvogadosRoute,
   CasesSqQuimicaRoute: CasesSqQuimicaRoute,
   CasesTecnisaRoute: CasesTecnisaRoute,

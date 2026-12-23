@@ -29,7 +29,7 @@ export default function HomeBlog() {
               params={{ slug: p.slug }}
               className="group flex flex-col overflow-hidden rounded-sm border border-border bg-surface transition-colors hover:border-ember"
             >
-              <div className="aspect-video overflow-hidden bg-background">
+              <div className="overflow-hidden bg-background">
                 {cover ? (
                   <img
                     src={imgUrl(cover, 480)}
@@ -38,7 +38,7 @@ export default function HomeBlog() {
                     height={270}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="h-auto w-full object-contain"
                   />
                 ) : (
                   <div className="h-full w-full bg-surface" />

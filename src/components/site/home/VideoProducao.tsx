@@ -38,7 +38,7 @@ function VideoFacade({ id, cliente }: { id: string; cliente: string }) {
         loading="lazy"
         decoding="async"
         referrerPolicy="no-referrer"
-        className="h-full w-full object-cover"
+        className="h-full w-full object-contain"
       />
       <span aria-hidden="true" className="absolute inset-0 bg-background/40" />
       <span aria-hidden="true" className="absolute inset-0 flex items-center justify-center">
@@ -89,7 +89,7 @@ export default function VideoProducao() {
             <article key={video.id}>
               <div
                 className="overflow-hidden rounded-sm border border-border bg-surface"
-                style={{ aspectRatio: "16 / 9" }}
+                style={{ aspectRatio: "4 / 3" }}
               >
                 <VideoFacade id={video.id} cliente={video.cliente} />
               </div>

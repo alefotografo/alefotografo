@@ -62,7 +62,7 @@ export default function CaminhosComprador() {
               key={c.titulo}
               className="group relative flex h-full flex-col overflow-hidden rounded-sm border border-border bg-card"
             >
-              <div className="overflow-hidden" style={{ aspectRatio: "4 / 3" }}>
+              <div className="overflow-hidden bg-surface">
                 <SmartImage
                   src={c.img}
                   alt={c.alt}
@@ -71,7 +71,7 @@ export default function CaminhosComprador() {
                   baseWidth={640}
                   sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1279px) calc(33vw - 40px), 400px"
                   placeholderRatio="4 / 3"
-                  className="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
+                  className="h-auto w-full object-contain"
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">

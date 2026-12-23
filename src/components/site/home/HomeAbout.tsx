@@ -7,19 +7,19 @@ export default function HomeAbout() {
     <section className="border-b border-border">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-12 md:gap-16 md:px-8 md:py-28">
         <div className="md:col-span-5">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-surface ring-1 ring-border-strong">
+          <div className="relative overflow-hidden rounded-sm bg-surface ring-1 ring-border-strong">
             <img
               src={imgUrl(
                 "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/PaginaConteudo/alexandre-machado-1.JPG",
                 640,
               )}
               alt="Alexandre Machado, fotógrafo corporativo em São Paulo"
-              width={800}
-              height={1000}
+              width={640}
+              height={841}
               loading="lazy"
               decoding="async"
               fetchPriority="low"
-              className="h-full w-full object-cover"
+              className="h-auto w-full object-contain"
             />
             <div className="absolute -bottom-3 -right-3 hidden h-24 w-24 border border-ember md:block" />
           </div>

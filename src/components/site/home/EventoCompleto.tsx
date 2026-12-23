@@ -72,7 +72,7 @@ export default function EventoCompleto() {
               </p>
             </div>
 
-            <div className="overflow-hidden rounded-sm" style={{ aspectRatio: "3 / 2" }}>
+            <div className="overflow-hidden rounded-sm bg-surface">
               <SmartImage
                 src={FOTO.src}
                 alt={FOTO.alt}
@@ -82,7 +82,7 @@ export default function EventoCompleto() {
                 widths={[400, 640, 900]}
                 sizes="(max-width: 1023px) 100vw, 560px"
                 placeholderRatio="3 / 2"
-                className="h-full w-full object-cover"
+                className="h-auto w-full object-contain"
               />
             </div>
           </div>

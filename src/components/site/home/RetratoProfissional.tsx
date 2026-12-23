@@ -21,11 +21,7 @@ export default function RetratoProfissional() {
         <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-3">
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-1">
             {FOTOS.map((foto) => (
-              <div
-                key={foto.src}
-                className="overflow-hidden rounded-sm"
-                style={{ aspectRatio: "2 / 3" }}
-              >
+              <div key={foto.src} className="overflow-hidden rounded-sm bg-surface">
                 <SmartImage
                   src={foto.src}
                   alt={foto.alt}
@@ -34,8 +30,8 @@ export default function RetratoProfissional() {
                   baseWidth={640}
                   widths={[400, 640, 900]}
                   sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 190px"
-                  placeholderRatio="2 / 3"
-                  className="h-full w-full object-cover object-top"
+                  placeholderRatio={`${foto.w} / ${foto.h}`}
+                  className="h-auto w-full object-contain"
                 />
               </div>
             ))}

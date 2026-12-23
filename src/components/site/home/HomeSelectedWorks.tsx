@@ -30,7 +30,7 @@ export default function HomeSelectedWorks() {
             key={w.src}
             to="/fotografo-corporativo/$slug/"
             params={{ slug: w.gallery }}
-            className="group relative block aspect-[4/3] overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
+            className="group relative block overflow-hidden rounded-sm bg-surface ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
           >
             <img
               src={imgUrl(w.src, 640)}
@@ -42,7 +42,7 @@ export default function HomeSelectedWorks() {
               loading="lazy"
               decoding="async"
               fetchPriority="low"
-              className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              className="h-auto w-full object-contain"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-3 md:p-5">

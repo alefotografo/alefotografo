@@ -13,6 +13,7 @@ export const site = {
   email: "comercial@alefotografo.com.br",
   instagram: "https://www.instagram.com/alefotografo",
   linkedin: "https://www.linkedin.com/in/alefotografo",
+  youtube: "https://www.youtube.com/@alefotografo_oficial",
   originalUrl: "https://alefotografo.com.br",
   cnpj: "03230626/0001-82",
   foundingYear: 1991,

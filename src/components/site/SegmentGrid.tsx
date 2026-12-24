@@ -39,10 +39,10 @@ const SEGMENTS: Segment[] = [
   },
   {
     title: "Saúde",
-    img: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos_driuri-tomaz-de-vasconcelos-7.JPG",
-    alt: "Fotografia profissional para médicos e clínicas",
+    img: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/132060/fotos-profissionais-para-medicos-e-ambientes_nilofrantz-9.jpg",
+    alt: "Fotografia profissional para médicos e clínicas — retrato em consultório",
     width: 1920,
-    height: 1277,
+    height: 1280,
     to: "/fotos-profissionais-medicos/",
     seeLabel: "Ver fotografia para saúde",
   },

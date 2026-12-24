@@ -38,7 +38,7 @@ export const homePosts = [
     // Mesma capa cadastrada no catálogo — repetida aqui porque o recorte mínimo
     // da Home não carrega os dados do post.
     cover:
-      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_helio-martins-borges-filho-4.jpg",
+      "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_yuri-71.jpg",
   },
   {
     slug: "10-lugares-em-sao-paulo-para-tirar-boas-fotos",

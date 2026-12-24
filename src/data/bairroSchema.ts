@@ -105,7 +105,7 @@ export function bairroServiceGraph(args: {
             name: `Qual o prazo de entrega das fotos corporativas ${prep} ${b.nome}?`,
             acceptedAnswer: {
               "@type": "Answer",
-              text: `O prazo padrão é de 5 a 7 dias úteis após a sessão. Para eventos ou urgências, combinar no briefing. As fotos são entregues em alta resolução por link de download, prontas para LinkedIn, site e materiais da empresa.`,
+              text: `O prazo padrão é de até 1 dia útil após a sessão, com imagens tratadas, cor e retoque natural. Para eventos ou urgências, combinar no briefing. As fotos são entregues em alta resolução por link de download, prontas para LinkedIn, site e materiais da empresa.`,
             },
           },
         ],

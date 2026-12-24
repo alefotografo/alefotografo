@@ -19,6 +19,7 @@ import { autoLink } from "@/lib/autoLink";
 import { serviceFor } from "@/lib/serviceMatch";
 import { CASE_PROOF_BY_GALLERY } from "@/data/cases";
 import { CaseProof } from "@/components/site/CaseProof";
+import { SmartImage } from "@/components/site/SmartImage";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 /**
@@ -174,6 +175,30 @@ function CategoryPage() {
   const service = serviceFor(`${cat.title} ${cat.subtitle ?? ""} ${cat.description ?? ""}`);
   const editorial = editorialFor(cat.slug);
 
+  // Fotos reservadas fora da grade (hero + ilustrações de seção) para não se
+  // repetirem na página; fotos extras entram distribuídas na grade.
+  const reserved = new Set(
+    [editorial?.hero?.src, ...(editorial?.sections ?? []).map((s) => s.image?.src)].filter(
+      (src): src is string => Boolean(src),
+    ),
+  );
+  const galleryImages: string[] = [];
+  const galleryAlts: string[] = [];
+  cat.images.forEach((src, i) => {
+    if (reserved.has(src)) return;
+    galleryImages.push(src);
+    galleryAlts.push(`${cat.title} — foto ${i + 1}`);
+  });
+  (editorial?.galleryExtra ?? [])
+    .slice()
+    .sort((a, b) => a.after - b.after)
+    .forEach((extra, k) => {
+      if (galleryImages.includes(extra.src)) return;
+      const pos = Math.min(extra.after + k, galleryImages.length);
+      galleryImages.splice(pos, 0, extra.src);
+      galleryAlts.splice(pos, 0, extra.alt);
+    });
+
   return (
     <>
       <Breadcrumbs
@@ -219,13 +244,29 @@ function CategoryPage() {
               ))}
             </nav>
           )}
+          {editorial?.hero && (
+            <figure className="mt-10">
+              <SmartImage
+                src={editorial.hero.src}
+                alt={editorial.hero.alt}
+                priority
+                baseWidth={1024}
+                width={editorial.hero.width}
+                height={editorial.hero.height}
+                placeholderRatio={`${editorial.hero.width} / ${editorial.hero.height}`}
+                sizes="(max-width: 1280px) 100vw, 1216px"
+                fade={false}
+                className="h-auto w-full rounded-sm ring-1 ring-border"
+              />
+            </figure>
+          )}
         </div>
       </section>
 
       {editorial && editorial.sections.length > 0 && <EditorialBlock data={editorial} />}
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">
-        <Masonry images={cat.images} alt={cat.title} />
+        <Masonry images={galleryImages} alt={galleryAlts} />
 
         {/* Separação de intenção: a galeria é prova visual; a contratação fica na página de serviço. */}
         <div className="mt-12 rounded-sm border border-ember/40 bg-surface p-6 md:p-8">

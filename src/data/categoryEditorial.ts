@@ -13,11 +13,21 @@ import type { Faq } from "@/lib/faqs";
 /** Trecho de parágrafo: texto simples ou link interno contextual. */
 export type Seg = string | { to: string; label: string };
 
+/** Foto editorial com procedência (acervo do próprio site, CDN legado). */
+export interface EditorialImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
 export interface EditorialSection {
   h: string;
   /** Cada item é um parágrafo composto de trechos. */
   paragraphs: Seg[][];
   bullets?: string[];
+  /** Foto ilustrativa da seção, exibida inteira ao lado do texto (sem corte). */
+  image?: EditorialImage;
 }
 
 export interface CategoryEditorial {
@@ -28,6 +38,16 @@ export interface CategoryEditorial {
   /** CTA contextual desta página. */
   ctaLabel: string;
   waMessage: string;
+  /**
+   * Foto de abertura da galeria (exibida inteira logo abaixo do cabeçalho).
+   * Quando presente, a imagem sai da grade para não se repetir na página.
+   */
+  hero?: EditorialImage;
+  /**
+   * Fotos extras inseridas na grade da galeria (ex.: cobertura de eventos
+   * que alimenta o acervo), na posição `after` (índice da grade, 0 = início).
+   */
+  galleryExtra?: (EditorialImage & { after: number })[];
 }
 
 const RETRATO = "/fotografo-corporativo/retrato-corporativo";
@@ -665,6 +685,15 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
   },
   "banco-de-imagens-para-empresas": {
     eyebrow: "Acervo fotográfico da empresa",
+    // Fotos distribuídas ao longo da página (auditoria 24/12/2026): abertura
+    // forte + uma foto inteira por seção + cobertura de eventos na grade —
+    // todas do acervo próprio, fora das capas e da home.
+    hero: {
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ativa-itapevi-108.jpg",
+      alt: "Banco de imagens corporativo — armazém em operação com equipe conferindo volumes",
+      width: 1920,
+      height: 1280,
+    },
     sections: [
       {
         h: "Um acervo planejado para render o ano inteiro",
@@ -676,6 +705,12 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
             "O planejamento é parte do serviço: cada sessão é roteirizada para render variações — horizontal, vertical, close e plano aberto — com o mesmo padrão de luz e linguagem, para o material servir a diferentes formatos ao longo do ano.",
           ],
         ],
+        image: {
+          src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_ala-servicos-187.jpg",
+          alt: "Equipe corporativa reunida à mesa durante sessão de fotos para o acervo da empresa",
+          width: 1920,
+          height: 1280,
+        },
       },
       {
         h: "Operações reais no acervo",
@@ -689,6 +724,35 @@ export const categoryEditorial: Record<string, CategoryEditorial> = {
             ".",
           ],
         ],
+        image: {
+          src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-21.jpg",
+          alt: "Equipe movimentando paletes de caixas na doca durante operação logística fotografada para o acervo",
+          width: 1920,
+          height: 1078,
+        },
+      },
+    ],
+    galleryExtra: [
+      {
+        after: 4,
+        src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_jantar-abradilan-2019-248.jpg",
+        alt: "Palestrante no palco de evento corporativo — cobertura fotográfica que alimenta o acervo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        after: 24,
+        src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/fotografo-de-eventos-corporativos-em-sao-paulo_onemba-brazil-class-2020-227.jpg",
+        alt: "Participantes conversando em mesa de evento corporativo — networking registrado para o acervo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        after: 44,
+        src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66941/eventos-corporativos_fotografo-de-eventos-corporativos-eventos-pessoas-em-evento-fotos-de-eventos-corporaticos-alefotografo0301.jpg",
+        alt: "Plateia lotada em grande evento corporativo — fotorreportagem que compõe o acervo",
+        width: 1920,
+        height: 1280,
       },
     ],
     faqs: [],

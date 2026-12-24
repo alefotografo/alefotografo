@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import type { CategoryEditorial, Seg } from "@/data/categoryEditorial";
 import { waLink } from "@/lib/whatsapp";
 import { useTrackConversion } from "@/hooks/useTrackConversion";
+import { SmartImage } from "@/components/site/SmartImage";
 
 /** Renderiza um parágrafo composto de texto e links internos contextuais. */
 export function Segments({ parts }: { parts: Seg[] }) {
@@ -39,15 +40,42 @@ export function EditorialBlock({ data }: { data: CategoryEditorial }) {
         <div className="mt-8 space-y-12">
           {data.sections.map((s) => (
             <div key={s.h}>
-              <h2 className="font-display text-2xl font-semibold text-balance md:text-3xl">
-                {s.h}
-              </h2>
-              <div className="mt-5 space-y-4">
-                {s.paragraphs.map((parts, i) => (
-                  <p key={i} className="text-base leading-relaxed text-muted-foreground md:text-lg">
-                    <Segments parts={parts} />
-                  </p>
-                ))}
+              {/*
+               * Seção com foto: texto e imagem inteira lado a lado no desktop,
+               * empilhados no mobile. A foto nunca é cortada — a moldura
+               * acompanha a proporção real do arquivo.
+               */}
+              <div className={s.image ? "gap-8 md:grid md:grid-cols-[1fr,360px]" : undefined}>
+                <div>
+                  <h2 className="font-display text-2xl font-semibold text-balance md:text-3xl">
+                    {s.h}
+                  </h2>
+                  <div className="mt-5 space-y-4">
+                    {s.paragraphs.map((parts, i) => (
+                      <p
+                        key={i}
+                        className="text-base leading-relaxed text-muted-foreground md:text-lg"
+                      >
+                        <Segments parts={parts} />
+                      </p>
+                    ))}
+                  </div>
+                </div>
+                {s.image && (
+                  <figure className="mt-6 md:mt-0">
+                    <SmartImage
+                      src={s.image.src}
+                      alt={s.image.alt}
+                      baseWidth={720}
+                      width={s.image.width}
+                      height={s.image.height}
+                      placeholderRatio={`${s.image.width} / ${s.image.height}`}
+                      sizes="(max-width: 768px) 100vw, 360px"
+                      fade={false}
+                      className="h-auto w-full rounded-sm ring-1 ring-border"
+                    />
+                  </figure>
+                )}
               </div>
               {s.bullets && (
                 <ul className="mt-6 grid gap-2 text-sm text-muted-foreground sm:grid-cols-2">

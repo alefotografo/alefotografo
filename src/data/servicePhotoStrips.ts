@@ -245,7 +245,7 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Sócios de escritório de advocacia na entrada da banca em fotografia profissional",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_gg-adv-2.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_gg-adv-2.JPG",
       alt: "Foto de grupo da equipe de advogados do escritório em São Paulo",
     },
     {
@@ -261,19 +261,19 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Dois advogados sócios posando no escritório com parede da banca ao fundo",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_dramaria-helena-7.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_dramaria-helena-7.JPG",
       alt: "Advogada com os braços cruzados na recepção do escritório de advocacia",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_salomao-concursos-177.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_salomao-concursos-177.JPG",
       alt: "Equipe de advogados reunida em foto institucional no escritório",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_liberius-105.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_liberius-105.JPG",
       alt: "Reunião de equipe jurídica com advogado apresentando gráfico na tela",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_em-sao-paulo_liberius-7.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_liberius-7.JPG",
       alt: "Advogados e estagiários trabalhando em estações na sala do escritório",
     },
     {
@@ -620,25 +620,25 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Fotografia do acervo — eventos corporativos fotografo de eventos corporativos eventos pessoas em evento fotos de eventos corporaticos alefotografo0176",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-palestras-e-congressos-em-sao-paulo_cristalia-latino-farma-convencao-2022-174.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_cristalia-latino-farma-convencao-2022-174.jpg",
       alt: "Fotografia do acervo — fotografo de palestras e congressos em sao paulo cristalia latino farma convencao 2022 174",
     },
   ],
   "/fotografia-para-consultorias/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_contactone-259.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_contactone-259.jpg",
       alt: "Fotografia do acervo — fotografia de advogados em sao paulo contactone 259",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_adv-92.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-92.jpg",
       alt: "Fotografia do acervo — fotografia de advogados em sao paulo adv 92",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/retrato-profissional-de-advogados-15.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_retrato-profissional-de-advogados-15.jpg",
       alt: "Fotografia do acervo — retrato profissional de advogados 15",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-4.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia_fotografia-de-advogados-4.jpg",
       alt: "Fotografia do acervo — fotografia de advogados 4",
     },
   ],
@@ -704,27 +704,27 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-de-times-e-equipes/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_gg-adv-2.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_gg-adv-2.JPG",
       alt: "Fotografia do acervo — fotografia de advogados em sao paulo gg adv 2",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_salomao-concursos-177.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_salomao-concursos-177.JPG",
       alt: "Fotografia do acervo — fotografia de advogados em sao paulo salomao concursos 177",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotos-para-advogados-em-sao-paulo_adv-62.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/102590/fotografia-corporativa-em-sao-paulo_adv-62.jpg",
       alt: "Fotografia do acervo — fotos para advogados em sao paulo adv 62",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-de-advogados-em-sao-paulo_liberius-7.JPG",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/130271/fotografia-para-escritorios-de-advocacia-em-sao-paulo_liberius-7.JPG",
       alt: "Fotografia do acervo — fotografia de advogados em sao paulo liberius 7",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-10.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-10.jpg",
       alt: "Fotografia do acervo — fotografo empresarial em sao paulo carriers 10",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-11.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-11.jpg",
       alt: "Fotografia do acervo — fotografo empresarial em sao paulo carriers 11",
     },
   ],
@@ -1038,7 +1038,7 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
       alt: "Fotografia do acervo — foto de perfil profissional feminino mila rodrigues da silva 4",
     },
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/fotografo-empresarial-em-sao-paulo_carriers-10.jpg",
+      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/125396/banco-de-imagens-para-empresas_carriers-10.jpg",
       alt: "Fotografia do acervo — fotografo empresarial em sao paulo carriers 10",
     },
   ],

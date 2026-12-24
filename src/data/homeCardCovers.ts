@@ -43,14 +43,18 @@ export interface CardCover {
  * Zero build, zero commit — a home troca a foto sozinha a cada dia.
  * O deslocamento por card (índice do array) evita que todos os cards
  * sincronizem a mesma cadência.
+ *
+ * `salt` descorrelaciona seções que usam o mesmo pool na mesma página
+ * (ex.: "3 caminhos" × "Soluções" na home): com salt distinto e menor
+ * que o tamanho de cada pool, as duas seções nunca caem na mesma foto.
  */
-export function dailyCover(cover: CardCover): CardCover {
+export function dailyCover(cover: CardCover, salt = 0): CardCover {
   const pool = (CARD_COVER_POOL[cover.card] ?? []).filter((u) => !cover.skip.includes(u));
   if (pool.length === 0) return cover;
   const now = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
   const start = new Date(now.getFullYear(), 0, 0);
   const dayOfYear = Math.floor((now.getTime() - start.getTime()) / 86400000);
-  const idx = (dayOfYear + CARD_COVERS.indexOf(cover)) % pool.length;
+  const idx = (dayOfYear + CARD_COVERS.indexOf(cover) + salt) % pool.length;
   return { ...cover, current: pool[idx] };
 }
 

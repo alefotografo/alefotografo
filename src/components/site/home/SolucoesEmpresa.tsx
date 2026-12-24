@@ -52,8 +52,8 @@ const CARDS = [
       "Produção audiovisual para apresentar empresas, serviços, estruturas, equipes, projetos e cases.",
     slug: null,
     to: "/videos/",
-    img: "https://img.youtube.com/vi/nkHJbeXx5Qo/hqdefault.jpg",
-    alt: "Capa do vídeo institucional da Ativa Logística",
+    img: "https://img.youtube.com/vi/fsx2OBjkzFc/hqdefault.jpg",
+    alt: "Capa do vídeo institucional da BMX Logística",
   },
   {
     title: "Vídeos de Eventos Corporativos",

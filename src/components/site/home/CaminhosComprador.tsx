@@ -5,8 +5,13 @@ import { CARD_COVERS, coverAlt, dailyCover } from "@/data/homeCardCovers";
 // Três entradas por perfil de comprador (direção aprovada em 22/12):
 // retratos executivos / fotografia corporativa / eventos e audiovisual.
 // Capas vêm da mesma rotação diária dos cards da home (homeCardCovers.ts).
+// O salt 7 descorrelaciona esta seção dos cards de "Soluções" (mesma página),
+// garantindo foto diferente em cada seção todos os dias.
 const cover = (card: (typeof CARD_COVERS)[number]["card"]) =>
-  dailyCover(CARD_COVERS.find((c) => c.card === card)!);
+  dailyCover(
+    CARD_COVERS.find((c) => c.card === card)!,
+    7,
+  );
 
 const CAMINHOS = [
   {

@@ -6,6 +6,7 @@ import { faqJsonLd } from "@/lib/faqs";
 import { faqsComerciais } from "@/lib/faqsComerciais";
 import { lazyAfterInteractive } from "@/lib/deferredLazy";
 import HomeHeroNovo from "@/components/site/home/HomeHeroNovo";
+import CaminhosComprador from "@/components/site/home/CaminhosComprador";
 import SolucoesEmpresa from "@/components/site/home/SolucoesEmpresa";
 import { HERO_WEBP_480, HERO_WEBP_SRCSET } from "@/components/site/home/heroAssets";
 
@@ -108,6 +109,7 @@ function Home() {
   return (
     <>
       <HomeHeroNovo />
+      <CaminhosComprador />
       <SolucoesEmpresa />
 
       <Suspense fallback={null}>

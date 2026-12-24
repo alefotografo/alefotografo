@@ -84,7 +84,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Ver ${tile.title} no Instagram`}
-                    className="group relative block aspect-square overflow-hidden rounded-sm bg-black ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
+                    className="group relative block overflow-hidden rounded-sm bg-black ring-1 ring-border transition-all hover:ring-ember focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ember"
                   >
                     <img
                       src={imgUrl(tile.src, 300)}
@@ -92,11 +92,11 @@ export function Footer() {
                       sizes="(max-width: 640px) 25vw, 12vw"
                       alt={tile.title}
                       width={300}
-                      height={300}
+                      height={200}
                       loading="lazy"
                       decoding="async"
                       referrerPolicy="no-referrer"
-                      className="h-full w-full object-cover opacity-90 transition-all duration-500 group-hover:scale-105 group-hover:opacity-100"
+                      className="h-auto w-full object-contain opacity-90 transition-opacity duration-500 group-hover:opacity-100"
                       style={{ contentVisibility: i < 4 ? "visible" : "auto" }}
                     />
 

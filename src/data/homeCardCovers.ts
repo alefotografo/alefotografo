@@ -8,12 +8,12 @@ import { CARD_COVER_POOL } from "@/data/cardCoverPool";
 // fallback e como referência da última foto servida. Fotos vetadas pelo
 // usuário saem do pool (cardCoverPool.ts) ou entram em `skip`.
 //
-// ORIENTAÇÃO (regra de UX): os 4 cards usam slots 4:3 em paisagem — a rotina só
-// seleciona fotos horizontais. O filtro usa src/data/categoryImageDims.json
+// ORIENTAÇÃO (regra de UX): a rotina só seleciona fotos horizontais para
+// manter a grade equilibrada, mas os cards acompanham a proporção real de cada
+// foto, sem crop nem zoom. O filtro usa src/data/categoryImageDims.json
 // (chave = URL completa, valor = [largura, altura]): candidata válida é
-// width >= height. Foto vertical NUNCA entra em capa de card (corte severo
-// prejudica o enquadramento do retrato). A orientação exigida por card fica
-// registrada no campo `orientation` abaixo.
+// width >= height. A orientação exigida por card fica registrada no campo
+// `orientation` abaixo.
 //
 // IMPORTANTE: não importar categoryImages.json nem categoryImageDims.json aqui —
 // juntos pesam ~500 KB e iriam parar no bundle da home. As listas só são lidas

@@ -93,7 +93,7 @@ export function SegmentGrid() {
               key={s.title}
               className="group relative flex flex-col overflow-hidden rounded-sm border border-border bg-surface transition-colors hover:border-ember"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-background">
+              <div className="relative overflow-hidden bg-background">
                 <img
                   src={imgUrl(s.img, 480)}
                   alt={s.alt}
@@ -101,7 +101,7 @@ export function SegmentGrid() {
                   height={s.height}
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  className="h-auto w-full object-contain"
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">

@@ -317,9 +317,9 @@ export const postSeo: Record<string, PostSeo> = {
       "O horário da captação muda o impacto das imagens externas. Entenda por que golden hour e blue hour valorizam fachadas, estruturas e sedes de empresa.",
   },
   "foto-e-video-juntos-producao-integrada": {
-    title: "Foto e Vídeo Juntos: Produção Integrada",
+    title: "Foto e Vídeo na Mesma Produção: Como Planejar",
     description:
-      "Produzir foto e vídeo separados custa mais e gera materiais que não conversam. Veja as vantagens de planejar as duas entregas numa única produção.",
+      "Veja quando integrar foto e vídeo, como organizar a sequência de captação e quais entregas definir sem comprometer nenhuma das linguagens.",
   },
   "fotografia-visita-tecnica-clientes-planta": {
     title: "Fotografia de Visita Técnica de Clientes",
@@ -357,9 +357,9 @@ export const postSeo: Record<string, PostSeo> = {
       "Registrar capacitações prova o investimento em pessoas, aumenta a adesão aos próximos programas e alimenta o employer branding. Veja o que fotografar.",
   },
   "fotografo-pontual-ou-parceiro-continuo": {
-    title: "Fotógrafo Pontual ou Parceiro Contínuo?",
+    title: "Fotógrafo Pontual ou Parceiro Contínuo: Como Decidir",
     description:
-      "Trocar de fotógrafo a cada projeto custa consistência e tempo. Veja o que muda quando o profissional já conhece a empresa, o time e os seus padrões.",
+      "Compare contratação pontual e continuidade na fotografia corporativa e veja como documentar padrões sem criar dependência do fornecedor.",
   },
   "fotografia-premiacoes-cerimonias-corporativas": {
     title: "Fotografia de Premiações e Cerimônias",
@@ -487,9 +487,9 @@ export const postSeo: Record<string, PostSeo> = {
       "A foto profissional aumenta o valor percebido do veículo e acelera a venda. Veja o que muda entre a foto de pátio e a imagem feita com produção.",
   },
   "custo-real-contratar-fotografia-menor-preco": {
-    title: "O Custo Real de Contratar Fotografia Barata",
+    title: "Fotografia Corporativa pelo Menor Preço: Custos Ocultos",
     description:
-      "Contratar pelo menor preço costuma gerar retrabalho, atraso e material inutilizável. Entenda o custo total de uma produção fotográfica malsucedida.",
+      "Antes de escolher a menor proposta, avalie agendas, momentos irrepetíveis, escopo e riscos que podem ficar fora do preço da fotografia.",
   },
   "fotografia-laboratorios-industria-farmaceutica": {
     title: "Fotografia para Laboratórios e Farmacêutica",
@@ -607,9 +607,9 @@ export const postSeo: Record<string, PostSeo> = {
       "Luz, cor, enquadramento e tom padronizados dão consistência à marca em todos os canais. Veja como construir o guia de estilo visual da sua empresa.",
   },
   "como-comparar-orcamentos-fotografia-corporativa": {
-    title: "Como Comparar Orçamentos de Fotografia",
+    title: "Como Comparar Orçamentos de Fotografia Corporativa",
     description:
-      "Orçamentos de fotografia variam muito e nem sempre comparam a mesma coisa. Veja os critérios que revelam o que está realmente incluso em cada proposta.",
+      "Use um briefing único e uma tabela de escopo para comparar propostas de fotografia corporativa por adequação, clareza, risco e preço.",
   },
   "direitos-uso-licenca-imagem-corporativa": {
     title: "Direitos de Uso e Licença de Imagem Corporativa",
@@ -647,9 +647,9 @@ export const postSeo: Record<string, PostSeo> = {
       "Mostrar o rosto da equipe na proposta reduz o risco percebido e aumenta a confiança no fechamento. Veja por que a foto certa faz diferença na venda.",
   },
   "headshots-equipe-escala-50-colaboradores-um-dia": {
-    title: "Headshots de Equipe: 50+ Pessoas em Um Dia",
+    title: "Retratos de Equipe na Empresa: Como Organizar em Escala",
     description:
-      "É possível padronizar headshots de 50 ou mais colaboradores em um único dia, com a mesma luz e estética, sem travar a operação. Veja como funciona.",
+      "Organize retratos corporativos da equipe com referência visual, fluxo de atendimento, direção individual e arquivos identificados para novas sessões.",
   },
   "fotografia-pitch-deck-apresentacoes-investidores": {
     title: "Fotografia para Pitch Deck e Investidores",
@@ -1026,9 +1026,9 @@ export const postSeo: Record<string, PostSeo> = {
       "Roupas, acessórios, cuidados pessoais e o checklist completo do que levar (e do que deixar em casa) no dia do ensaio corporativo para nada dar errado.",
   },
   "como-contratar-fotografo-para-confraternizacao-de-fim-de-ano": {
-    title: "Como Contratar Fotógrafo para Confraternização de Fim de Ano",
+    title: "Como Contratar Fotógrafo para a Confraternização da Empresa",
     description:
-      "Dezembro é o mês em que todo fotógrafo corporativo bom fecha a agenda. Quando contratar, o que pedir no briefing e como garantir cobertura completa da confraternização — do brinde ao grupo completo.",
+      "Saiba o que informar no briefing, como dimensionar a cobertura e quais pontos fechar por escrito ao contratar fotógrafo para a confraternização.",
   },
   "sorriso-no-retrato-corporativo-quando-sorrir-e-quando-nao": {
     title: "Sorriso no Retrato Corporativo: Quando Sorrir",
@@ -1046,9 +1046,9 @@ export const postSeo: Record<string, PostSeo> = {
       "Home office deixou o site e o LinkedIn da empresa com fotos de 2019. Como atualizar o retrato do time distribuído sem juntar todo mundo no mesmo dia — e o que fazer com quem está em outra cidade.",
   },
   "quanto-custa-fotografo-para-evento-de-fim-de-ano-em-sao-paulo": {
-    title: "Quanto Custa Fotógrafo para Evento de Fim de Ano em SP",
+    title: "Quanto Custa Fotógrafo para Confraternização em São Paulo?",
     description:
-      "Os fatores que definem o preço de um fotógrafo para confraternização e evento de fim de ano em São Paulo: horas de cobertura, equipe, impressão na hora e entrega — com faixas de referência para orçar.",
+      "Entenda o que influencia o preço da fotografia de confraternização em São Paulo e envie um briefing para comparar propostas sem itens ocultos.",
   },
   "os-5-erros-na-foto-de-perfil-do-linkedin": {
     title: "5 Erros na Foto de Perfil do LinkedIn",
@@ -1076,19 +1076,19 @@ export const postSeo: Record<string, PostSeo> = {
       "Correção de cor, tratamento de pele, ajuste de fundo e o limite ético: o que a edição profissional faz nas fotos corporativas e onde ela não pode passar.",
   },
   "retrato-de-diretoria-como-organizar-a-foto-do-conselho": {
-    title: "Retrato de Diretoria: Como Organizar a Foto do Conselho",
+    title: "Foto de Diretoria e Conselho: Como Organizar o Retrato",
     description:
-      "Hierarquia sem rigidez: como posicionar diretoria e conselho na foto oficial — quem fica onde, alturas, profundidade e os detalhes que separam foto de relatório anual de foto de formatura.",
+      "Veja como planejar a foto de diretoria e conselho: uso, enquadramento, posição das pessoas, vestuário e logística para a sessão institucional.",
   },
   "video-institucional-quanto-custa-e-o-que-inclui": {
-    title: "Vídeo Institucional: Quanto Custa e O que Inclui",
+    title: "Vídeo Institucional: Quanto Custa e Como Comparar Propostas",
     description:
-      "Depoimentos, bastidores, drone e a pergunta do custo: o que compõe um vídeo institucional profissional, como é o roteiro mínimo e como orçar sem susto.",
+      "Entenda o que influencia o custo de um vídeo institucional, como preparar o roteiro e quais itens comparar antes de contratar a produção.",
   },
   "fotos-de-aniversario-de-empresa-o-que-nao-pode-faltar": {
-    title: "Fotos de Aniversário de Empresa: Checklist dos Momentos",
+    title: "Fotos de Aniversário de Empresa: Checklist da Cobertura",
     description:
-      "Bolo, discurso, time completo e o brinde: a checklist dos momentos-chave da cobertura de aniversário corporativo — do coffee da manhã à festa de fim de dia.",
+      "Monte a cobertura do aniversário da empresa com um checklist de ambiente, discursos, homenagens, equipe e fotos para os canais de comunicação.",
   },
   "foto-de-perfil-do-whatsapp-para-empresarios-o-que-usar": {
     title: "Foto de Perfil do WhatsApp para Empresários",

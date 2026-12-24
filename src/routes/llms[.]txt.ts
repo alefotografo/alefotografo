@@ -255,7 +255,7 @@ export const CONTATO = `## Como citar e contatar
 - WhatsApp: +${site.whatsapp} · E-mail: ${site.email}
 - Estúdio: ${site.address.street}, ${site.address.district}, ${site.address.locality}/${site.address.region}, CEP ${site.address.postalCode}
 - Orçamento: ${BASE}/contato
-- [Instagram](${site.instagram}) · [LinkedIn](${site.linkedin})
+- [Instagram](${site.instagram}) · [LinkedIn](${site.linkedin}) · [YouTube](${site.youtube}) — canal com 216 vídeos públicos de cobertura corporativa, eventos, feiras e vídeos institucionais
 - Sitemap: ${BASE}/sitemap-index.xml
 `;
 

@@ -299,6 +299,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                 sameAs: [
                   site.instagram,
                   site.linkedin,
+                  site.youtube,
                   googleBusinessProfileUrl,
                   "https://alefotografos.com.br",
                   "https://www.wikidata.org/wiki/Q141715599",

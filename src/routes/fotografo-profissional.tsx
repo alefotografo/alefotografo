@@ -135,7 +135,7 @@ const pageFaqs: Faq[] = [
   },
   {
     q: "Você atende fora de São Paulo capital?",
-    a: "Sim. O estúdio fica na Alameda Santos, 1165 (Bela Vista), e a base de atendimento é São Paulo e Grande São Paulo, incluindo o ABC. Produções em outras cidades e no exterior são orçadas com deslocamento — como a cobertura internacional da conferência eLAC2028.",
+    a: "Sim. O estúdio fica na Alameda Santos, 1165 (Bela Vista), e a base de atendimento é São Paulo e Grande São Paulo, incluindo o ABC. Produções em outras cidades e no exterior são orçadas com deslocamento — como a cobertura da conferência internacional eLAC2028, realizada em São Paulo.",
   },
   {
     q: "Em quanto tempo recebo as fotos?",
@@ -385,7 +385,7 @@ function FotografoProfissionalPage() {
         </h2>
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
           A imagem da sua empresa ou do seu cargo circula antes de você: no LinkedIn, no site, na
-          imprensa. Estes são os critérios que separam um profissional seniores de um iniciante — e
+          imprensa. Estes são os critérios que separam um profissional sênior de um iniciante — e
           que você pode verificar antes de contratar.
         </p>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

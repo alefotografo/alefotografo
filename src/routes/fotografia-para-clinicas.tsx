@@ -260,7 +260,7 @@ function FotografiaParaClinicasPage() {
           </h1>
           <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
             Ambientes, equipe, equipamentos e retratos dos profissionais — imagens reais que geram
-            confiança antes do primeiro contato do paciente. Produção por {site.fullName}, com 30
+            confiança antes do primeiro contato do paciente. Produção por {site.fullName}, com 35
             anos fotografando empresas e clínicas na Grande São Paulo.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

@@ -330,7 +330,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       itemOffered: {
                         "@type": "Service",
                         name: "Retrato individual",
-                        provider: { "@id": "https://www.alefotografo.com.br/#business" },
+                        provider: { "@id": "https://alefotografo.com.br/#business" },
                       },
                       areaServed: { "@type": "City", name: "São Paulo" },
                     },
@@ -349,7 +349,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       itemOffered: {
                         "@type": "Service",
                         name: "Sessão de equipe",
-                        provider: { "@id": "https://www.alefotografo.com.br/#business" },
+                        provider: { "@id": "https://alefotografo.com.br/#business" },
                       },
                     },
                     {
@@ -367,7 +367,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       itemOffered: {
                         "@type": "Service",
                         name: "Evento corporativo",
-                        provider: { "@id": "https://www.alefotografo.com.br/#business" },
+                        provider: { "@id": "https://alefotografo.com.br/#business" },
                       },
                     },
                     {
@@ -378,7 +378,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       itemOffered: {
                         "@type": "Service",
                         name: "Banco de imagens corporativo",
-                        provider: { "@id": "https://www.alefotografo.com.br/#business" },
+                        provider: { "@id": "https://alefotografo.com.br/#business" },
                       },
                     },
                     {
@@ -389,7 +389,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                       itemOffered: {
                         "@type": "Service",
                         name: "Vídeo institucional",
-                        provider: { "@id": "https://www.alefotografo.com.br/#business" },
+                        provider: { "@id": "https://alefotografo.com.br/#business" },
                       },
                     },
                   ],

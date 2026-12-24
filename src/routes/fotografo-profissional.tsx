@@ -296,55 +296,62 @@ function FotografoProfissionalPage() {
     <>
       <Breadcrumbs items={[{ label: "Início", to: "/" }, { label: "Fotógrafo profissional" }]} />
 
-      <section className="relative overflow-hidden border-b border-border">
-        {heroImg && (
-          <div className="absolute inset-0 -z-10">
-            <img
-              src={imgUrl(heroImg, 1440)}
-              srcSet={imgSrcSet(heroImg)}
-              alt="Fotógrafo profissional em São Paulo — Alexandre Machado em produção corporativa"
-              width={1600}
-              height={1067}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-              sizes="100vw"
-              className="h-full w-full object-cover opacity-40"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/50" />
+      <section className="border-b border-border">
+        <div className="relative">
+          {heroImg && (
+            <figure className="relative m-0">
+              <img
+                src={imgUrl(heroImg, 1440)}
+                srcSet={imgSrcSet(heroImg)}
+                alt="Fotógrafo profissional em São Paulo — Alexandre Machado em produção corporativa"
+                width={1600}
+                height={1067}
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+                sizes="100vw"
+                className="block h-auto w-full"
+              />
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-background via-background/85 to-background/40 xl:block"
+              />
+            </figure>
+          )}
+          <div className="xl:absolute xl:inset-0 xl:flex xl:items-center">
+            <div className="mx-auto w-full max-w-7xl px-5 py-20 md:px-8 md:py-28">
+              <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-ember">
+                Fotógrafo profissional em São Paulo
+              </p>
+              <h1 className="max-w-4xl font-display text-4xl font-semibold leading-tight text-balance md:text-6xl">
+                Fotógrafo Profissional em São Paulo — 35 Anos de Ofício
+              </h1>
+              <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
+                Eu sou Alexandre Machado e fotografo pessoalmente: retratos de executivos, eventos
+                corporativos, indústria, logística e vídeo institucional. Sem terceirização, com
+                entrega em até 1 dia útil e reputação pública verificável.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a
+                  href={waLink(WA_MAIN)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex rounded-sm bg-ember px-6 py-3 text-sm font-medium text-accent-foreground hover:bg-ember-glow"
+                >
+                  Solicitar orçamento no WhatsApp
+                </a>
+                <Link
+                  to="/portfolio/"
+                  className="inline-flex rounded-sm border border-border-strong px-6 py-3 text-sm font-medium hover:border-ember"
+                >
+                  Ver portfólio completo
+                </Link>
+              </div>
+              <p className="mt-6 text-sm text-muted-foreground">
+                200+ empresas · 300+ executivos · Nota 4,9 (146 avaliações no Google) · Desde 1991
+              </p>
+            </div>
           </div>
-        )}
-        <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
-          <p className="mb-4 text-xs font-medium uppercase tracking-[0.25em] text-ember">
-            Fotógrafo profissional em São Paulo
-          </p>
-          <h1 className="max-w-4xl font-display text-4xl font-semibold leading-tight text-balance md:text-6xl">
-            Fotógrafo Profissional em São Paulo — 35 Anos de Ofício
-          </h1>
-          <p className="mt-6 max-w-2xl text-muted-foreground md:text-lg">
-            Eu sou Alexandre Machado e fotografo pessoalmente: retratos de executivos, eventos
-            corporativos, indústria, logística e vídeo institucional. Sem terceirização, com entrega
-            em até 1 dia útil e reputação pública verificável.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={waLink(WA_MAIN)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex rounded-sm bg-ember px-6 py-3 text-sm font-medium text-accent-foreground hover:bg-ember-glow"
-            >
-              Solicitar orçamento no WhatsApp
-            </a>
-            <Link
-              to="/portfolio/"
-              className="inline-flex rounded-sm border border-border-strong px-6 py-3 text-sm font-medium hover:border-ember"
-            >
-              Ver portfólio completo
-            </Link>
-          </div>
-          <p className="mt-6 text-sm text-muted-foreground">
-            200+ empresas · 300+ executivos · Nota 4,9 (146 avaliações no Google) · Desde 1991
-          </p>
         </div>
       </section>
 

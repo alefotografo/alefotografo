@@ -3,6 +3,16 @@ import type {} from "@tanstack/react-start";
 import { categories, videos, posts } from "@/data/catalog";
 import { bairros } from "@/data/bairros";
 import { REDIRECTED_CATEGORY_SLUGS } from "@/lib/legacy-redirects";
+// R6 — lastmod real por página, gerado do histórico git dos arquivos-fonte
+// por scripts/gen-sitemap-lastmod.mjs (rodar e commitar a cada release).
+import sitemapLastmod from "@/data/sitemapLastmod.json";
+
+// Páginas fora de foco (decisão do dono): prioridade podada no sitemap.
+const LOW_PRIORITY_PATHS = new Set([
+  "/ensaio-fotografico-feminino-sp/",
+  "/totem-fotografico-para-eventos/",
+  "/fotografia-gastronomica-para-empresas/",
+]);
 
 // Base URL do site publicado. Atualize se mudar o domínio final.
 const BASE_URL = "https://alefotografo.com.br";
@@ -43,9 +53,15 @@ export const Route = createFileRoute("/sitemap.xml")({
   server: {
     handlers: {
       GET: async () => {
-        // Data da última atualização significativa das páginas core (schema, títulos, speakable).
+        // Fallback para URLs ainda não mapeadas no JSON gerado (posts usam a
+        // data de publicação — ver abaixo).
         const CORE_LASTMOD = "2026-10-13";
         const CASES_LASTMOD = "2026-10-13";
+        // lastmod real por URL (R6): substitui as constantes quando há data
+        // medida do histórico git; prioridade podada nas páginas fora de foco.
+        const lm = (path: string, fallback: string) =>
+          (sitemapLastmod as Record<string, string>)[path] ?? fallback;
+        const prio = (path: string, p: string) => (LOW_PRIORITY_PATHS.has(path) ? "0.5" : p);
 
         const entries: SitemapEntry[] = [
           { path: "/", lastmod: CORE_LASTMOD, changefreq: "weekly", priority: "1.0" },
@@ -477,6 +493,13 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.7",
           })),
         ];
+
+        // R6 — aplica lastmod real e prioridade podada. Posts do blog mantêm
+        // a data de publicação (não constam no mapa, caem no fallback).
+        for (const e of entries) {
+          e.lastmod = lm(e.path, e.lastmod ?? CORE_LASTMOD);
+          e.priority = prio(e.path, e.priority ?? "0.7");
+        }
 
         const urls = entries.map((e) =>
           [

@@ -123,6 +123,9 @@ const cfg: ServicePageConfig = {
     "fotografo-festa-de-confraternizacao",
     "totem-fotografico-totem-mania",
   ],
+  heroSrc:
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90046/fotografo-de-eventos-corporativos_hinode-293.jpg",
+  heroAlt: "Palestrante no palco de evento corporativo em São Paulo",
   caseLinks: [
     {
       to: "/cases/abradilan",

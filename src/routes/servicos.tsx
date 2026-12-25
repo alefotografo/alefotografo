@@ -118,6 +118,26 @@ function cover(slug: string, fallback = ""): string {
   return categories.find((c) => c.slug === slug)?.cover ?? fallback;
 }
 
+/* Slugs exibidos nas seções curadas (principais + por segmento): a grade de
+   especialidades os omite para não repetir a mesma capa na página. */
+const FEATURED_SLUGS = new Set([
+  "fotografo-de-retratos-profissionais",
+  "fotografia-corporativa-em-sao-paulo",
+  "fotografo-de-retratos-corporativos",
+  "retrato-corporativo",
+  "fotografo-de-eventos-corporativos",
+  "banco-de-imagens-para-empresas",
+  "fotos-profissionais-para-medicos",
+  "fotos-para-clinicas-medicas",
+  "fotografia-para-escritorios-de-advocacia",
+  "fotografia-industrial",
+  "fotografia-industrial-em-sp",
+  "fotografo-feiras-stands",
+  "fotografo-de-grupos-times-e-equipes",
+  "fotografo-de-arquitetura-e-interiores",
+  "fotografo-de-culinaria",
+]);
+
 const PRINCIPAIS: ServiceCard[] = [
   {
     title: "Foto profissional",
@@ -203,7 +223,7 @@ const PUBLICOS: ServiceCard[] = [
   {
     title: "Obras e construção",
     line: "Acompanhamento datado de etapas.",
-    cover: cover("fotografia-industrial"),
+    cover: cover("fotografia-industrial-em-sp"),
     link: { kind: "route", to: "/fotografia-de-construcao/" },
   },
   {
@@ -340,7 +360,7 @@ function ServicosPage() {
         </div>
         <div className="mt-8 grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
           {categories
-            .filter((c) => !REDIRECTED_CATEGORY_SLUGS.has(c.slug))
+            .filter((c) => !REDIRECTED_CATEGORY_SLUGS.has(c.slug) && !FEATURED_SLUGS.has(c.slug))
             .map((c) => (
               <Link
                 key={c.slug}

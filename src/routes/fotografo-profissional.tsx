@@ -258,8 +258,8 @@ const WA_MAIN =
 // Mesmas fotos já inspecionadas nas rodadas de curadoria — galerias 90047 e 129397.
 const stripMeioFotografoProfissional: { src: string; alt: string }[] = [
   {
-    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-27.jpg",
-    alt: "Retrato corporativo em estúdio — fotógrafo profissional em São Paulo",
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_paulo-henrique-gomes-camara-8.jpg",
+    alt: "Retrato profissional masculino em estúdio — fotógrafo profissional em São Paulo",
   },
   {
     src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografia-de-retrato-profissional-em-sao-paulo_dr-marcelo-braga-3.jpg",
@@ -273,7 +273,7 @@ const stripMeioFotografoProfissional: { src: string; alt: string }[] = [
 
 const stripFimFotografoProfissional: { src: string; alt: string }[] = [
   {
-    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-30.jpg",
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/retratos-corporativos-em-sao-paulo_eduardo-5.jpg",
     alt: "Retrato corporativo em ambiente de trabalho — São Paulo",
   },
   {
@@ -281,8 +281,8 @@ const stripFimFotografoProfissional: { src: string; alt: string }[] = [
     alt: "Retrato profissional feminino em estúdio — médica",
   },
   {
-    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_retratos-corporativos-14.jpg",
-    alt: "Retrato corporativo externo — fotógrafo profissional",
+    src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/90047/fotografo-de-retratos-corporativos_yuri-71.jpg",
+    alt: "Retrato corporativo com braços cruzados — fotógrafo profissional",
   },
 ];
 
@@ -290,7 +290,12 @@ function FotografoProfissionalPage() {
   const gallery = GALLERY_SLUGS.map((slug) => categories.find((c) => c.slug === slug)).filter(
     (c): c is NonNullable<typeof c> => Boolean(c?.cover),
   );
-  const heroImg = gallery[0]?.cover;
+  /* Hero dedicado (não repete a capa helio-martins-borges-filho-4, que fica
+     como capa da galeria "retrato-corporativo" e é o hero da página
+     /foto-profissional/ — regra: nenhuma foto repetida na página nem de capa
+     entre as duas páginas). */
+  const heroImg =
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66874/retrato-corporativo_helio-martins-borges-filho-8.jpg";
 
   return (
     <>

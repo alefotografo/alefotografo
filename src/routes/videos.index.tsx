@@ -168,8 +168,16 @@ function VideosIndex() {
   }, [q]);
 
   const grouped = useMemo<Group[]>(() => {
+    /* Regra: nenhuma capa repetida na página — vídeos já exibidos como thumb
+       (showreel, tipos e serviços) saem do grid do portfólio. */
+    const usedSlugs = new Set<string>([
+      showreel.slug,
+      ...TIPOS.map((t) => t.thumbSlug),
+      ...SERVICOS.map((s) => s.thumbSlug),
+    ]);
     const buckets = new Map<string, typeof videos>(GROUP_DEFS.map((g) => [g.id, []]));
     for (const v of videos) {
+      if (usedSlugs.has(v.slug)) continue;
       const text = `${v.title} ${v.subtitle ?? ""}`;
       const match =
         GROUP_DEFS.find((g) => g.id === "reels" && g.test(text)) ??
@@ -185,7 +193,7 @@ function VideosIndex() {
       blurb: g.blurb,
       items: buckets.get(g.id)!,
     })).filter((g) => g.items.length > 0);
-  }, []);
+  }, [showreel]);
 
   const activeGroup = grouped.find((g) => g.id === active) ?? grouped[0];
 

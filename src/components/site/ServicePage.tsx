@@ -40,6 +40,9 @@ export interface ServicePageConfig {
   ondeUsar: string[];
   comoFunciona: { h: string; p: string }[];
   gallerySlugs: string[];
+  /** Hero dedicado: quando definido, substitui a capa da 1ª galeria (evita repetir a capa do card). */
+  heroSrc?: string;
+  heroAlt?: string;
   /** Cases comerciais nomeados relacionados a este serviço (ex.: /cases/...). */
   caseLinks?: { to: string; label: string; desc: string }[];
   faqs: Faq[];
@@ -127,8 +130,16 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
   const gallery = cfg.gallerySlugs
     .map((slug) => categories.find((c) => c.slug === slug))
     .filter((c): c is NonNullable<typeof c> => Boolean(c?.cover));
-  const heroImg = gallery[0]?.cover;
+  const heroImg = cfg.heroSrc ?? gallery[0]?.cover;
   const deliveryKind = deliveryKindForPath(cfg.path);
+
+  /* Regra do site: nenhuma foto repetida na mesma página. A faixa de fotos
+     nunca repete o hero nem as capas dos cards de galeria, e é dividida em
+     duas metades (antes renderizava duas vezes, duplicando as fotos). */
+  const usedSrcs = new Set<string>(gallery.map((c) => c.cover as string));
+  if (heroImg) usedSrcs.add(heroImg);
+  const strip = (SERVICE_PHOTO_STRIPS[cfg.path] ?? []).filter((p) => !usedSrcs.has(p.src));
+  const stripMid = Math.ceil(strip.length / 2);
 
   return (
     <>
@@ -140,7 +151,7 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
             <img
               src={imgUrl(heroImg, 1440)}
               srcSet={imgSrcSet(heroImg)}
-              alt={`${cfg.h1} — São Paulo`}
+              alt={cfg.heroAlt ?? `${cfg.h1} — São Paulo`}
               width={1600}
               height={1067}
               loading="eager"
@@ -246,7 +257,7 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
         </div>
       </section>
 
-      <PhotoStrip photos={(SERVICE_PHOTO_STRIPS[cfg.path] ?? []).slice(1)} />
+      <PhotoStrip photos={strip.slice(0, stripMid)} />
 
       <section className="border-y border-border bg-surface">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 md:px-8 md:py-20">
@@ -279,7 +290,7 @@ export function ServicePage({ cfg }: { cfg: ServicePageConfig }) {
       <FormatsTable items={cfg.formats} />
 
       <div className="pb-4">
-        <PhotoStrip photos={SERVICE_PHOTO_STRIPS[cfg.path] ?? []} />
+        <PhotoStrip photos={strip.slice(stripMid)} />
       </div>
 
       <section className="mx-auto max-w-7xl px-5 py-16 md:px-8 md:py-20">

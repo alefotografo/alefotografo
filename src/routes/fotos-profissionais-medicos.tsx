@@ -122,6 +122,9 @@ const cfg: ServicePageConfig = {
     "fotos-profissionais-para-medicos",
     "fotografia-institucional-em-saopaulo",
   ],
+  heroSrc:
+    "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/152987/retratos-de-medicos_drjeferson-de-melo-carrilho-1.JPG",
+  heroAlt: "Médico em retrato profissional — fotos para médicos e clínicas em São Paulo",
   faqs: [
     {
       q: "Fazem fotos para médicos e clínicas?",

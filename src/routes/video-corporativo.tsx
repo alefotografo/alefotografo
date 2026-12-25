@@ -280,8 +280,8 @@ function VideoCorporativo() {
           </p>
           <p className="mt-6 max-w-3xl text-muted-foreground text-pretty">
             Cada produção começa pelo objetivo comercial: o que o vídeo precisa resolver, onde ele
-            será usado e quem vai assistir. A partir daí definimos formato, roteiro e cronograma —
-            e o mesmo material rende a versão principal e os cortes para cada canal.
+            será usado e quem vai assistir. A partir daí definimos formato, roteiro e cronograma — e
+            o mesmo material rende a versão principal e os cortes para cada canal.
           </p>
         </div>
       </section>

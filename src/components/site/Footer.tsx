@@ -226,7 +226,7 @@ export function Footer() {
           </h2>
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li>
-              <Link to="/videos/" className="hover:text-foreground">
+              <Link to="/video-corporativo/" className="hover:text-foreground">
                 Vídeo corporativo
               </Link>
             </li>

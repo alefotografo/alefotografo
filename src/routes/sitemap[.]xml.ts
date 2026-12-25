@@ -431,6 +431,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           },
           { path: "/videos/", lastmod: CORE_LASTMOD, changefreq: "weekly", priority: "0.9" },
           {
+            path: "/video-corporativo/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "weekly",
+            priority: "0.9",
+          },
+          {
             path: "/video-institucional/",
             lastmod: CORE_LASTMOD,
             changefreq: "weekly",

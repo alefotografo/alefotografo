@@ -70,6 +70,7 @@ import { Route as SitemapVideosDotxmlRouteImport } from './routes/sitemap-videos
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SobreRouteImport } from './routes/sobre'
 import { Route as TotemFotograficoParaEventosRouteImport } from './routes/totem-fotografico-para-eventos'
+import { Route as VideoCorporativoRouteImport } from './routes/video-corporativo'
 import { Route as VideoDeEventosCorporativosRouteImport } from './routes/video-de-eventos-corporativos'
 import { Route as VideoInstitucionalRouteImport } from './routes/video-institucional'
 import { Route as VideoParaFeirasEStandsRouteImport } from './routes/video-para-feiras-e-stands'
@@ -81,12 +82,14 @@ import { Route as CasesAbradilanRouteImport } from './routes/cases.abradilan'
 import { Route as CasesAtivaLogisticaRouteImport } from './routes/cases.ativa-logistica'
 import { Route as CasesBmxLogisticaRouteImport } from './routes/cases.bmx-logistica'
 import { Route as CasesBritchamInnovateUkRouteImport } from './routes/cases.britcham-innovate-uk'
+import { Route as CasesBritchamInnovateUk2RouteImport } from './routes/cases.britcham-innovate-uk 2'
 import { Route as CasesElac2028RouteImport } from './routes/cases.elac2028'
 import { Route as CasesFiordeRouteImport } from './routes/cases.fiorde'
 import { Route as CasesGalenaRouteImport } from './routes/cases.galena'
 import { Route as CasesGermedRouteImport } from './routes/cases.germed'
 import { Route as CasesNitriflexRouteImport } from './routes/cases.nitriflex'
 import { Route as CasesPremioConfeb2026RouteImport } from './routes/cases.premio-confeb-2026'
+import { Route as CasesPremioConfeb20262RouteImport } from './routes/cases.premio-confeb-2026 2'
 import { Route as CasesRochaEQueirozAdvogadosRouteImport } from './routes/cases.rocha-e-queiroz-advogados'
 import { Route as CasesSqQuimicaRouteImport } from './routes/cases.sq-quimica'
 import { Route as CasesTecnisaRouteImport } from './routes/cases.tecnisa'
@@ -435,6 +438,11 @@ const TotemFotograficoParaEventosRoute =
     path: '/totem-fotografico-para-eventos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VideoCorporativoRoute = VideoCorporativoRouteImport.update({
+  id: '/video-corporativo',
+  path: '/video-corporativo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const VideoDeEventosCorporativosRoute =
   VideoDeEventosCorporativosRouteImport.update({
     id: '/video-de-eventos-corporativos',
@@ -491,6 +499,12 @@ const CasesBritchamInnovateUkRoute = CasesBritchamInnovateUkRouteImport.update({
   path: '/cases/britcham-innovate-uk',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CasesBritchamInnovateUk2Route =
+  CasesBritchamInnovateUk2RouteImport.update({
+    id: '/cases/britcham-innovate-uk 2',
+    path: '/cases/britcham-innovate-uk 2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CasesElac2028Route = CasesElac2028RouteImport.update({
   id: '/cases/elac2028',
   path: '/cases/elac2028',
@@ -519,6 +533,11 @@ const CasesNitriflexRoute = CasesNitriflexRouteImport.update({
 const CasesPremioConfeb2026Route = CasesPremioConfeb2026RouteImport.update({
   id: '/cases/premio-confeb-2026',
   path: '/cases/premio-confeb-2026',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasesPremioConfeb20262Route = CasesPremioConfeb20262RouteImport.update({
+  id: '/cases/premio-confeb-2026 2',
+  path: '/cases/premio-confeb-2026 2',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRochaEQueirozAdvogadosRoute =
@@ -694,6 +713,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sobre': typeof SobreRoute
   '/totem-fotografico-para-eventos': typeof TotemFotograficoParaEventosRoute
+  '/video-corporativo': typeof VideoCorporativoRoute
   '/video-de-eventos-corporativos': typeof VideoDeEventosCorporativosRoute
   '/video-institucional': typeof VideoInstitucionalRoute
   '/video-para-feiras-e-stands': typeof VideoParaFeirasEStandsRoute
@@ -703,12 +723,14 @@ export interface FileRoutesByFullPath {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
+  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
+  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -793,6 +815,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sobre': typeof SobreRoute
   '/totem-fotografico-para-eventos': typeof TotemFotograficoParaEventosRoute
+  '/video-corporativo': typeof VideoCorporativoRoute
   '/video-de-eventos-corporativos': typeof VideoDeEventosCorporativosRoute
   '/video-institucional': typeof VideoInstitucionalRoute
   '/video-para-feiras-e-stands': typeof VideoParaFeirasEStandsRoute
@@ -802,12 +825,14 @@ export interface FileRoutesByTo {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
+  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
+  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -894,6 +919,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sobre': typeof SobreRoute
   '/totem-fotografico-para-eventos': typeof TotemFotograficoParaEventosRoute
+  '/video-corporativo': typeof VideoCorporativoRoute
   '/video-de-eventos-corporativos': typeof VideoDeEventosCorporativosRoute
   '/video-institucional': typeof VideoInstitucionalRoute
   '/video-para-feiras-e-stands': typeof VideoParaFeirasEStandsRoute
@@ -903,12 +929,14 @@ export interface FileRoutesById {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
+  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
+  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -995,6 +1023,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sobre'
     | '/totem-fotografico-para-eventos'
+    | '/video-corporativo'
     | '/video-de-eventos-corporativos'
     | '/video-institucional'
     | '/video-para-feiras-e-stands'
@@ -1004,12 +1033,14 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
+    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
+    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1094,6 +1125,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sobre'
     | '/totem-fotografico-para-eventos'
+    | '/video-corporativo'
     | '/video-de-eventos-corporativos'
     | '/video-institucional'
     | '/video-para-feiras-e-stands'
@@ -1103,12 +1135,14 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
+    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
+    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1194,6 +1228,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/sobre'
     | '/totem-fotografico-para-eventos'
+    | '/video-corporativo'
     | '/video-de-eventos-corporativos'
     | '/video-institucional'
     | '/video-para-feiras-e-stands'
@@ -1203,12 +1238,14 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
+    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
+    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1295,6 +1332,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SobreRoute: typeof SobreRoute
   TotemFotograficoParaEventosRoute: typeof TotemFotograficoParaEventosRoute
+  VideoCorporativoRoute: typeof VideoCorporativoRoute
   VideoDeEventosCorporativosRoute: typeof VideoDeEventosCorporativosRoute
   VideoInstitucionalRoute: typeof VideoInstitucionalRoute
   VideoParaFeirasEStandsRoute: typeof VideoParaFeirasEStandsRoute
@@ -1304,12 +1342,14 @@ export interface RootRouteChildren {
   CasesAtivaLogisticaRoute: typeof CasesAtivaLogisticaRoute
   CasesBmxLogisticaRoute: typeof CasesBmxLogisticaRoute
   CasesBritchamInnovateUkRoute: typeof CasesBritchamInnovateUkRoute
+  CasesBritchamInnovateUk2Route: typeof CasesBritchamInnovateUk2Route
   CasesElac2028Route: typeof CasesElac2028Route
   CasesFiordeRoute: typeof CasesFiordeRoute
   CasesGalenaRoute: typeof CasesGalenaRoute
   CasesGermedRoute: typeof CasesGermedRoute
   CasesNitriflexRoute: typeof CasesNitriflexRoute
   CasesPremioConfeb2026Route: typeof CasesPremioConfeb2026Route
+  CasesPremioConfeb20262Route: typeof CasesPremioConfeb20262Route
   CasesRochaEQueirozAdvogadosRoute: typeof CasesRochaEQueirozAdvogadosRoute
   CasesSqQuimicaRoute: typeof CasesSqQuimicaRoute
   CasesTecnisaRoute: typeof CasesTecnisaRoute
@@ -1758,6 +1798,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TotemFotograficoParaEventosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/video-corporativo': {
+      id: '/video-corporativo'
+      path: '/video-corporativo'
+      fullPath: '/video-corporativo'
+      preLoaderRoute: typeof VideoCorporativoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/video-de-eventos-corporativos': {
       id: '/video-de-eventos-corporativos'
       path: '/video-de-eventos-corporativos'
@@ -1835,6 +1882,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesBritchamInnovateUkRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cases/britcham-innovate-uk 2': {
+      id: '/cases/britcham-innovate-uk 2'
+      path: '/cases/britcham-innovate-uk 2'
+      fullPath: '/cases/britcham-innovate-uk 2'
+      preLoaderRoute: typeof CasesBritchamInnovateUk2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/cases/elac2028': {
       id: '/cases/elac2028'
       path: '/cases/elac2028'
@@ -1875,6 +1929,13 @@ declare module '@tanstack/react-router' {
       path: '/cases/premio-confeb-2026'
       fullPath: '/cases/premio-confeb-2026'
       preLoaderRoute: typeof CasesPremioConfeb2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cases/premio-confeb-2026 2': {
+      id: '/cases/premio-confeb-2026 2'
+      path: '/cases/premio-confeb-2026 2'
+      fullPath: '/cases/premio-confeb-2026 2'
+      preLoaderRoute: typeof CasesPremioConfeb20262RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/rocha-e-queiroz-advogados': {
@@ -2105,6 +2166,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SobreRoute: SobreRoute,
   TotemFotograficoParaEventosRoute: TotemFotograficoParaEventosRoute,
+  VideoCorporativoRoute: VideoCorporativoRoute,
   VideoDeEventosCorporativosRoute: VideoDeEventosCorporativosRoute,
   VideoInstitucionalRoute: VideoInstitucionalRoute,
   VideoParaFeirasEStandsRoute: VideoParaFeirasEStandsRoute,
@@ -2114,12 +2176,14 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAtivaLogisticaRoute: CasesAtivaLogisticaRoute,
   CasesBmxLogisticaRoute: CasesBmxLogisticaRoute,
   CasesBritchamInnovateUkRoute: CasesBritchamInnovateUkRoute,
+  CasesBritchamInnovateUk2Route: CasesBritchamInnovateUk2Route,
   CasesElac2028Route: CasesElac2028Route,
   CasesFiordeRoute: CasesFiordeRoute,
   CasesGalenaRoute: CasesGalenaRoute,
   CasesGermedRoute: CasesGermedRoute,
   CasesNitriflexRoute: CasesNitriflexRoute,
   CasesPremioConfeb2026Route: CasesPremioConfeb2026Route,
+  CasesPremioConfeb20262Route: CasesPremioConfeb20262Route,
   CasesRochaEQueirozAdvogadosRoute: CasesRochaEQueirozAdvogadosRoute,
   CasesSqQuimicaRoute: CasesSqQuimicaRoute,
   CasesTecnisaRoute: CasesTecnisaRoute,

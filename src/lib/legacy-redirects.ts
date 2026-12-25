@@ -145,7 +145,6 @@ const OWN_ROUTES = new Set([
 const EXACT: Record<string, string> = {
   "/videos-para-empresas": "/videos",
   "/videos-corporativos": "/videos",
-  "/video-corporativo": "/videos",
   "/videos-institucionais": "/video-institucional",
   "/filmagem-corporativa": "/videos",
   "/producao-de-video": "/videos",

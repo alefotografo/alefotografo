@@ -32,7 +32,8 @@ export const TIPOS: Tipo[] = [
     title: "Depoimentos em vídeo",
     text: "Prova social com clientes, parceiros e colaboradores falando de resultado real.",
     wa: "depoimentos em vídeo",
-    thumbSlug: "depoimento-de-cliente-hausy-robotton-producao-ale-fotografo",
+    thumbSlug:
+      "curso-de-prestacao-de-contas-eleitorais-2026-com-professora-rita-producao-ale-fotografo",
   },
   {
     title: "Vídeos para eventos corporativos",

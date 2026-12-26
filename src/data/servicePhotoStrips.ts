@@ -111,10 +111,6 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
   ],
   "/fotografia-de-arquitetura/": [
     {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66835/arquitetura-interiores_instituto-rauen-137.jpg",
-      alt: "Fotografia do acervo — arquitetura interiores instituto rauen 137",
-    },
-    {
       src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/66835/arquitetura-interiores_instituto-rauen-12.jpg",
       alt: "Fotografia do acervo — arquitetura interiores instituto rauen 12",
     },
@@ -999,10 +995,6 @@ export const SERVICE_PHOTO_STRIPS: Record<string, StripPhoto[]> = {
     },
   ],
   "/totem-fotografico-para-eventos/": [
-    {
-      src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-41.jpg",
-      alt: "Totem fotográfico em festa de confraternização com convidados",
-    },
     {
       src: "https://292aa00292a014763d1b-96a84504aed2b25fc1239be8d2b61736.ssl.cf1.rackcdn.com/GaleriaImagem/89028/totem-fotografico-totem-mania_totem-fotografico-festa-de-confraernizacao-51.jpg",
       alt: "Fotos de totem com moldura personalizada em evento corporativo",

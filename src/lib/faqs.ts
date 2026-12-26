@@ -31,10 +31,6 @@ export const faqs: Faq[] = [
     a: "Um retrato individual leva de 20 a 40 minutos; em ensaios de equipe, de 10 a 15 minutos por pessoa. As imagens tratadas ficam prontas em até 1 dia útil, conforme o escopo, com ajuste de cor, retoque natural de pele e cortes já prontos para LinkedIn, site e apresentações. Em cobertura de evento, a seleção das melhores imagens sai no mesmo dia, quando prevista no escopo.",
   },
   {
-    q: "Você fotografa no escritório da empresa?",
-    a: "Sim, e é o formato mais usado. Levo iluminação, fundo portátil e roteiro de poses, monto em uma sala qualquer e fotografo o time em sequência. Em meio período dá para atender de 15 a 25 pessoas sem travar a agenda de ninguém.",
-  },
-  {
     q: "Como garantir que os retratos de todo o time fiquem padronizados?",
     a: "Uso o mesmo esquema de luz, fundo, distância focal e enquadramento para todas as pessoas, e finalizo o lote com o mesmo perfil de cor. O resultado é uma página de equipe visualmente coerente, inclusive quando alguém novo é fotografado meses depois — o setup é reproduzível.",
   },

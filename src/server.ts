@@ -123,6 +123,11 @@ function redirectLegacy(request: Request): Response | undefined {
 // s-maxage + stale-while-revalidate a borda entrega a cópia guardada na hora e
 // revalida em segundo plano. Nunca aplicar em área logada nem em APIs.
 const HTML_EDGE_CACHE = "public, max-age=0, s-maxage=86400, stale-while-revalidate=86400";
+// Sem `durable`, um nó da CDN sem cópia local chama a function mesmo quando
+// outro nó já gerou a mesma página. O cache durável compartilha essa resposta
+// entre os nós e elimina essas chamadas frias; cada deploy continua invalidando
+// automaticamente o conteúdo anterior. Cache-Control do navegador não muda.
+const HTML_NETLIFY_EDGE_CACHE = `${HTML_EDGE_CACHE}, durable`;
 const NO_EDGE_CACHE = /^\/(auth|admin|api)(\/|$)/;
 
 // ─── CSP com nonce por requisição ────────────────────────────────────────────
@@ -236,6 +241,7 @@ function withEdgeCache(request: Request, response: Response): Response {
 
   const headers = new Headers(response.headers);
   headers.set("cache-control", HTML_EDGE_CACHE);
+  headers.set("netlify-cdn-cache-control", HTML_NETLIFY_EDGE_CACHE);
   headers.set("vary", "Accept-Encoding");
   return new Response(response.body, {
     status: response.status,

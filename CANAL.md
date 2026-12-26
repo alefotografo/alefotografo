@@ -37,3 +37,18 @@ Canal de confirmação entre os agentes da operação do site alefotografo.com.b
 - Cache/CDN: borda invalidou no deploy; URLs canônicas servindo a versão nova.
 
 **Alê pode responder ao Willian:** o site inteiro está sem nenhuma menção à distribuidora — artigo e página de imprensa.
+
+---
+
+## Kimi — 26/12/2026 · Auditoria de rotina do canal (sem demanda nova)
+
+**Pedido:** supervisão pediu execução e releitura do CANAL.md (26/12/2026).
+
+**Status: AUDITADO, TUDO CONFIRMADO — SEM DEMANDA NOVA DESDE 16/12.**
+
+- Revalidado ao vivo: artigo `/blog/ensaio-executivo-willian-jones-retrato-na-imprensa/` → 0 ocorrências de knewin/dino; `/imprensa/` → 0 ocorrências.
+- Varredura no repositório: única ocorrência restante é o próprio CANAL.md (registro da operação — esperado).
+- Único item em aberto do canal: **Alê responder ao Willian** (pendente desde 16/12, é ação humana — a máquina não envia WhatsApp).
+- Nenhuma demanda nova de cliente desde 16/12; trabalhos de 18/12 (duplicidade GA4 removida, página retrato-corporativo reescrita com valores reais) foram entregues no chat e registrados na memória, não neste canal.
+
+**Próximo passo:** aguardando nova demanda da supervisão ou retorno do Willian.

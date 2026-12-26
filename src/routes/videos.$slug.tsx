@@ -1,4 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { videoBySlug, videos } from "@/data/catalog";
 import { buildMeta } from "@/lib/seo";
 import { ArrowLeft, Video as VideoIcon } from "lucide-react";
@@ -7,6 +8,35 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { VideoPlayer } from "@/components/site/VideoPlayer";
 import { LinkHub } from "@/components/site/LinkHub";
 import { serviceFor } from "@/lib/serviceMatch";
+
+// Telefone em texto puro dentro da descrição importada vira link clicável
+// (tel:, ou wa.me quando o contexto menciona WhatsApp).
+const PHONE_RE = /(\+55[\s-]?)?\(?11\)?[\s-]?9?1355-?0533/g;
+
+function linkifyPhones(text: string): ReactNode {
+  const out: ReactNode[] = [];
+  let last = 0;
+  let k = 0;
+  for (const m of text.matchAll(PHONE_RE)) {
+    const idx = m.index;
+    if (idx > last) out.push(text.slice(last, idx));
+    const num = m[0];
+    const isWa = /whats/i.test(text.slice(Math.max(0, idx - 40), idx));
+    out.push(
+      <a
+        key={k++}
+        href={isWa ? "https://wa.me/5511913550533" : "tel:+5511913550533"}
+        {...(isWa ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        className="text-ember underline decoration-ember/40 underline-offset-2 hover:decoration-ember"
+      >
+        {num}
+      </a>,
+    );
+    last = idx + num.length;
+  }
+  out.push(text.slice(last));
+  return out;
+}
 
 export const Route = createFileRoute("/videos/$slug")({
   loader: ({ params }) => {
@@ -157,7 +187,9 @@ function VideoPage() {
         </div>
         {v.description && (
           <div className="prose prose-invert mt-10 max-w-none">
-            <p className="whitespace-pre-line text-muted-foreground">{v.description}</p>
+            <p className="whitespace-pre-line text-muted-foreground">
+              {linkifyPhones(v.description)}
+            </p>
           </div>
         )}
 

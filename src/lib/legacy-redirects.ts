@@ -166,6 +166,8 @@ const EXACT: Record<string, string> = {
   "/fotografo-corporativo/fotografo-de-linkedin": "/foto-profissional-para-linkedin",
   "/fotos-para-medicos": "/fotos-profissionais-medicos",
   "/fotografia-para-medicos": "/fotos-profissionais-medicos",
+  // Estrutura antiga /medicos/retratos (404 na auditoria) → galeria canônica.
+  "/medicos/retratos": "/fotografo-corporativo/retratos-de-medicos",
   "/fotos-para-advogados": "/fotografia-para-advogados",
   "/retrato-executivo": "/fotografia-executiva",
   // "Fotógrafo profissional" virou página própria (sprint 23–29/12, CANAL.md

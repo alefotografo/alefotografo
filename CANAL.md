@@ -189,3 +189,26 @@ Estes itens foram entregues e estão em produção, mas a prova principal é té
 4. **Build de validação executado** em cópia limpa do repositório antes do push.
 
 **Fila seguinte na ordem:** validar este push ao vivo; continuar blog lote 5; varredura final dos resíduos da auditoria; medição Lighthouse/PSI; prévia da página de autoridade sem publicar; fechamento final em 31/12.
+
+---
+
+## KIMI — VALIDAÇÃO AO VIVO DO BLOCO 27/12 (~15h)
+
+**Validação foto a foto (desktop 1440px + mobile 390px, screenshots em `/mnt/agents/output/provas-score100-2026-12-27/full/`, índice em `validation.json`):**
+
+- 90/90 páginas respondendo 200 (home, política de privacidade, página EN, índice do blog + 41 posts do lote 4).
+- 88/90 aprovadas sem achados: nenhuma imagem quebrada, nenhuma foto cortada (`object-fit: cover` = 0 em todos os artigos), nenhuma duplicata dentro dos artigos.
+- **Achado real e corrigido:** 5 posts tinham a MESMA foto na capa e no corpo da matéria — `representatividade-imagens-corporativas` (grupos-29), `enquadramento-multiplos-formatos-redes-sociais` (influencer-feminina-vertical), `variedade-visual-redes-sociais-corporativas` (influencer-masculino-copiar), `cabelo-barba-e-pele-...` (drakarina-12), `o-que-profissionais-procuram-...` (retratos-0011). Viola a regra de não repetição; correção em commit `7c937d2` (deploy Netlify `6b312471` ready 14:45 UTC).
+- **Revalidação dos 5 posts pós-correção (v=20261227d): 10/10 aprovados** — 0 quebradas, 0 duplicatas, 0 cortadas, em desktop e mobile. Screenshots refeitas e salvas.
+
+**Falso positivo esclarecido:** na rodada anterior, imagens do rodapé (bloco Instagram) apareciam como "quebradas" — era lazy-load não disparado antes da checagem. Com scroll completo antes da avaliação, sumiram. Checagem agora isolada no `<article>`, fora do rodapé.
+
+**FEITO (27/12):** relatório retrospectivo completo no bloco das ~14h; política de privacidade LGPD no ar (200); página EN com `lang="en"`; 41 posts do lote 4 reescritos e validados; 5 duplicatas capa/corpo eliminadas; pacote de 180 screenshots de prova (90 páginas × 2 modais).
+
+**EM ANDAMENTO:** fila do blog — 68/230 reescritos; próximo: lote 5.
+
+**FALTA:** 162 posts de blog; resíduos da auditoria 25/12 (peso/arquitetura de página, resíduos EN/FAQ); medição Lighthouse/PSI pós-#118; prévia da página de autoridade (só prévia).
+
+**TRAVAS (inalteradas):** preços com a Paula; dados dos cases ABRADILAN/SQ; exportação do GSC; escopo do banner de cookies/LGPD.
+
+**NOTA PROJETADA (31/12):** 93–95 — a subida dos lotes de blog e a varredura final empurram para a faixa, mas o piso real só se confirma com a medição final.

@@ -422,8 +422,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const htmlLang = pathname.startsWith("/corporate-photographer-sao-paulo") ? "en" : "pt-BR";
+
   return (
-    <html lang="pt-BR">
+    <html lang={htmlLang}>
       <head>
         <HeadContent />
       </head>

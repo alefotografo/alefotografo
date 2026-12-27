@@ -390,10 +390,15 @@ export function Footer() {
               Alexandre Machado Fotografia — CNPJ {site.cnpj} — 35+ anos de experiência
             </p>
           </div>
-          <p>
-            © {new Date().getFullYear()} Alê Fotógrafo — Alexandre Machado. Todos os direitos
-            reservados.
-          </p>
+          <div className="flex flex-col items-center gap-2 md:items-end">
+            <p>
+              © {new Date().getFullYear()} Alê Fotógrafo — Alexandre Machado. Todos os direitos
+              reservados.
+            </p>
+            <Link to="/politica-de-privacidade/" className="hover:text-foreground">
+              Política de Privacidade
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

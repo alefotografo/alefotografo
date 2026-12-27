@@ -460,6 +460,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/depoimentos/", lastmod: CORE_LASTMOD, changefreq: "monthly", priority: "0.7" },
           { path: "/faq/", lastmod: CORE_LASTMOD, changefreq: "monthly", priority: "0.8" },
           { path: "/contato/", lastmod: CORE_LASTMOD, changefreq: "monthly", priority: "0.8" },
+          {
+            path: "/politica-de-privacidade/",
+            lastmod: CORE_LASTMOD,
+            changefreq: "yearly",
+            priority: "0.4",
+          },
           ...categories
             .filter((c) => !REDIRECTED_CATEGORY_SLUGS.has(c.slug))
             .map((c) => ({

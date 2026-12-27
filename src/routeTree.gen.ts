@@ -62,6 +62,7 @@ import { Route as HeadshotsCorporativosEmVolumeRouteImport } from './routes/head
 import { Route as ImprensaRouteImport } from './routes/imprensa'
 import { Route as LlmsFullDottxtRouteImport } from './routes/llms-full[.]txt'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
+import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as QuantoCustaRouteImport } from './routes/quanto-custa'
 import { Route as QuemEOAleRouteImport } from './routes/quem-e-o-ale'
 import { Route as ServicosRouteImport } from './routes/servicos'
@@ -82,14 +83,12 @@ import { Route as CasesAbradilanRouteImport } from './routes/cases.abradilan'
 import { Route as CasesAtivaLogisticaRouteImport } from './routes/cases.ativa-logistica'
 import { Route as CasesBmxLogisticaRouteImport } from './routes/cases.bmx-logistica'
 import { Route as CasesBritchamInnovateUkRouteImport } from './routes/cases.britcham-innovate-uk'
-import { Route as CasesBritchamInnovateUk2RouteImport } from './routes/cases.britcham-innovate-uk 2'
 import { Route as CasesElac2028RouteImport } from './routes/cases.elac2028'
 import { Route as CasesFiordeRouteImport } from './routes/cases.fiorde'
 import { Route as CasesGalenaRouteImport } from './routes/cases.galena'
 import { Route as CasesGermedRouteImport } from './routes/cases.germed'
 import { Route as CasesNitriflexRouteImport } from './routes/cases.nitriflex'
 import { Route as CasesPremioConfeb2026RouteImport } from './routes/cases.premio-confeb-2026'
-import { Route as CasesPremioConfeb20262RouteImport } from './routes/cases.premio-confeb-2026 2'
 import { Route as CasesRochaEQueirozAdvogadosRouteImport } from './routes/cases.rocha-e-queiroz-advogados'
 import { Route as CasesSqQuimicaRouteImport } from './routes/cases.sq-quimica'
 import { Route as CasesTecnisaRouteImport } from './routes/cases.tecnisa'
@@ -397,6 +396,11 @@ const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   path: '/llms.txt',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PoliticaDePrivacidadeRoute = PoliticaDePrivacidadeRouteImport.update({
+  id: '/politica-de-privacidade',
+  path: '/politica-de-privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const QuantoCustaRoute = QuantoCustaRouteImport.update({
   id: '/quanto-custa',
   path: '/quanto-custa',
@@ -499,12 +503,6 @@ const CasesBritchamInnovateUkRoute = CasesBritchamInnovateUkRouteImport.update({
   path: '/cases/britcham-innovate-uk',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CasesBritchamInnovateUk2Route =
-  CasesBritchamInnovateUk2RouteImport.update({
-    id: '/cases/britcham-innovate-uk 2',
-    path: '/cases/britcham-innovate-uk 2',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const CasesElac2028Route = CasesElac2028RouteImport.update({
   id: '/cases/elac2028',
   path: '/cases/elac2028',
@@ -533,11 +531,6 @@ const CasesNitriflexRoute = CasesNitriflexRouteImport.update({
 const CasesPremioConfeb2026Route = CasesPremioConfeb2026RouteImport.update({
   id: '/cases/premio-confeb-2026',
   path: '/cases/premio-confeb-2026',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CasesPremioConfeb20262Route = CasesPremioConfeb20262RouteImport.update({
-  id: '/cases/premio-confeb-2026 2',
-  path: '/cases/premio-confeb-2026 2',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CasesRochaEQueirozAdvogadosRoute =
@@ -705,6 +698,7 @@ export interface FileRoutesByFullPath {
   '/imprensa': typeof ImprensaRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
@@ -723,14 +717,12 @@ export interface FileRoutesByFullPath {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
-  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
-  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -807,6 +799,7 @@ export interface FileRoutesByTo {
   '/imprensa': typeof ImprensaRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
@@ -825,14 +818,12 @@ export interface FileRoutesByTo {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
-  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
-  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -911,6 +902,7 @@ export interface FileRoutesById {
   '/imprensa': typeof ImprensaRoute
   '/llms-full.txt': typeof LlmsFullDottxtRoute
   '/llms.txt': typeof LlmsDottxtRoute
+  '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/quanto-custa': typeof QuantoCustaRoute
   '/quem-e-o-ale': typeof QuemEOAleRoute
   '/servicos': typeof ServicosRoute
@@ -929,14 +921,12 @@ export interface FileRoutesById {
   '/cases/ativa-logistica': typeof CasesAtivaLogisticaRoute
   '/cases/bmx-logistica': typeof CasesBmxLogisticaRoute
   '/cases/britcham-innovate-uk': typeof CasesBritchamInnovateUkRoute
-  '/cases/britcham-innovate-uk 2': typeof CasesBritchamInnovateUk2Route
   '/cases/elac2028': typeof CasesElac2028Route
   '/cases/fiorde': typeof CasesFiordeRoute
   '/cases/galena': typeof CasesGalenaRoute
   '/cases/germed': typeof CasesGermedRoute
   '/cases/nitriflex': typeof CasesNitriflexRoute
   '/cases/premio-confeb-2026': typeof CasesPremioConfeb2026Route
-  '/cases/premio-confeb-2026 2': typeof CasesPremioConfeb20262Route
   '/cases/rocha-e-queiroz-advogados': typeof CasesRochaEQueirozAdvogadosRoute
   '/cases/sq-quimica': typeof CasesSqQuimicaRoute
   '/cases/tecnisa': typeof CasesTecnisaRoute
@@ -1015,6 +1005,7 @@ export interface FileRouteTypes {
     | '/imprensa'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/politica-de-privacidade'
     | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
@@ -1033,14 +1024,12 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
-    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
-    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1117,6 +1106,7 @@ export interface FileRouteTypes {
     | '/imprensa'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/politica-de-privacidade'
     | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
@@ -1135,14 +1125,12 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
-    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
-    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1220,6 +1208,7 @@ export interface FileRouteTypes {
     | '/imprensa'
     | '/llms-full.txt'
     | '/llms.txt'
+    | '/politica-de-privacidade'
     | '/quanto-custa'
     | '/quem-e-o-ale'
     | '/servicos'
@@ -1238,14 +1227,12 @@ export interface FileRouteTypes {
     | '/cases/ativa-logistica'
     | '/cases/bmx-logistica'
     | '/cases/britcham-innovate-uk'
-    | '/cases/britcham-innovate-uk 2'
     | '/cases/elac2028'
     | '/cases/fiorde'
     | '/cases/galena'
     | '/cases/germed'
     | '/cases/nitriflex'
     | '/cases/premio-confeb-2026'
-    | '/cases/premio-confeb-2026 2'
     | '/cases/rocha-e-queiroz-advogados'
     | '/cases/sq-quimica'
     | '/cases/tecnisa'
@@ -1324,6 +1311,7 @@ export interface RootRouteChildren {
   ImprensaRoute: typeof ImprensaRoute
   LlmsFullDottxtRoute: typeof LlmsFullDottxtRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
+  PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   QuantoCustaRoute: typeof QuantoCustaRoute
   QuemEOAleRoute: typeof QuemEOAleRoute
   ServicosRoute: typeof ServicosRoute
@@ -1342,14 +1330,12 @@ export interface RootRouteChildren {
   CasesAtivaLogisticaRoute: typeof CasesAtivaLogisticaRoute
   CasesBmxLogisticaRoute: typeof CasesBmxLogisticaRoute
   CasesBritchamInnovateUkRoute: typeof CasesBritchamInnovateUkRoute
-  CasesBritchamInnovateUk2Route: typeof CasesBritchamInnovateUk2Route
   CasesElac2028Route: typeof CasesElac2028Route
   CasesFiordeRoute: typeof CasesFiordeRoute
   CasesGalenaRoute: typeof CasesGalenaRoute
   CasesGermedRoute: typeof CasesGermedRoute
   CasesNitriflexRoute: typeof CasesNitriflexRoute
   CasesPremioConfeb2026Route: typeof CasesPremioConfeb2026Route
-  CasesPremioConfeb20262Route: typeof CasesPremioConfeb20262Route
   CasesRochaEQueirozAdvogadosRoute: typeof CasesRochaEQueirozAdvogadosRoute
   CasesSqQuimicaRoute: typeof CasesSqQuimicaRoute
   CasesTecnisaRoute: typeof CasesTecnisaRoute
@@ -1742,6 +1728,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LlmsDottxtRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/politica-de-privacidade': {
+      id: '/politica-de-privacidade'
+      path: '/politica-de-privacidade'
+      fullPath: '/politica-de-privacidade'
+      preLoaderRoute: typeof PoliticaDePrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/quanto-custa': {
       id: '/quanto-custa'
       path: '/quanto-custa'
@@ -1882,13 +1875,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CasesBritchamInnovateUkRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/cases/britcham-innovate-uk 2': {
-      id: '/cases/britcham-innovate-uk 2'
-      path: '/cases/britcham-innovate-uk 2'
-      fullPath: '/cases/britcham-innovate-uk 2'
-      preLoaderRoute: typeof CasesBritchamInnovateUk2RouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/cases/elac2028': {
       id: '/cases/elac2028'
       path: '/cases/elac2028'
@@ -1929,13 +1915,6 @@ declare module '@tanstack/react-router' {
       path: '/cases/premio-confeb-2026'
       fullPath: '/cases/premio-confeb-2026'
       preLoaderRoute: typeof CasesPremioConfeb2026RouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/cases/premio-confeb-2026 2': {
-      id: '/cases/premio-confeb-2026 2'
-      path: '/cases/premio-confeb-2026 2'
-      fullPath: '/cases/premio-confeb-2026 2'
-      preLoaderRoute: typeof CasesPremioConfeb20262RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cases/rocha-e-queiroz-advogados': {
@@ -2158,6 +2137,7 @@ const rootRouteChildren: RootRouteChildren = {
   ImprensaRoute: ImprensaRoute,
   LlmsFullDottxtRoute: LlmsFullDottxtRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
+  PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   QuantoCustaRoute: QuantoCustaRoute,
   QuemEOAleRoute: QuemEOAleRoute,
   ServicosRoute: ServicosRoute,
@@ -2176,14 +2156,12 @@ const rootRouteChildren: RootRouteChildren = {
   CasesAtivaLogisticaRoute: CasesAtivaLogisticaRoute,
   CasesBmxLogisticaRoute: CasesBmxLogisticaRoute,
   CasesBritchamInnovateUkRoute: CasesBritchamInnovateUkRoute,
-  CasesBritchamInnovateUk2Route: CasesBritchamInnovateUk2Route,
   CasesElac2028Route: CasesElac2028Route,
   CasesFiordeRoute: CasesFiordeRoute,
   CasesGalenaRoute: CasesGalenaRoute,
   CasesGermedRoute: CasesGermedRoute,
   CasesNitriflexRoute: CasesNitriflexRoute,
   CasesPremioConfeb2026Route: CasesPremioConfeb2026Route,
-  CasesPremioConfeb20262Route: CasesPremioConfeb20262Route,
   CasesRochaEQueirozAdvogadosRoute: CasesRochaEQueirozAdvogadosRoute,
   CasesSqQuimicaRoute: CasesSqQuimicaRoute,
   CasesTecnisaRoute: CasesTecnisaRoute,

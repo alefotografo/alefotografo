@@ -208,8 +208,7 @@ function EstandesEStandsPage() {
               Solicitar orçamento
             </a>
             <Link
-              to="/fotografo-corporativo/$slug/"
-              params={{ slug: HERO_CATEGORY }}
+              to="/fotografo-de-feira-de-negocios"
               className="inline-flex rounded-sm border border-border px-6 py-3 text-sm font-medium hover:border-ember"
             >
               Ver galeria de feiras

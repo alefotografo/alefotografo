@@ -301,8 +301,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
                   site.linkedin,
                   site.youtube,
                   googleBusinessProfileUrl,
-                  "https://alefotografos.com.br",
-                  "https://www.wikidata.org/wiki/Q141715599",
                   "https://www.linkedin.com/company/alefotografo",
                 ],
                 aggregateRating: aggregateRatingSchema,

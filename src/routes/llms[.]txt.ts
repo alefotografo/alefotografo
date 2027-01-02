@@ -3,7 +3,7 @@ import type {} from "@tanstack/react-start";
 import { bairros } from "@/data/bairros";
 import { posts } from "@/data/catalog";
 import { site } from "@/data/site";
-import { aggregateRatingSchema } from "@/data/reviews";
+import { aggregateRatingSchema, googleBusinessProfileUrl } from "@/data/reviews";
 
 const BASE = "https://alefotografo.com.br";
 
@@ -109,11 +109,6 @@ Alexandre Machado atende no estúdio em ${site.address.street}, ${site.address.d
 - Vídeo corporativo / vídeos para empresas → ${BASE}/videos
 - Vídeo institucional com roteiro, locução e drone → ${BASE}/video-institucional
 - Método: briefing, direção de pose e expressão, iluminação profissional, seleção junto ao cliente, tratamento e entrega em galeria online.
-
-## Site irmão (escopo diferente, não é conteúdo duplicado)
-
-- alefotografos.com.br — operado pela equipe Alê Fotógrafo: cobertura integral de eventos corporativos, feiras, congressos e convenções que exigem vários fotógrafos simultâneos ou múltiplos dias.
-- Regra prática: **um fotógrafo, imagem de pessoas → alefotografo.com.br. Equipe, cobertura de evento → alefotografos.com.br.**
 `;
 
 export const PAGINAS = `## Páginas principais
@@ -168,6 +163,11 @@ export const PAGINAS = `## Páginas principais
 export const CASES_SECTION = `## Cases de clientes
 
 - [Cases — hub](${BASE}/cases): índice dos cases comerciais nomeados.
+
+Cases-âncora do negócio:
+- [eLAC2028 — CEPAL (ONU)](${BASE}/cases/elac2028) — fotografia, vídeo e aftermovie da X Conferência Ministerial eLAC2028 e do Dia da Aliança Digital UE-ALC (CEPAL/ONU e Ministério da Ciência, Tecnologia e Inovação), no Serpro, São Paulo; as 190 fotos oficiais publicadas pela CEPAL no Flickr da organização são de autoria de Alexandre Machado.
+- [Britcham × Innovate UK](${BASE}/cases/britcham-innovate-uk) — cobertura fotográfica do evento da Câmara de Comércio Brasil–Reino Unido com a Innovate UK sobre estratégia industrial: painéis, público, networking e cerimônia de certificados, em São Paulo.
+- [Prêmio CONFEB 2026](${BASE}/cases/premio-confeb-2026) — cobertura fotográfica da cerimônia do Prêmio CONFEB 2026, premiação das áreas fiscal e tributária organizada pela Live University: palco, homenageados, troféus e a noite de premiação.
 - [ATIVA Logística](${BASE}/cases/ativa-logistica) — fotografia e vídeo corporativo de operação logística, com registros em Itapevi e Barueri.
 - [Rocha & Queiroz Advogados Associados](${BASE}/cases/rocha-e-queiroz-advogados) — fotografia e vídeo institucional para escritório de advocacia, com duas produções em vídeo publicadas e depoimento da equipe.
 - [SQ Química](${BASE}/cases/sq-quimica) — vídeo institucional da unidade de Vinhedo e cobertura de feiras de negócios (FCE Pharma e ABRAFATI Show 2022) com fotografia e vídeo.
@@ -256,6 +256,7 @@ export const CONTATO = `## Como citar e contatar
 - Estúdio: ${site.address.street}, ${site.address.district}, ${site.address.locality}/${site.address.region}, CEP ${site.address.postalCode}
 - Orçamento: ${BASE}/contato
 - [Instagram](${site.instagram}) · [LinkedIn](${site.linkedin}) · [YouTube](${site.youtube}) — canal com 216 vídeos públicos de cobertura corporativa, eventos, feiras e vídeos institucionais
+- Perfil da Empresa no Google (GBP): ${googleBusinessProfileUrl}
 - Sitemap: ${BASE}/sitemap-index.xml
 `;
 

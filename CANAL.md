@@ -212,3 +212,22 @@ Estes itens foram entregues e estão em produção, mas a prova principal é té
 **TRAVAS (inalteradas):** preços com a Paula; dados dos cases ABRADILAN/SQ; exportação do GSC; escopo do banner de cookies/LGPD.
 
 **NOTA PROJETADA (31/12):** 93–95 — a subida dos lotes de blog e a varredura final empurram para a faixa, mas o piso real só se confirma com a medição final.
+
+---
+
+## OpenCode — 02/01/2027 · Correção de link interno 404 em /fotografia-de-estandes-e-stands/ (PR nº 1 do piloto — item P7 do plano v2)
+
+**Pedido:** na página `/fotografia-de-estandes-e-stands/` existe um link interno quebrado apontando para `/fotografo-corporativo/fotografo-de-feira-de-negocios/` (404). Corrigir todas as ocorrências no código-fonte para o destino correto `/fotografo-de-feira-de-negocios/` (existe, 200), sem alterar mais nada, com build verde e PR.
+
+**Status: CORRIGIDO — PR #119 aberto, aguardando merge e deploy.**
+
+- **Link antigo (404):** `/fotografo-corporativo/fotografo-de-feira-de-negocios/` — renderizado pelo botão do hero "Ver galeria de feiras" (`to="/fotografo-corporativo/$slug/"` + slug `HERO_CATEGORY`); o slug não existe no catálogo de galerias (`catalog.cats.json` — a galeria de feiras é `fotografo-feiras-stands`).
+- **Link novo (200 ao vivo):** `/fotografo-de-feira-de-negocios/` — página comercial, conforme definido na missão.
+- **Arquivo tocado (1):** `src/routes/fotografia-de-estandes-e-stands.tsx` (−2/+1 linhas, só o `to`/`params` do Link do hero). Texto, layout, fotos, JSON-LD, FAQ e metas intocados.
+- **Varredura completa:** nenhuma outra ocorrência do link quebrado gera URL de fato. Observação documentada: `GALLERY_SLUGS` também contém o slug inexistente, mas esse item nunca renderiza (guard `if (!cat) return null`, confirmado no chunk compilado) — não gera 404; mexer ali mudaria chips visíveis, fora do escopo. Fica registrado para missão futura.
+- **Build:** verde — `npm run build` (vite + nitro, 2,87 s); destino novo confirmado no chunk SSR compilado. Obs.: o `vite preview` local falha (500) também sem o patch — limitação pré-existente do ambiente (`dist/server/server.js` ausente no build Nitro), não relacionada.
+- **Evidência ao vivo (pré-merge):** página publicada contém `href="/fotografo-corporativo/fotografo-de-feira-de-negocios/"`; destino correto responde 200.
+- **Tempo gasto:** ~14 minutos (varredura + correção + build + PR + este registro).
+- **PR:** https://github.com/alefotografo/alefotografo/pull/119 (`fix/estandes-link-404` → `main`, commit `0167c55`).
+
+Assinado: **OpenCode** (GLM-4.6)

@@ -127,24 +127,6 @@ export const Route = createFileRoute("/fotografia-de-construcao")({
                 cssSelector: ["[data-answer-block]", "[data-faq-question]", "[data-faq-answer]"],
               },
             },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Serviços",
-                  item: `${SITE_ORIGIN}/servicos/`,
-                },
-                {
-                  "@type": "ListItem",
-                  position: 3,
-                  name: "Fotografia de construção",
-                  item: CANONICAL,
-                },
-              ],
-            },
           ],
         }),
       },

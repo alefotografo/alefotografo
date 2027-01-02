@@ -108,24 +108,6 @@ export const Route = createFileRoute("/calculadora-de-orcamento")({
                 acceptedAnswer: { "@type": "Answer", text: f.a },
               })),
             },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Quanto custa",
-                  item: `${SITE_ORIGIN}/quanto-custa/`,
-                },
-                {
-                  "@type": "ListItem",
-                  position: 3,
-                  name: "Calculadora de orçamento",
-                  item: CANONICAL,
-                },
-              ],
-            },
           ],
         }),
       },

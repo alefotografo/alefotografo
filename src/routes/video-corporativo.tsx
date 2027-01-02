@@ -187,23 +187,6 @@ export const Route = createFileRoute("/video-corporativo")({
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-            { "@type": "ListItem", position: 2, name: "Vídeos", item: `${SITE_ORIGIN}/videos/` },
-            {
-              "@type": "ListItem",
-              position: 3,
-              name: "Vídeo corporativo",
-              item: `${SITE_ORIGIN}${PATH}`,
-            },
-          ],
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
           "@type": "SpeakableSpecification",
           cssSelector: ["h1", ".answer-block", "article p:first-of-type"],
         }),

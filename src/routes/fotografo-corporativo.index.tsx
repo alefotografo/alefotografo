@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { categories } from "@/data/catalog";
 import { REDIRECTED_CATEGORY_SLUGS } from "@/lib/legacy-redirects";
 import { site } from "@/data/site";
-import { buildBreadcrumbList, buildMeta } from "@/lib/seo";
+import { buildMeta } from "@/lib/seo";
 import { SmartImage } from "@/components/site/SmartImage";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { FaqList } from "@/components/site/Faq";
@@ -84,17 +84,6 @@ export const Route = createFileRoute("/fotografo-corporativo/")({
       },
     ],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(
-          buildBreadcrumbList([
-            {
-              name: "Fotógrafo Corporativo São Paulo",
-              item: "https://alefotografo.com.br/fotografo-corporativo",
-            },
-          ]),
-        ),
-      },
       {
         type: "application/ld+json",
         children: JSON.stringify({

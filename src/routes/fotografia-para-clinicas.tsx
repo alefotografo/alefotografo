@@ -139,18 +139,6 @@ export const Route = createFileRoute("/fotografia-para-clinicas")({
                 cssSelector: ["[data-answer-block]", "[data-faq-question]", "[data-faq-answer]"],
               },
             },
-            {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-                {
-                  "@type": "ListItem",
-                  position: 2,
-                  name: "Fotografia para clínicas",
-                  item: CANONICAL,
-                },
-              ],
-            },
           ],
         }),
       },

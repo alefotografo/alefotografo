@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { bairroBySlug, bairros } from "@/data/bairros";
 import { bairroContexto, bairroContextoLinks, bairroLinks } from "@/data/bairroContexto";
 import { bairroImagens } from "@/data/bairroImagens";
-import { buildBreadcrumbList, buildMeta } from "@/lib/seo";
+import { buildMeta } from "@/lib/seo";
 import { categories } from "@/data/catalog";
 import { bairroServiceGraph } from "@/data/bairroSchema";
 
@@ -42,21 +42,6 @@ export const Route = createFileRoute("/fotografo-corporativo-em/$bairro")({
           // estúdio), geo do estúdio e areaServed com o bairro, os vizinhos da
           // região e todas as cidades cobertas. Fonte: src/data/bairroSchema.ts.
           children: JSON.stringify(bairroServiceGraph({ b: loaderData, url, title, description })),
-        },
-        {
-          type: "application/ld+json",
-          children: JSON.stringify(
-            buildBreadcrumbList([
-              {
-                name: "Fotógrafo Corporativo São Paulo",
-                item: "https://alefotografo.com.br/fotografo-corporativo",
-              },
-              {
-                name: h1,
-                item: url,
-              },
-            ]),
-          ),
         },
       ],
     };

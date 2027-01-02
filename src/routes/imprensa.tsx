@@ -145,13 +145,6 @@ export const Route = createFileRoute("/imprensa")({
               },
             },
             {
-              "@type": "BreadcrumbList",
-              itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Início", item: SITE_ORIGIN },
-                { "@type": "ListItem", position: 2, name: "Imprensa", item: CANONICAL },
-              ],
-            },
-            {
               "@type": "ImageObject",
               "@id": `${CANONICAL}#retrato-willian-jones`,
               contentUrl: `${SITE_ORIGIN}/img/ensaio-executivo-willian-jones-2026.webp`,
